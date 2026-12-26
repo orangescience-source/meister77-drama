@@ -1,0 +1,812 @@
+[
+  {
+    "slug": "autumn-in-my-heart-2000",
+    "titles": {
+      "ko": "가을동화",
+      "en": "Autumn in My Heart",
+      "ja": "秋の童話",
+      "zh": "秋日童话",
+      "es": "Otoño en mi corazón",
+      "ar": "الخريف في قلبي",
+      "de": "Autumn Tale",
+      "pt": "Gaeul Dongwha",
+      "id": "Autumn in My Heart",
+      "hi": "ऑटम इन माई हार्ट"
+    },
+    "era": "2000s",
+    "year": 2000,
+    "end_year": 2000,
+    "network": [
+      "kbs2"
+    ],
+    "global_ott": [
+      "wavve",
+      "kocowa",
+      "youtube_free"
+    ],
+    "format": "miniseries",
+    "episodes": 16,
+    "avg_runtime_min": 60,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "romance",
+      "secondary": [
+        "human"
+      ],
+      "subgenres": [
+        "melodrama"
+      ]
+    },
+    "tropes": [
+      "birth_secret",
+      "forbidden_love",
+      "terminal_illness",
+      "love_triangle"
+    ],
+    "moods": [
+      "tearjerker",
+      "deep_resonance"
+    ],
+    "ending_type": "sad",
+    "starter_pick": false,
+    "creators": {
+      "writers": [
+        "오수연"
+      ],
+      "directors": [
+        "윤석호"
+      ],
+      "cast": [
+        "송승헌",
+        "송혜교",
+        "원빈"
+      ],
+      "source": "original",
+      "studios": [
+        "KBS 드라마제작국"
+      ]
+    },
+    "prestige_tags": [
+      "baeksang_winner",
+      "rating_30plus",
+      "hall_of_fame"
+    ],
+    "peak_rating_pct": 42.3,
+    "summary_ko": "병원에서 뒤바뀐 운명 때문에 남매로 자란 준서와 은서가 성인이 되어 다시 만나 펼치는 애절한 사랑. 아시아 전역에 K-멜로 눈물 신드롬을 일으킨 계절 시리즈의 시작.",
+    "summary_en": "Switched at birth and raised as siblings, Jun-seo and Eun-seo reunite as adults in a heartbreaking classic that defined Asian melodrama.",
+    "famous_line": {
+      "ko": "사랑? 웃기지 마. 이젠 돈으로 살 거야. 얼마면 돼?",
+      "romanized": "Eolmamyeon dwae?",
+      "en": "Love? Don't make me laugh. How much will it cost?"
+    },
+    "related_slugs": [
+      "winter-sonata-2002",
+      "first-love-1996",
+      "star-in-my-heart-1997"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "4OyP1jQrD6s",
+        "type": "trailer",
+        "title": "[#가을동화](13분) 송혜교 리즈 시절을 그대로 담은 가을동화 13분 요약 몰아보기 ㅣ KBS방송",
+        "channel": "KBS Drama Classic",
+        "official": true
+      },
+      "ost": {
+        "id": "WJBn76LcxAM",
+        "title": "정일영_기도 [가사]",
+        "channel": "너좋음",
+        "official": false
+      },
+      "episode1_free": null,
+      "highlight": null,
+      "behind": null
+    },
+    "awards": [
+      "백상예술대상 TV부문 신인연기상·인기상",
+      "KBS 연기대상 인기상"
+    ],
+    "records": [
+      "최고 시청률 42.3%",
+      "아시아 전역 한류 멜로 신드롬 시초"
+    ]
+  },
+  {
+    "slug": "winter-sonata-2002",
+    "titles": {
+      "ko": "겨울연가",
+      "en": "Winter Sonata",
+      "ja": "冬のソナタ",
+      "zh": "冬季恋歌",
+      "es": "Sonata de invierno",
+      "ar": "أغاني الشتاء",
+      "de": "Winter Sonata",
+      "pt": "Gyeoul Yeonga",
+      "id": "Winter Sonata",
+      "hi": "विंटर सोनाटा"
+    },
+    "era": "2000s",
+    "year": 2002,
+    "end_year": 2002,
+    "network": [
+      "kbs2"
+    ],
+    "global_ott": [
+      "wavve",
+      "kocowa",
+      "youtube_free"
+    ],
+    "format": "miniseries",
+    "episodes": 20,
+    "avg_runtime_min": 60,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "romance",
+      "secondary": [
+        "human"
+      ],
+      "subgenres": [
+        "melodrama",
+        "retro_first_love"
+      ]
+    },
+    "tropes": [
+      "amnesia",
+      "second_chance",
+      "love_triangle",
+      "nostalgia_retro"
+    ],
+    "moods": [
+      "tearjerker",
+      "heart_flutter"
+    ],
+    "ending_type": "happy",
+    "starter_pick": false,
+    "creators": {
+      "writers": [
+        "김은희",
+        "윤은경"
+      ],
+      "directors": [
+        "윤석호"
+      ],
+      "cast": [
+        "배용준",
+        "최지우",
+        "박용하"
+      ],
+      "source": "original",
+      "studios": [
+        "팬엔터테인먼트"
+      ]
+    },
+    "prestige_tags": [
+      "baeksang_winner",
+      "rating_20plus",
+      "hall_of_fame"
+    ],
+    "peak_rating_pct": 28.8,
+    "summary_ko": "첫사랑을 사고로 잃었다고 믿었던 유진 앞에 10년 만에 그와 꼭 닮은 남자 민형이 나타난다. 일본과 아시아 전역에 '욘사마' 한류 혁명을 일으킨 전설의 멜로.",
+    "summary_en": "Ten years after losing her first love, Yoo-jin meets a man who looks identically like him—sparking the historic Hallyu wave in Japan and beyond.",
+    "famous_line": {
+      "ko": "누군가를 사랑하는 가장 좋은 집은 그 사람의 마음속이래.",
+      "romanized": "Geu saramui maeumsogirae.",
+      "en": "The best house to build for someone you love is inside their heart."
+    },
+    "related_slugs": [
+      "autumn-in-my-heart-2000",
+      "crash-landing-on-you-2019"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "jC61OFoCV8A",
+        "type": "trailer",
+        "title": "[#드라맛집] 겨울철 대표 로맨스 #겨울 연가 ▶몰아보기◀ ㅣ KBS방송",
+        "channel": "KBS Drama Classic",
+        "official": true
+      },
+      "ost": {
+        "id": "KQJStldAZ5k",
+        "title": "[TJ노래방] 처음부터지금까지(겨울연가OST) - 류(Ryu) / TJ Karaoke",
+        "channel": "TJ노래방 공식 유튜브채널",
+        "official": false
+      },
+      "episode1_free": null,
+      "highlight": null,
+      "behind": null
+    },
+    "awards": [
+      "백상예술대상 TV부문 연출상·인기상 (2002)",
+      "일본 NHK 방영 사회현상 특별 공로"
+    ],
+    "records": [
+      "일본 NHK 심야 방영 이례적 시청률 20.6% 돌파",
+      "글로벌 한류 1세대 상징작"
+    ]
+  },
+  {
+    "slug": "jewel-in-the-palace-2003",
+    "titles": {
+      "ko": "대장금",
+      "en": "Dae Jang Geum",
+      "ja": "宮廷女官チャングムの誓い",
+      "zh": "大长今",
+      "es": "Una joya en el palacio",
+      "ar": "جوهرة القصر",
+      "de": "Jewel in the Palace",
+      "pt": "Dae Jang Geum",
+      "id": "Dae Jang Geum",
+      "hi": "दे जैंग गम"
+    },
+    "era": "2000s",
+    "year": 2003,
+    "end_year": 2004,
+    "network": [
+      "mbc"
+    ],
+    "global_ott": [
+      "wavve",
+      "viki",
+      "youtube_free"
+    ],
+    "format": "long_daily",
+    "episodes": 54,
+    "avg_runtime_min": 60,
+    "status": "completed",
+    "rating": "12+",
+    "genres": {
+      "primary": "sageuk",
+      "secondary": [
+        "professional",
+        "human"
+      ],
+      "subgenres": [
+        "authentic_sageuk",
+        "food_cooking",
+        "medical"
+      ]
+    },
+    "tropes": [
+      "underdog_rise",
+      "palace_intrigue",
+      "food_comfort",
+      "mentor_mentee"
+    ],
+    "moods": [
+      "warm_healing",
+      "cider_thrill"
+    ],
+    "ending_type": "happy",
+    "starter_pick": true,
+    "creators": {
+      "writers": [
+        "김영현"
+      ],
+      "directors": [
+        "이병훈"
+      ],
+      "cast": [
+        "이영애",
+        "지진희",
+        "홍리나"
+      ],
+      "source": "true_story",
+      "studios": [
+        "MBC 드라마국"
+      ]
+    },
+    "prestige_tags": [
+      "baeksang_winner",
+      "rating_50plus",
+      "hall_of_fame"
+    ],
+    "peak_rating_pct": 57.8,
+    "summary_ko": "수라간 궁녀에서 조선 최초의 임금 주치의 '대장금'에 오른 실존 인물의 파란만장한 도전기. 전 세계 90여 개국에 수출되어 한국 음식과 한류 사극을 세계에 알린 불멸의 걸작.",
+    "summary_en": "Based on a real historical figure, an orphaned kitchen maid rises through palace intrigue to become Joseon's first female royal physician.",
+    "famous_line": {
+      "ko": "홍시 맛이 나서 홍시라 생각한 것이온데…",
+      "romanized": "Hongsi masi naseo hongsira saenggakhan geosionde...",
+      "en": "I said it tasted like persimmon because it truly tasted like persimmon..."
+    },
+    "related_slugs": [
+      "hur-jun-1999",
+      "queen-seondeok-2009",
+      "kingdom-2019"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "Kz9yh9GKY_A",
+        "type": "trailer",
+        "title": "Happy Time, Masterpiece Theater #14, 명작극장 20131020",
+        "channel": "MBCentertainment",
+        "official": true
+      },
+      "ost": {
+        "id": "48nWxcNFTxo",
+        "title": "MV ONARA오나라   Jewel in the Palace Theme Song드라마 '대장금' OST",
+        "channel": "GT Mania",
+        "official": false
+      },
+      "episode1_free": null,
+      "highlight": null,
+      "behind": null
+    },
+    "awards": [
+      "백상예술대상 TV부문 연출상 (2004)",
+      "MBC 연기대상 대상 (이영애)",
+      "홍콩·이란·동남아 최우수 해외드라마상"
+    ],
+    "records": [
+      "최고 시청률 57.8%",
+      "전 세계 90여 개국 수출 (이란 시청률 86% 기록)"
+    ]
+  },
+  {
+    "slug": "my-lovely-sam-soon-2005",
+    "titles": {
+      "ko": "내 이름은 김삼순",
+      "en": "My Lovely Sam Soon",
+      "ja": "私の名前はキム・サムスン",
+      "zh": "我叫金三顺",
+      "es": "Mi adorable Sam Soon",
+      "ar": "محبوبتي سام سون",
+      "de": "My Lovely Sam Soon",
+      "pt": "My Lovely Sam Soon",
+      "id": "My Lovely Sam Soon",
+      "hi": "मेरी प्यारी सैम सून"
+    },
+    "era": "2000s",
+    "year": 2005,
+    "end_year": 2005,
+    "network": [
+      "mbc"
+    ],
+    "global_ott": [
+      "wavve",
+      "viki",
+      "youtube_free"
+    ],
+    "format": "miniseries",
+    "episodes": 16,
+    "avg_runtime_min": 65,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "romance",
+      "secondary": [
+        "comedy"
+      ],
+      "subgenres": [
+        "romcom",
+        "noona_romance"
+      ]
+    },
+    "tropes": [
+      "contract_romance",
+      "chaebol",
+      "age_gap",
+      "enemies_to_lovers"
+    ],
+    "moods": [
+      "laugh_out_loud",
+      "heart_flutter"
+    ],
+    "ending_type": "happy",
+    "starter_pick": true,
+    "creators": {
+      "writers": [
+        "김도우"
+      ],
+      "directors": [
+        "김윤철"
+      ],
+      "cast": [
+        "김선아",
+        "현빈",
+        "정려원",
+        "다니엘 헤니"
+      ],
+      "source": "novel",
+      "studios": [
+        "MBC 드라마국"
+      ]
+    },
+    "prestige_tags": [
+      "baeksang_winner",
+      "rating_50plus",
+      "hall_of_fame"
+    ],
+    "peak_rating_pct": 50.5,
+    "summary_ko": "촌스러운 이름과 서른 살의 현실을 당당하게 껴안는 파티시에 김삼순과 까칠한 레스토랑 사장 진헌의 계약연애. 시청률 50.5%를 돌파한 한국 로맨틱 코미디의 혁명작.",
+    "summary_en": "A candid 30-year-old pastry chef enters a contract relationship with a prickly young restaurateur in Korea's most iconic 50%+ hit rom-com.",
+    "famous_line": {
+      "ko": "심장이 딱딱해졌으면 좋겠어.",
+      "romanized": "Simjangi ttakttakhaejyeosseumyeon jokesseo.",
+      "en": "I wish my heart would just turn hard."
+    },
+    "related_slugs": [
+      "coffee-prince-2007",
+      "secret-garden-2010",
+      "crash-landing-on-you-2019"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "FtCL2yqXV3M",
+        "type": "trailer",
+        "title": "[내 이름은 김삼순] My Lovely Sam-Soon 15회 하이라이트",
+        "channel": "옛드",
+        "official": false
+      },
+      "ost": {
+        "id": "LD4KhOVm9-8",
+        "title": "[Lyrics Video] Clazziquai(클래지콰이) - She Is",
+        "channel": "SUPER SOUND Bugs!",
+        "official": true
+      },
+      "episode1_free": null,
+      "highlight": null,
+      "behind": null
+    },
+    "awards": [
+      "백상예술대상 TV부문 대상 (2006)",
+      "서울드라마어워즈 미니시리즈 우수상",
+      "MBC 연기대상 대상 (김선아)"
+    ],
+    "records": [
+      "최고 시청률 50.5%",
+      "로맨틱 코미디 사상 최고 시청률 레코드"
+    ]
+  },
+  {
+    "slug": "coffee-prince-2007",
+    "titles": {
+      "ko": "커피프린스 1호점",
+      "en": "The 1st Shop of Coffee Prince",
+      "ja": "コーヒープリンス1号店",
+      "zh": "咖啡王子1號店",
+      "es": "El príncipe del café",
+      "ar": "مقهى الأمير",
+      "de": "Coffee Prince",
+      "pt": "Coffee Prince",
+      "id": "The 1st Shop of Coffee Prince",
+      "hi": "The 1st Shop of Coffee Prince"
+    },
+    "era": "2000s",
+    "year": 2007,
+    "end_year": 2007,
+    "network": [
+      "mbc"
+    ],
+    "global_ott": [
+      "wavve",
+      "viki",
+      "netflix"
+    ],
+    "format": "miniseries",
+    "episodes": 17,
+    "avg_runtime_min": 65,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "romance",
+      "secondary": [
+        "comedy",
+        "human"
+      ],
+      "subgenres": [
+        "romcom",
+        "youth_romance"
+      ]
+    },
+    "tropes": [
+      "hidden_identity",
+      "chaebol",
+      "found_family",
+      "enemies_to_lovers"
+    ],
+    "moods": [
+      "heart_flutter",
+      "warm_healing"
+    ],
+    "ending_type": "happy",
+    "starter_pick": true,
+    "creators": {
+      "writers": [
+        "이정아",
+        "장현주"
+      ],
+      "directors": [
+        "이윤정"
+      ],
+      "cast": [
+        "공유",
+        "윤은혜",
+        "이선균",
+        "채정안"
+      ],
+      "source": "novel",
+      "studios": [
+        "이김프로덕션"
+      ]
+    },
+    "prestige_tags": [
+      "baeksang_winner",
+      "rating_20plus",
+      "hall_of_fame"
+    ],
+    "peak_rating_pct": 29.9,
+    "summary_ko": "생계를 위해 남장하고 꽃미남 카페에 취직한 고은찬과, 그녀를 남자로 알면서도 사랑에 빠지고 마는 사장 최한결. 여름마다 다시 꺼내 보는 청량한 청춘 로코의 정석.",
+    "summary_en": "A tomboy disguises herself as a boy to work at a charming café, throwing its chaebol owner into a heartfelt identity crisis.",
+    "famous_line": {
+      "ko": "네가 남자든 외계인이든 이제 상관 안 해. 갈 데까지 가보자.",
+      "romanized": "Gal dekkaji gaboja.",
+      "en": "Whether you're a man or an alien, I don't care anymore. Let's go all the way."
+    },
+    "related_slugs": [
+      "my-lovely-sam-soon-2005",
+      "goblin-2016",
+      "my-mister-2018"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "qbxW8emjo4w",
+        "type": "trailer",
+        "title": "[#커피프린스 1호점] 몰아보기#1 | ＂야 너 내 애인할래?＂ 애인 대행으로 만나 커피프린스 1호점을 오픈하기까지☕ 한결X은찬의 여름 이야기가 시작됩니다🌿 MBC070702방송",
+        "channel": "옛드",
+        "official": false
+      },
+      "ost": {
+        "id": "VWGZUi5IKM8",
+        "title": "Lalala, It's Love - The Melody (Coffee Prince OST)",
+        "channel": "Mary Francis",
+        "official": false
+      },
+      "episode1_free": null,
+      "highlight": null,
+      "behind": null
+    },
+    "awards": [
+      "백상예술대상 TV부문 신인연출상·최우수연기상 (2008)",
+      "한국PD대상 TV드라마 작품상"
+    ],
+    "records": [
+      "최고 시청률 29.9%",
+      "필리핀·태국·중국 등 다수 국가 공식 리메이크"
+    ]
+  },
+  {
+    "slug": "boys-over-flowers-2009",
+    "titles": {
+      "ko": "꽃보다 남자",
+      "en": "Boys Over Flowers",
+      "ja": "花より男子〜Boys Over Flowers",
+      "zh": "流星花園",
+      "es": "Boys Over Flowers",
+      "ar": "فتيان ما قبل الزهور",
+      "de": "Boys Over Flowers",
+      "pt": "Boys Over Flowers",
+      "id": "Boys Over Flowers",
+      "hi": "बॉयज़ ओवर फ़्लावर्स"
+    },
+    "era": "2000s",
+    "year": 2009,
+    "end_year": 2009,
+    "network": [
+      "kbs2"
+    ],
+    "global_ott": [
+      "netflix",
+      "viki",
+      "kocowa"
+    ],
+    "format": "mid_epic",
+    "episodes": 25,
+    "avg_runtime_min": 65,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "youth",
+      "secondary": [
+        "romance",
+        "comedy"
+      ],
+      "subgenres": [
+        "high_school",
+        "romcom"
+      ]
+    },
+    "tropes": [
+      "chaebol",
+      "enemies_to_lovers",
+      "cinderella",
+      "love_triangle"
+    ],
+    "moods": [
+      "heart_flutter",
+      "laugh_out_loud"
+    ],
+    "ending_type": "happy",
+    "starter_pick": true,
+    "creators": {
+      "writers": [
+        "윤지련"
+      ],
+      "directors": [
+        "전기상"
+      ],
+      "cast": [
+        "이민호",
+        "구혜선",
+        "김현중",
+        "김범"
+      ],
+      "source": "remake",
+      "studios": [
+        "그룹에이트"
+      ]
+    },
+    "prestige_tags": [
+      "baeksang_winner",
+      "rating_30plus"
+    ],
+    "peak_rating_pct": 34.8,
+    "summary_ko": "세탁소 집 딸 금잔디가 상위 1% 재벌 고등학교에 입학해 전설의 F4 리더 구준표와 부딪히며 벌어지는 학원 로맨스. 전 세계 10대·20대 한류 입문작 1순위로 꼽히는 신드롬작.",
+    "summary_en": "A fiery working-class girl stands up to the wealthy F4 clique at an elite high school, becoming a global K-Drama gateway phenomenon.",
+    "famous_line": {
+      "ko": "흰 천과 바람만 있으면 어디든 갈 수 있어.",
+      "romanized": "Huin cheongwa baramman isseumyeon eodideun gal su isseo.",
+      "en": "With just a white sail and the wind, I can go anywhere."
+    },
+    "related_slugs": [
+      "secret-garden-2010",
+      "my-love-from-the-star-2013",
+      "lovely-runner-2024"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "OeM81VxvIRU",
+        "type": "trailer",
+        "title": "[EP5-01] 📢오늘부터 금잔디는 이 구준표의 여자친구임을 공식적으로 발표한다! [꽃보다 남자] | KBS 방송",
+        "channel": "KBS Drama Classic",
+        "official": true
+      },
+      "ost": {
+        "id": "YsRKcKJXQ5A",
+        "title": "T-MAX - Paradise (Boys Over Flowers OST ) (COLOR CODED LYRIC HAN/ROM/ENG)",
+        "channel": "kaneki min",
+        "official": false
+      },
+      "episode1_free": null,
+      "highlight": null,
+      "behind": null
+    },
+    "awards": [
+      "백상예술대상 TV부문 남자신인연기상 (이민호)",
+      "서울드라마어워즈 한류드라마 인기작품상"
+    ],
+    "records": [
+      "최고 시청률 34.8%",
+      "전 세계 10대·20대 한류 입문 1순위 신드롬"
+    ]
+  },
+  {
+    "slug": "queen-seondeok-2009",
+    "titles": {
+      "ko": "선덕여왕",
+      "en": "Queen Seondeok",
+      "ja": "善徳女王",
+      "zh": "善德女王",
+      "es": "Queen Seondeok",
+      "ar": "الملكة سيونديوك",
+      "de": "Queen Seon Duk",
+      "pt": "Queen Seondeok",
+      "id": "Queen Seon Deok",
+      "hi": "क्वीन सियोनडोक"
+    },
+    "era": "2000s",
+    "year": 2009,
+    "end_year": 2009,
+    "network": [
+      "mbc"
+    ],
+    "global_ott": [
+      "wavve",
+      "viki",
+      "youtube_free"
+    ],
+    "format": "long_daily",
+    "episodes": 62,
+    "avg_runtime_min": 65,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "sageuk",
+      "secondary": [
+        "revenge_action"
+      ],
+      "subgenres": [
+        "authentic_sageuk",
+        "political_power"
+      ]
+    },
+    "tropes": [
+      "palace_intrigue",
+      "birth_secret",
+      "womance",
+      "mastermind_revenge"
+    ],
+    "moods": [
+      "cider_thrill",
+      "edge_of_seat"
+    ],
+    "ending_type": "bittersweet",
+    "starter_pick": false,
+    "creators": {
+      "writers": [
+        "김영현",
+        "박상연"
+      ],
+      "directors": [
+        "박홍균",
+        "김근홍"
+      ],
+      "cast": [
+        "이요원",
+        "고현정",
+        "엄태웅",
+        "김남길"
+      ],
+      "source": "true_story",
+      "studios": [
+        "타임박스프로덕션"
+      ]
+    },
+    "prestige_tags": [
+      "baeksang_winner",
+      "rating_30plus",
+      "hall_of_fame"
+    ],
+    "peak_rating_pct": 44.9,
+    "summary_ko": "버려진 쌍둥이 공주 덕만이 신라의 절대 권력자 미실과 치열한 지략전을 벌이며 한국사 최초의 여왕에 오르는 대서사시. 역대 최고의 카리스마 악역 '미실'을 탄생시킨 사극 걸작.",
+    "summary_en": "An abandoned princess outwits the brilliant strategist Mishil in a fierce political battle to become Korea's first reigning queen.",
+    "famous_line": {
+      "ko": "사람을 얻는 자가 천하를 얻고, 시대의 주인이 되는 법이다.",
+      "romanized": "Sarameul eonneun jaga cheonhareul eotgo...",
+      "en": "The one who wins people wins the realm and becomes master of the era."
+    },
+    "related_slugs": [
+      "jewel-in-the-palace-2003",
+      "hur-jun-1999",
+      "kingdom-2019"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "UNu8KBoqrLE",
+        "type": "trailer",
+        "title": "Happy Time, Masterpiece Theater #07, 명작극장 20110911",
+        "channel": "MBCentertainment",
+        "official": true
+      },
+      "ost": {
+        "id": "V1TdB6-fn5Q",
+        "title": "홍광호 - 발밤발밤(선덕여왕OST)COVER +2key",
+        "channel": "로엘Roel",
+        "official": false
+      },
+      "episode1_free": null,
+      "highlight": null,
+      "behind": null
+    },
+    "awards": [
+      "백상예술대상 TV부문 대상 (고현정, 2010)",
+      "서울드라마어워즈 한류드라마 최우수작품상",
+      "MBC 연기대상 대상"
+    ],
+    "records": [
+      "최고 시청률 44.9%",
+      "한국 사극 여성 서사의 정점"
+    ]
+  }
+]

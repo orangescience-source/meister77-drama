@@ -1,0 +1,779 @@
+{
+  "updated_at": "2026-12-26 11:31",
+  "week": "2026-12-20",
+  "source": "Netflix Official Top 10 (Tudum)",
+  "countries": [
+    {
+      "iso": "KR",
+      "ko": "🇰🇷 한국",
+      "en": "South Korea"
+    },
+    {
+      "iso": "US",
+      "ko": "🇺🇸 미국",
+      "en": "United States"
+    },
+    {
+      "iso": "JP",
+      "ko": "🇯🇵 일본",
+      "en": "Japan"
+    },
+    {
+      "iso": "ES",
+      "ko": "🇪🇸 스페인",
+      "en": "Spain"
+    },
+    {
+      "iso": "SA",
+      "ko": "🇸🇦 사우디",
+      "en": "Saudi Arabia"
+    },
+    {
+      "iso": "DE",
+      "ko": "🇩🇪 독일",
+      "en": "Germany"
+    },
+    {
+      "iso": "BR",
+      "ko": "🇧🇷 브라질",
+      "en": "Brazil"
+    },
+    {
+      "iso": "ID",
+      "ko": "🇮🇩 인도네시아",
+      "en": "Indonesia"
+    },
+    {
+      "iso": "IN",
+      "ko": "🇮🇳 인도",
+      "en": "India"
+    },
+    {
+      "iso": "TW",
+      "ko": "🇹🇼 대만",
+      "en": "Taiwan"
+    }
+  ],
+  "netflix": {
+    "JP": [
+      {
+        "rank": 1,
+        "title": "HONEY TRAP",
+        "season": "HONEY TRAP: Season 1",
+        "weeks": 3,
+        "slug": null
+      },
+      {
+        "rank": 2,
+        "title": "Quiztopia",
+        "season": "Quiztopia: Season 1",
+        "weeks": 1,
+        "slug": null
+      },
+      {
+        "rank": 3,
+        "title": "LOST10",
+        "season": "LOST10: Season 1",
+        "weeks": 10,
+        "slug": null
+      },
+      {
+        "rank": 4,
+        "title": "Extraordinary Attorney Minami",
+        "season": "Extraordinary Attorney Minami: Season 1",
+        "weeks": 9,
+        "slug": null
+      },
+      {
+        "rank": 5,
+        "title": "The Apothecary Diaries",
+        "season": "The Apothecary Diaries: Season 3",
+        "weeks": 11,
+        "slug": null
+      },
+      {
+        "rank": 6,
+        "title": "PoliticaLupin",
+        "season": "PoliticaLupin: Season 1",
+        "weeks": 10,
+        "slug": null
+      },
+      {
+        "rank": 7,
+        "title": "Fool Night",
+        "season": "Fool Night: Season 1",
+        "weeks": 4,
+        "slug": null
+      },
+      {
+        "rank": 8,
+        "title": "Vivant",
+        "season": "Vivant: (2023)",
+        "weeks": 23,
+        "slug": null
+      },
+      {
+        "rank": 9,
+        "title": "Lucky Seven",
+        "season": "Lucky Seven: Season 1",
+        "weeks": 1,
+        "slug": null
+      },
+      {
+        "rank": 10,
+        "title": "Scream",
+        "season": "Scream: Season 1",
+        "weeks": 1,
+        "slug": null
+      }
+    ],
+    "IN": [
+      {
+        "rank": 1,
+        "title": "Chiranjeevi’s Megaverse",
+        "season": "Chiranjeevi’s Megaverse: Season 1",
+        "weeks": 1,
+        "slug": null
+      },
+      {
+        "rank": 2,
+        "title": "O Saathi Re: The Shape of Desire",
+        "season": "O Saathi Re: The Shape of Desire: Season 1",
+        "weeks": 3,
+        "slug": null
+      },
+      {
+        "rank": 3,
+        "title": "The Great Indian Kapil Show",
+        "season": "The Great Indian Kapil Show: Season 5",
+        "weeks": 13,
+        "slug": null
+      },
+      {
+        "rank": 4,
+        "title": "Unaccustomed Earth",
+        "season": "Unaccustomed Earth: Season 1",
+        "weeks": 1,
+        "slug": null
+      },
+      {
+        "rank": 5,
+        "title": "Akka: The Protectors",
+        "season": "Akka: The Protectors: Season 1",
+        "weeks": 8,
+        "slug": null
+      },
+      {
+        "rank": 6,
+        "title": "Roadies Rebirth",
+        "season": "Roadies Rebirth: Season 21",
+        "weeks": 10,
+        "slug": null
+      },
+      {
+        "rank": 7,
+        "title": "Chaalchitra: The Sacred Frame",
+        "season": "Chaalchitra: The Sacred Frame: Season 1",
+        "weeks": 3,
+        "slug": null
+      },
+      {
+        "rank": 8,
+        "title": "Trinity",
+        "season": "Trinity: Season 1",
+        "weeks": 3,
+        "slug": null
+      },
+      {
+        "rank": 9,
+        "title": "Raw",
+        "season": "Raw: December 14, 2026",
+        "weeks": 1,
+        "slug": null
+      },
+      {
+        "rank": 10,
+        "title": "From",
+        "season": "From: Season 1",
+        "weeks": 4,
+        "slug": null
+      }
+    ],
+    "DE": [
+      {
+        "rank": 1,
+        "title": "The Murder of JonBenét Ramsey",
+        "season": "The Murder of JonBenét Ramsey: Limited Series",
+        "weeks": 2,
+        "slug": null
+      },
+      {
+        "rank": 2,
+        "title": "Pride and Prejudice",
+        "season": "Pride and Prejudice: Limited Series",
+        "weeks": 3,
+        "slug": null
+      },
+      {
+        "rank": 3,
+        "title": "Trinity",
+        "season": "Trinity: Season 1",
+        "weeks": 3,
+        "slug": null
+      },
+      {
+        "rank": 4,
+        "title": "Grifters",
+        "season": "Grifters: Season 1",
+        "weeks": 2,
+        "slug": null
+      },
+      {
+        "rank": 5,
+        "title": "From",
+        "season": "From: Season 1",
+        "weeks": 4,
+        "slug": null
+      },
+      {
+        "rank": 6,
+        "title": "Hide and See!",
+        "season": "Hide and See!: Limited Series",
+        "weeks": 1,
+        "slug": null
+      },
+      {
+        "rank": 7,
+        "title": "The Cage",
+        "season": "The Cage: Season 2",
+        "weeks": 1,
+        "slug": null
+      },
+      {
+        "rank": 8,
+        "title": "From",
+        "season": "From: Season 2",
+        "weeks": 4,
+        "slug": null
+      },
+      {
+        "rank": 9,
+        "title": "From",
+        "season": "From: Season 3",
+        "weeks": 3,
+        "slug": null
+      },
+      {
+        "rank": 10,
+        "title": "The Body",
+        "season": "The Body: Season 1",
+        "weeks": 6,
+        "slug": null
+      }
+    ],
+    "KR": [
+      {
+        "rank": 1,
+        "title": "Tantara",
+        "season": "Tantara: Limited Series",
+        "weeks": 2,
+        "slug": null
+      },
+      {
+        "rank": 2,
+        "title": "Good Partner",
+        "season": "Good Partner: Season 2",
+        "weeks": 5,
+        "slug": null
+      },
+      {
+        "rank": 3,
+        "title": "Gift",
+        "season": "Gift: Limited Series",
+        "weeks": 3,
+        "slug": null
+      },
+      {
+        "rank": 4,
+        "title": "100 Days of Deception",
+        "season": "100 Days of Deception: Limited Series",
+        "weeks": 11,
+        "slug": null
+      },
+      {
+        "rank": 5,
+        "title": "Nine to Six",
+        "season": "Nine to Six: Season1",
+        "weeks": 4,
+        "slug": null
+      },
+      {
+        "rank": 6,
+        "title": "Sword & Silence",
+        "season": "Sword & Silence: Season 1",
+        "weeks": 6,
+        "slug": null
+      },
+      {
+        "rank": 7,
+        "title": "I am Solo",
+        "season": "I am Solo: Part 34 - 35",
+        "weeks": 11,
+        "slug": null
+      },
+      {
+        "rank": 8,
+        "title": "The Blue Road",
+        "season": "The Blue Road: Limited Series",
+        "weeks": 5,
+        "slug": null
+      },
+      {
+        "rank": 9,
+        "title": "Signal",
+        "season": "Signal: Limited Series",
+        "weeks": 1,
+        "slug": "signal-2016"
+      },
+      {
+        "rank": 10,
+        "title": "Special Ops: Lioness",
+        "season": "Special Ops: Lioness: Season 1",
+        "weeks": 2,
+        "slug": null
+      }
+    ],
+    "ES": [
+      {
+        "rank": 1,
+        "title": "The Murder of JonBenét Ramsey",
+        "season": "The Murder of JonBenét Ramsey: Limited Series",
+        "weeks": 2,
+        "slug": null
+      },
+      {
+        "rank": 2,
+        "title": "Grifters",
+        "season": "Grifters: Season 1",
+        "weeks": 2,
+        "slug": null
+      },
+      {
+        "rank": 3,
+        "title": "Hide and See!",
+        "season": "Hide and See!: Limited Series",
+        "weeks": 1,
+        "slug": null
+      },
+      {
+        "rank": 4,
+        "title": "Trinity",
+        "season": "Trinity: Season 1",
+        "weeks": 3,
+        "slug": null
+      },
+      {
+        "rank": 5,
+        "title": "Beyond Society",
+        "season": "Beyond Society: Limited Series",
+        "weeks": 1,
+        "slug": null
+      },
+      {
+        "rank": 6,
+        "title": "Pride and Prejudice",
+        "season": "Pride and Prejudice: Limited Series",
+        "weeks": 3,
+        "slug": null
+      },
+      {
+        "rank": 7,
+        "title": "Murder in Galicia",
+        "season": "Murder in Galicia: Limited Series",
+        "weeks": 6,
+        "slug": null
+      },
+      {
+        "rank": 8,
+        "title": "The Embassy",
+        "season": "The Embassy: Season 1",
+        "weeks": 1,
+        "slug": null
+      },
+      {
+        "rank": 9,
+        "title": "Welcome to El Bulli",
+        "season": "Welcome to El Bulli: Limited Series",
+        "weeks": 5,
+        "slug": null
+      },
+      {
+        "rank": 10,
+        "title": "The December Breeze",
+        "season": "The December Breeze: Season 1",
+        "weeks": 2,
+        "slug": null
+      }
+    ],
+    "ID": [
+      {
+        "rank": 1,
+        "title": "Tantara",
+        "season": "Tantara: Limited Series",
+        "weeks": 2,
+        "slug": null
+      },
+      {
+        "rank": 2,
+        "title": "Agaskar",
+        "season": "Agaskar: Season 1",
+        "weeks": 1,
+        "slug": null
+      },
+      {
+        "rank": 3,
+        "title": "Sugar Baby",
+        "season": "Sugar Baby: Season 1",
+        "weeks": 3,
+        "slug": null
+      },
+      {
+        "rank": 4,
+        "title": "Gift",
+        "season": "Gift: Limited Series",
+        "weeks": 2,
+        "slug": null
+      },
+      {
+        "rank": 5,
+        "title": "Checkmate Unfiltered",
+        "season": "Checkmate Unfiltered: Season 1",
+        "weeks": 1,
+        "slug": null
+      },
+      {
+        "rank": 6,
+        "title": "Pay Later",
+        "season": "Pay Later: Season 2",
+        "weeks": 7,
+        "slug": null
+      },
+      {
+        "rank": 7,
+        "title": "Dendam Terindah",
+        "season": "Dendam Terindah: Season 1",
+        "weeks": 6,
+        "slug": null
+      },
+      {
+        "rank": 8,
+        "title": "100 Days of Deception",
+        "season": "100 Days of Deception: Limited Series",
+        "weeks": 11,
+        "slug": null
+      },
+      {
+        "rank": 9,
+        "title": "Doctor X: Mafia in White",
+        "season": "Doctor X: Mafia in White: Limited Series",
+        "weeks": 11,
+        "slug": null
+      },
+      {
+        "rank": 10,
+        "title": "From",
+        "season": "From: Season 1",
+        "weeks": 4,
+        "slug": null
+      }
+    ],
+    "BR": [
+      {
+        "rank": 1,
+        "title": "Grifters",
+        "season": "Grifters: Season 1",
+        "weeks": 2,
+        "slug": null
+      },
+      {
+        "rank": 2,
+        "title": "The Murder of JonBenét Ramsey",
+        "season": "The Murder of JonBenét Ramsey: Limited Series",
+        "weeks": 2,
+        "slug": null
+      },
+      {
+        "rank": 3,
+        "title": "The Rookie",
+        "season": "The Rookie: Season 8",
+        "weeks": 1,
+        "slug": null
+      },
+      {
+        "rank": 4,
+        "title": "Hide and See!",
+        "season": "Hide and See!: Limited Series",
+        "weeks": 1,
+        "slug": null
+      },
+      {
+        "rank": 5,
+        "title": "The Chosen",
+        "season": "The Chosen: Season 6",
+        "weeks": 2,
+        "slug": null
+      },
+      {
+        "rank": 6,
+        "title": "Trinity",
+        "season": "Trinity: Season 1",
+        "weeks": 3,
+        "slug": null
+      },
+      {
+        "rank": 7,
+        "title": "Pride and Prejudice",
+        "season": "Pride and Prejudice: Limited Series",
+        "weeks": 3,
+        "slug": null
+      },
+      {
+        "rank": 8,
+        "title": "Lottie Dottie Chicken",
+        "season": "Lottie Dottie Chicken: 2ª temporada",
+        "weeks": 138,
+        "slug": null
+      },
+      {
+        "rank": 9,
+        "title": "Stranded with my Mother-in-Law",
+        "season": "Stranded with my Mother-in-Law: Season 4",
+        "weeks": 4,
+        "slug": null
+      },
+      {
+        "rank": 10,
+        "title": "The Body",
+        "season": "The Body: Season 1",
+        "weeks": 6,
+        "slug": null
+      }
+    ],
+    "SA": [
+      {
+        "rank": 1,
+        "title": "Chasing Shadows",
+        "season": "Chasing Shadows: Season 1",
+        "weeks": 1,
+        "slug": null
+      },
+      {
+        "rank": 2,
+        "title": "Special Ops: Lioness",
+        "season": "Special Ops: Lioness: Season 1",
+        "weeks": 2,
+        "slug": null
+      },
+      {
+        "rank": 3,
+        "title": "The Murder of JonBenét Ramsey",
+        "season": "The Murder of JonBenét Ramsey: Limited Series",
+        "weeks": 1,
+        "slug": null
+      },
+      {
+        "rank": 4,
+        "title": "Special Ops: Lioness",
+        "season": "Special Ops: Lioness: Season 2",
+        "weeks": 2,
+        "slug": null
+      },
+      {
+        "rank": 5,
+        "title": "Banat Al Bomb",
+        "season": "Banat Al Bomb: Season 1",
+        "weeks": 2,
+        "slug": null
+      },
+      {
+        "rank": 6,
+        "title": "Trinity",
+        "season": "Trinity: Season 1",
+        "weeks": 3,
+        "slug": null
+      },
+      {
+        "rank": 7,
+        "title": "Pride and Prejudice",
+        "season": "Pride and Prejudice: Limited Series",
+        "weeks": 3,
+        "slug": null
+      },
+      {
+        "rank": 8,
+        "title": "Tantara",
+        "season": "Tantara: Limited Series",
+        "weeks": 1,
+        "slug": null
+      },
+      {
+        "rank": 9,
+        "title": "100 Days of Deception",
+        "season": "100 Days of Deception: Limited Series",
+        "weeks": 10,
+        "slug": null
+      },
+      {
+        "rank": 10,
+        "title": "Jinn Wedding",
+        "season": "Jinn Wedding: Season 1",
+        "weeks": 6,
+        "slug": null
+      }
+    ],
+    "US": [
+      {
+        "rank": 1,
+        "title": "The Murder of JonBenét Ramsey",
+        "season": "The Murder of JonBenét Ramsey: Limited Series",
+        "weeks": 2,
+        "slug": null
+      },
+      {
+        "rank": 2,
+        "title": "Raising The Cannons",
+        "season": "Raising The Cannons: Season 1",
+        "weeks": 1,
+        "slug": null
+      },
+      {
+        "rank": 3,
+        "title": "The Hunting Wives",
+        "season": "The Hunting Wives: Season 2",
+        "weeks": 4,
+        "slug": null
+      },
+      {
+        "rank": 4,
+        "title": "Danny Go!",
+        "season": "Danny Go!: Season 3",
+        "weeks": 4,
+        "slug": null
+      },
+      {
+        "rank": 5,
+        "title": "Trinity",
+        "season": "Trinity: Season 1",
+        "weeks": 3,
+        "slug": null
+      },
+      {
+        "rank": 6,
+        "title": "Raw",
+        "season": "Raw: December 14, 2026",
+        "weeks": 1,
+        "slug": null
+      },
+      {
+        "rank": 7,
+        "title": "WWE Raw: John Cena Classic",
+        "season": "N/A",
+        "weeks": 1,
+        "slug": null
+      },
+      {
+        "rank": 8,
+        "title": "Pride and Prejudice",
+        "season": "Pride and Prejudice: Limited Series",
+        "weeks": 3,
+        "slug": null
+      },
+      {
+        "rank": 9,
+        "title": "Eastbound & Down",
+        "season": "Eastbound & Down: Season 1",
+        "weeks": 1,
+        "slug": null
+      },
+      {
+        "rank": 10,
+        "title": "Ms. Rachel",
+        "season": "Ms. Rachel: Season 1",
+        "weeks": 67,
+        "slug": null
+      }
+    ],
+    "TW": [
+      {
+        "rank": 1,
+        "title": "Our Blues",
+        "season": "Our Blues: Season 1",
+        "weeks": 3,
+        "slug": null
+      },
+      {
+        "rank": 2,
+        "title": "Tantara",
+        "season": "Tantara: Limited Series",
+        "weeks": 2,
+        "slug": null
+      },
+      {
+        "rank": 3,
+        "title": "Gift",
+        "season": "Gift: Limited Series",
+        "weeks": 2,
+        "slug": null
+      },
+      {
+        "rank": 4,
+        "title": "100 Days of Deception",
+        "season": "100 Days of Deception: Limited Series",
+        "weeks": 10,
+        "slug": null
+      },
+      {
+        "rank": 5,
+        "title": "The Apothecary Diaries",
+        "season": "The Apothecary Diaries: Season 3",
+        "weeks": 11,
+        "slug": null
+      },
+      {
+        "rank": 6,
+        "title": "Fool Night",
+        "season": "Fool Night: Season 1",
+        "weeks": 4,
+        "slug": null
+      },
+      {
+        "rank": 7,
+        "title": "River of No Return",
+        "season": "River of No Return: Season 1",
+        "weeks": 4,
+        "slug": null
+      },
+      {
+        "rank": 8,
+        "title": "Special Ops: Lioness",
+        "season": "Special Ops: Lioness: Season 1",
+        "weeks": 2,
+        "slug": null
+      },
+      {
+        "rank": 9,
+        "title": "The Story Untold",
+        "season": "The Story Untold: Season 1",
+        "weeks": 2,
+        "slug": null
+      },
+      {
+        "rank": 10,
+        "title": "Miracles of the ER",
+        "season": "Miracles of the ER: Season 1",
+        "weeks": 6,
+        "slug": null
+      }
+    ]
+  }
+}

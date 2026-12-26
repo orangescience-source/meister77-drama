@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="K-DRAMA FOREST">
+  <meta name="theme-color" content="#19532b">
+  <title>작가 · 감독 · 제작사 · 배우 모아보기 · K-DRAMA FOREST</title>
+  <meta name="description" content="한국 드라마 작가, 감독, 제작사, 배우별로 모든 참여작을 한눈에 모아보세요.">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css">
+  
+  <script src="/assets/i18n-dict.js" defer></script>
+  <script src="/assets/i18n.js" defer></script>
+  <script src="/assets/yt-lite.js" defer></script>
+  <script src="/assets/app.js" defer></script>
+  <script src="/assets/journal.js" defer></script>
+  <script src="/assets/archive_rankings.js" defer></script>
+  <script src="/assets/forest.js" defer></script>
+  <script src="/assets/personalize.js" defer></script>
+  <script src="/assets/creators.js" defer></script>
+  <script src="/assets/pwa.js" defer></script>
+  <script src="/assets/ads-config.js" defer></script>
+  <script src="/assets/counter.js" defer></script>
+  <script src="/assets/roulette.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/" class="brand" aria-label="K-DRAMA FOREST">
+        <span class="brand-wordmark">🌲 K-DRAMA FOREST</span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="/" class="" data-i18n="navHome">홈</a>
+<a href="/forest/" class="" data-i18n="navForest">드라마 숲</a>
+<a href="/catalog/" class="" data-i18n="navCatalog">8축 백과</a>
+<a href="/archive/" class="" data-i18n="navArchive">전수 아카이브</a>
+<a href="/rankings/" class="" data-i18n="navRankings">글로벌 순위</a>
+<a href="/creators/" class="active" data-i18n="navCreators">작가·제작사</a>
+<a href="/me/" class="" data-i18n="navMe">내 노트</a>
+      </nav>
+      <div style="display:flex;align-items:center;gap:8px">
+        <button type="button" class="btn btn-ghost btn-sm" data-install-app data-i18n="btnInstallApp">📱 앱 설치</button>
+        <select id="langSelect" class="lang-select" aria-label="Language"></select>
+      </div>
+    </div>
+  </header>
+  <main class="container">
+    
+<div class="section-head">
+  <div>
+    <h1 style="margin:0;font-size:1.75rem" data-i18n="creatorsTitle">🎬 작가 · 감독 · 제작사 · 배우별 모아보기</h1>
+    <p class="section-sub" data-i18n="creatorsSub">이름이나 제작사를 클릭하면 해당 인물·스튜디오의 모든 참여작을 한눈에 모아봅니다.</p>
+  </div>
+</div>
+
+<section id="creatorDetail" class="block-card" style="display:none;border:2px solid var(--carrot);background:var(--cream)"></section>
+
+<section class="block-card">
+  <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px">
+    <button type="button" class="btn btn-ghost btn-sm is-active" data-role-tab="all" data-i18n="optAll">전체</button>
+    <button type="button" class="btn btn-ghost btn-sm" data-role-tab="writer" data-i18n="lblWriter">작가</button>
+    <button type="button" class="btn btn-ghost btn-sm" data-role-tab="director" data-i18n="lblDirector">감독</button>
+    <button type="button" class="btn btn-ghost btn-sm" data-role-tab="studio" data-i18n="lblStudio">제작사</button>
+    <button type="button" class="btn btn-ghost btn-sm" data-role-tab="cast" data-i18n="lblCast">주요 출연진</button>
+  </div>
+  <input id="creatorSearch" class="filter-select" type="search" data-i18n-placeholder="creatorsSearchPh" placeholder="작가·감독·제작사·배우 이름 검색" style="margin-bottom:8px">
+  <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:10px"><span style="font-size:0.78rem;font-weight:800;color:var(--carrot)" data-i18n="trendingLabel">🔥 자주 찾는 배우·키워드:</span><a href="/catalog/?q=배용준" class="chip" style="padding:4px 11px;font-size:0.78rem" data-ko="배용준(욘사마)" data-en="Bae Yong-joon (Yonsama)">배용준(욘사마)</a><a href="/catalog/?q=아이유" class="chip" style="padding:4px 11px;font-size:0.78rem" data-ko="아이유(IU)" data-en="IU (Lee Ji-eun)">아이유(IU)</a><a href="/catalog/?q=공유" class="chip" style="padding:4px 11px;font-size:0.78rem" data-ko="공유" data-en="Gong Yoo">공유</a><a href="/catalog/?q=현빈" class="chip" style="padding:4px 11px;font-size:0.78rem" data-ko="현빈" data-en="Hyun Bin">현빈</a><a href="/catalog/?q=송혜교" class="chip" style="padding:4px 11px;font-size:0.78rem" data-ko="송혜교" data-en="Song Hye-kyo">송혜교</a><a href="/catalog/?q=박보검" class="chip" style="padding:4px 11px;font-size:0.78rem" data-ko="박보검" data-en="Park Bo-gum">박보검</a><a href="/catalog/?q=이정재" class="chip" style="padding:4px 11px;font-size:0.78rem" data-ko="이정재" data-en="Lee Jung-jae">이정재</a><a href="/catalog/?q=변우석" class="chip" style="padding:4px 11px;font-size:0.78rem" data-ko="변우석" data-en="Byeon Woo-seok">변우석</a><a href="/creators/?name=김은숙" class="chip" style="padding:4px 11px;font-size:0.78rem" data-ko="김은숙 작가" data-en="Kim Eun-sook">김은숙 작가</a><a href="/creators/?name=스튜디오드래곤" class="chip" style="padding:4px 11px;font-size:0.78rem" data-ko="스튜디오드래곤" data-en="Studio Dragon">스튜디오드래곤</a></div>
+  <div id="creatorsIndex" class="pill-row" style="margin-top:14px"></div>
+</section>
+
+  </main>
+  <footer class="site-footer">
+    <p data-i18n="footerNote" style="margin:0 0 8px">K-DRAMA FOREST · 모든 영상은 유튜브 공식 임베드로 재생되며 저작권은 각 권리사에 있습니다.</p>
+    <p id="siteVisitCounter" style="margin:0 0 10px;font-size:0.82rem;color:var(--muted);font-weight:700"></p>
+    <nav aria-label="Legal links" style="display:flex;justify-content:center;gap:16px;flex-wrap:wrap;font-size:0.84rem">
+      <a href="/legal/" class="more-link" data-i18n="navLegal">저작권·라이선스</a>
+      <a href="/terms/" class="more-link" data-i18n="navTerms">이용약관·게시중단</a>
+      <a href="/privacy/" class="more-link" data-i18n="navPrivacy">개인정보처리방침</a>
+      <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer" style="color:var(--muted)">YouTube Terms</a>
+      <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" style="color:var(--muted)">Google Privacy</a>
+    </nav>
+  </footer>
+  <nav class="mobile-tabbar" aria-label="Mobile app navigation">
+    <a href="/" class=""><span class="tab-ic">🏠</span><span data-i18n="navHome">홈</span></a>
+    <a href="/forest/" class=""><span class="tab-ic">🌲</span><span data-i18n="navForest">드라마 숲</span></a>
+    <a href="/catalog/" class=""><span class="tab-ic">📚</span><span data-i18n="navCatalog">8축 백과</span></a>
+    <a href="/rankings/" class=""><span class="tab-ic">🌍</span><span data-i18n="navRankings">글로벌 순위</span></a>
+    <a href="/me/" class=""><span class="tab-ic">📝</span><span data-i18n="navMe">내 노트</span></a>
+  </nav>
+</body>
+</html>

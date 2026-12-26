@@ -1,0 +1,13 @@
+name = "kdrama-forest-api"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+# 배포 전: wrangler d1 create kdrama-forest-db 실행 후 database_id 기입
+[[d1_databases]]
+binding = "DB"
+database_name = "kdrama-forest-db"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+
+# 배포 전: wrangler secret put TURNSTILE_SECRET_KEY 로 Cloudflare Turnstile 비밀키 등록
+[vars]
+ALLOWED_ORIGIN = "https://drama.meister77.com"

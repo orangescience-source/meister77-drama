@@ -1,0 +1,36 @@
+{
+  "aliases": {
+    "배용준": ["욘사마", "bae yong-joon", "bae yong joon", "yonsama", "ヨン様", "ペ・ヨンジュン", "裴勇俊"],
+    "아이유": ["iu", "이지은", "lee ji-eun", "lee jieun", "アイユー", "李知恩"],
+    "공유": ["gong yoo", "공지철", "コン・ユ", "孔刘"],
+    "현빈": ["hyun bin", "김태평", "ヒョンビン", "玄彬"],
+    "손예진": ["son ye-jin", "son yejin", "ソン・イェジン", "孙艺珍"],
+    "송혜교": ["song hye-kyo", "song hyekyo", "ソン・ヘギョ", "宋慧乔"],
+    "박보검": ["park bo-gum", "park bogum", "パク・ボゴム", "朴宝剑"],
+    "이정재": ["lee jung-jae", "lee jungjae", "イ・ジョンジェ", "李政宰"],
+    "김수현": ["kim soo-hyun", "kim soohyun", "キム・スヒョン", "金秀贤"],
+    "김지원": ["kim ji-won", "kim jiwon", "キム・ジウォン", "金智媛"],
+    "변우석": ["byeon woo-seok", "byun wooseok", "ビョン・ウソク", "边佑锡"],
+    "김혜윤": ["kim hye-yoon", "kim hyeyoon", "キム・ヘユン", "金惠奫"],
+    "박은빈": ["park eun-bin", "park eunbin", "パク・ウンビン", "朴恩斌"],
+    "이영애": ["lee young-ae", "이영애", "장금이", "イ・ヨンエ", "李英爱"],
+    "이민호": ["lee min-ho", "lee minho", "구준표", "イ・ミンホ", "李敏镐"],
+    "전지현": ["jun ji-hyun", "gianna jun", "천송이", "チョン・ジヒョン", "全智贤"],
+    "이선균": ["lee sun-kyun", "이선균", "イ・ソンギュン", "李善均"],
+    "조정석": ["jo jung-suk", "チョ・ジョンソク", "曹政奭"],
+    "김고은": ["kim go-eun", "김고은", "キム・ゴウン", "金高银"],
+    "이동욱": ["lee dong-wook", "저승사자", "イ・ドンウク", "李栋旭"]
+  },
+  "trending_keywords": [
+    { "label_ko": "배용준(욘사마)", "label_en": "Bae Yong-joon (Yonsama)", "q": "배용준", "type": "actor" },
+    { "label_ko": "아이유(IU)", "label_en": "IU (Lee Ji-eun)", "q": "아이유", "type": "actor" },
+    { "label_ko": "공유", "label_en": "Gong Yoo", "q": "공유", "type": "actor" },
+    { "label_ko": "현빈", "label_en": "Hyun Bin", "q": "현빈", "type": "actor" },
+    { "label_ko": "송혜교", "label_en": "Song Hye-kyo", "q": "송혜교", "type": "actor" },
+    { "label_ko": "박보검", "label_en": "Park Bo-gum", "q": "박보검", "type": "actor" },
+    { "label_ko": "이정재", "label_en": "Lee Jung-jae", "q": "이정재", "type": "actor" },
+    { "label_ko": "변우석", "label_en": "Byeon Woo-seok", "q": "변우석", "type": "actor" },
+    { "label_ko": "김은숙 작가", "label_en": "Kim Eun-sook", "q": "김은숙", "type": "creator" },
+    { "label_ko": "스튜디오드래곤", "label_en": "Studio Dragon", "q": "스튜디오드래곤", "type": "creator" }
+  ]
+}

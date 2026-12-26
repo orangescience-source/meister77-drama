@@ -1,0 +1,1046 @@
+[
+  {
+    "slug": "kingdom-2019",
+    "titles": {
+      "ko": "킹덤",
+      "en": "Kingdom",
+      "ja": "キングダム（韓国TVシリーズ）",
+      "zh": "尸战朝鲜",
+      "es": "Kingdom",
+      "ar": "المملكة",
+      "de": "Kingdom",
+      "pt": "Kingdom",
+      "id": "Kingdom",
+      "hi": "किंगडम (दक्षिण कोरियाई टीवी सीरीज़)"
+    },
+    "era": "2020s",
+    "year": 2019,
+    "end_year": 2020,
+    "network": [
+      "netflix"
+    ],
+    "global_ott": [
+      "netflix"
+    ],
+    "format": "seasonal",
+    "episodes": 12,
+    "avg_runtime_min": 50,
+    "status": "completed",
+    "rating": "19+",
+    "genres": {
+      "primary": "horror",
+      "secondary": [
+        "sageuk",
+        "revenge_action"
+      ],
+      "subgenres": [
+        "zombie_creature",
+        "fantasy_sageuk",
+        "disaster_survival"
+      ]
+    },
+    "tropes": [
+      "palace_intrigue",
+      "corruption_fight",
+      "survival_game"
+    ],
+    "moods": [
+      "edge_of_seat",
+      "dark_intense"
+    ],
+    "ending_type": "open",
+    "starter_pick": true,
+    "creators": {
+      "writers": [
+        "김은희"
+      ],
+      "directors": [
+        "김성훈",
+        "박인제"
+      ],
+      "cast": [
+        "주지훈",
+        "류승룡",
+        "배두나"
+      ],
+      "source": "webtoon",
+      "studios": [
+        "에이스토리"
+      ]
+    },
+    "prestige_tags": [
+      "netflix_top10",
+      "hall_of_fame"
+    ],
+    "peak_rating_pct": null,
+    "summary_ko": "죽었던 왕이 되살아나고 굶주린 백성들이 역병으로 괴물이 되어가는 조선, 반역자로 몰린 세자 이창이 진실을 쫓는다. 전 세계에 'K-좀비'와 조선 갓 열풍을 일으킨 넷플릭스 최초의 한국 오리지널 시리즈.",
+    "summary_en": "In plague-stricken Joseon, a crown prince uncovers a deadly conspiracy as the dead rise to devour the living—launching the global K-Zombie phenomenon.",
+    "famous_line": {
+      "ko": "배가 고파서 그랬습니다.",
+      "romanized": "Baega gopaseo geuraetseumnida.",
+      "en": "We did it because we were starving."
+    },
+    "related_slugs": [
+      "signal-2016",
+      "squid-game-2021",
+      "queen-seondeok-2009"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "x-YJTJsVQ_0",
+        "type": "trailer",
+        "title": "킹덤 | 메인 예고편 [HD] | Netflix",
+        "channel": "Netflix Korea 넷플릭스 코리아",
+        "official": true
+      },
+      "ost": {
+        "id": "4l-yByZpaaM",
+        "title": "Kingdom | Official Trailer [HD] | Netflix",
+        "channel": "Netflix",
+        "official": true
+      },
+      "episode1_free": null,
+      "highlight": null,
+      "behind": null
+    },
+    "awards": [
+      "뉴욕타임스(NYT) 선정 '2020 최고의 인터내셔널 TV쇼 Top 10'",
+      "아시아콘텐츠어워즈(ACA) 작가상·기술상"
+    ],
+    "records": [
+      "넷플릭스 최초의 한국 오리지널 시리즈",
+      "전 세계 'K-좀비' 및 조선 갓 문화 열풍"
+    ]
+  },
+  {
+    "slug": "hospital-playlist-2020",
+    "titles": {
+      "ko": "슬기로운 의사생활",
+      "en": "Hospital Playlist",
+      "ja": "賢い医師生活",
+      "zh": "机智医生生活",
+      "es": "Pasillos de hospital",
+      "ar": "قائمة تشغيل المستشفى",
+      "de": "Hospital Playlist",
+      "pt": "Hospital Playlist",
+      "id": "Hospital Playlist",
+      "hi": "Hospital Playlist"
+    },
+    "era": "2020s",
+    "year": 2020,
+    "end_year": 2021,
+    "network": [
+      "tvn"
+    ],
+    "global_ott": [
+      "netflix",
+      "tving"
+    ],
+    "format": "seasonal",
+    "episodes": 24,
+    "avg_runtime_min": 85,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "professional",
+      "secondary": [
+        "human",
+        "music_art"
+      ],
+      "subgenres": [
+        "medical",
+        "slice_of_life",
+        "classical_band"
+      ]
+    },
+    "tropes": [
+      "hospital_er",
+      "found_family",
+      "childhood_friends",
+      "food_comfort"
+    ],
+    "moods": [
+      "warm_healing",
+      "laugh_out_loud"
+    ],
+    "ending_type": "happy",
+    "starter_pick": true,
+    "creators": {
+      "writers": [
+        "이우정"
+      ],
+      "directors": [
+        "신원호"
+      ],
+      "cast": [
+        "조정석",
+        "유연석",
+        "정경호",
+        "김대명",
+        "전미도"
+      ],
+      "source": "original",
+      "studios": [
+        "에그이즈커밍",
+        "CJ ENM"
+      ]
+    },
+    "prestige_tags": [
+      "netflix_top10",
+      "hall_of_fame"
+    ],
+    "peak_rating_pct": 14.1,
+    "summary_ko": "의대 99학번 동기 다섯 명이 같은 병원에서 생사의 현장을 지키며 틈날 때마다 밴드 합주를 하는 따뜻한 메디컬 휴먼극. 매 회 라이브 연주와 유쾌한 케미로 사랑받는 대표 힐링 시즌제 드라마.",
+    "summary_en": "Five longtime friends who are doctors at the same hospital share the joys and heartbreaks of medicine—and unwind by playing in a band together.",
+    "famous_line": {
+      "ko": "의사가 환자에게 해줄 수 있는 가장 확실한 말은 '최선을 다하겠습니다' 하나뿐이야.",
+      "romanized": "Choeseoneul dahagetseumnida.",
+      "en": "The only promise a doctor can truly make is: 'I will do my absolute best.'"
+    },
+    "related_slugs": [
+      "reply-1988-2015",
+      "extraordinary-attorney-woo-2022",
+      "my-mister-2018"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "GaI0e2N8zHc",
+        "type": "trailer",
+        "title": "[종합 예고] '오늘도 소중한 생명 꼭 살립시다' 평범하지만 특별한 이야기 | 슬기로운 의사생활 Hospital Playlist EP.0",
+        "channel": "tvN DRAMA",
+        "official": true
+      },
+      "ost": {
+        "id": "boPnvWOTtgo",
+        "title": "조정석 - 아로하 [슬기로운 의사생활 OST] [가사/Lyrics]",
+        "channel": "웅키",
+        "official": false
+      },
+      "episode1_free": null,
+      "highlight": null,
+      "behind": null
+    },
+    "awards": [
+      "브랜드 고객충성도 대상 드라마 부문",
+      "MAMA·멜론뮤직어워드 베스트 OST상 (아로하)"
+    ],
+    "records": [
+      "시즌 1·2 연속 넷플릭스 글로벌 비영어 TV TOP 10 진입"
+    ]
+  },
+  {
+    "slug": "squid-game-2021",
+    "titles": {
+      "ko": "오징어 게임",
+      "en": "Squid Game",
+      "ja": "イカゲーム",
+      "zh": "鱿鱼游戏",
+      "es": "El juego del calamar",
+      "ar": "لعبة الحبار",
+      "de": "Squid Game",
+      "pt": "Round 6",
+      "id": "Squid Game",
+      "hi": "स्क्विड गेम"
+    },
+    "era": "2020s",
+    "year": 2021,
+    "end_year": 2025,
+    "network": [
+      "netflix"
+    ],
+    "global_ott": [
+      "netflix"
+    ],
+    "format": "seasonal",
+    "episodes": 16,
+    "avg_runtime_min": 55,
+    "status": "completed",
+    "rating": "19+",
+    "genres": {
+      "primary": "revenge_action",
+      "secondary": [
+        "thriller"
+      ],
+      "subgenres": [
+        "disaster_survival",
+        "psychological"
+      ]
+    },
+    "tropes": [
+      "survival_game",
+      "class_divide",
+      "social_satire",
+      "twist_ending"
+    ],
+    "moods": [
+      "edge_of_seat",
+      "dark_intense"
+    ],
+    "ending_type": "bittersweet",
+    "starter_pick": true,
+    "creators": {
+      "writers": [
+        "황동혁"
+      ],
+      "directors": [
+        "황동혁"
+      ],
+      "cast": [
+        "이정재",
+        "박해수",
+        "정호연",
+        "이병헌"
+      ],
+      "source": "original",
+      "studios": [
+        "싸이런픽쳐스"
+      ]
+    },
+    "prestige_tags": [
+      "emmy_global",
+      "baeksang_winner",
+      "netflix_top10",
+      "hall_of_fame"
+    ],
+    "peak_rating_pct": null,
+    "summary_ko": "456억 원의 상금이 걸린 의문의 서바이벌에 참가한 456명이 한국 전통 놀이를 목숨 걸고 치르는 충격적 생존극. 비영어권 최초 에미상 감독상·남우주연상 석권 및 넷플릭스 역대 시청 1위 대기록작.",
+    "summary_en": "456 debt-ridden players risk their lives in deadly versions of Korean childhood games for 45.6 billion won—becoming Netflix's biggest global phenomenon.",
+    "famous_line": {
+      "ko": "우린 깐부잖아.",
+      "romanized": "Urin kkanbujana.",
+      "en": "We are Gganbu, aren't we?"
+    },
+    "related_slugs": [
+      "kingdom-2019",
+      "the-glory-2022",
+      "sky-castle-2018"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "b96oSVw75lA",
+        "type": "trailer",
+        "title": "오징어 게임 | 공식 예고편 | 넷플릭스",
+        "channel": "Netflix Korea 넷플릭스 코리아",
+        "official": true
+      },
+      "ost": {
+        "id": "oqxAJKy0ii4",
+        "title": "Squid Game | Official Trailer | Netflix",
+        "channel": "Netflix",
+        "official": true
+      },
+      "episode1_free": null,
+      "highlight": null,
+      "behind": null
+    },
+    "awards": [
+      "미국 프라임타임 에미상 감독상(황동혁)·남우주연상(이정재) 포함 6관왕 (비영어권 사상 최초)",
+      "미국 골든글로브 TV부문 남우조연상 (오영수)",
+      "미국 배우조합상(SAG) 남우주연상·여우주연상·스턴트앙상블 3관왕",
+      "크리틱스 초이스 어워즈 최우수 외국어시리즈상·남우주연상",
+      "백상예술대상 TV부문 대상 (2022)"
+    ],
+    "records": [
+      "넷플릭스 역대 전 세계 시청 시간·시청 수 사상 1위 (94개국 1위)",
+      "글로벌 K-콘텐츠 역사를 바꾼 신드롬"
+    ]
+  },
+  {
+    "slug": "extraordinary-attorney-woo-2022",
+    "titles": {
+      "ko": "이상한 변호사 우영우",
+      "en": "Extraordinary Attorney Woo",
+      "ja": "ウ・ヨンウ弁護士は天才肌",
+      "zh": "奇怪的律师禹英雨",
+      "es": "Woo, una abogada extraordinaria",
+      "ar": "المحامية الاستثنائية وو",
+      "de": "Extraordinary Attorney Woo",
+      "pt": "Uma Advogada Extraordinária",
+      "id": "Extraordinary Attorney Woo",
+      "hi": "Extraordinary Attorney Woo"
+    },
+    "era": "2020s",
+    "year": 2022,
+    "end_year": 2022,
+    "network": [
+      "ena"
+    ],
+    "global_ott": [
+      "netflix"
+    ],
+    "format": "miniseries",
+    "episodes": 16,
+    "avg_runtime_min": 70,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "professional",
+      "secondary": [
+        "human",
+        "romance"
+      ],
+      "subgenres": [
+        "legal",
+        "slice_of_life"
+      ]
+    },
+    "tropes": [
+      "courtroom",
+      "underdog_rise",
+      "found_family",
+      "birth_secret"
+    ],
+    "moods": [
+      "warm_healing",
+      "cider_thrill"
+    ],
+    "ending_type": "happy",
+    "starter_pick": true,
+    "creators": {
+      "writers": [
+        "문지원"
+      ],
+      "directors": [
+        "유인식"
+      ],
+      "cast": [
+        "박은빈",
+        "강태오",
+        "강기영"
+      ],
+      "source": "original",
+      "studios": [
+        "에이스토리",
+        "KT스튜디오지니"
+      ]
+    },
+    "prestige_tags": [
+      "baeksang_winner",
+      "netflix_top10"
+    ],
+    "peak_rating_pct": 17.5,
+    "summary_ko": "천재적인 두뇌와 자폐 스펙트럼을 동시에 가진 신입 변호사 우영우가 편견을 깨고 기발한 시선으로 사건을 해결해 나가는 대형 로펌 성장기. 신생 채널 ENA의 기적과 글로벌 넷플릭스 1위를 동시에 일군 힐링 법정극.",
+    "summary_en": "A brilliant rookie attorney on the autism spectrum tackles courtroom cases with unique insight, empathy, and a love for whales.",
+    "famous_line": {
+      "ko": "제 이름은 똑바로 읽어도 거꾸로 읽어도 우영우입니다.",
+      "romanized": "Je ireumeun ttokbaro ilgeodo geokkuro ilgeodo Woo Young-woo-imnida.",
+      "en": "My name is Woo Young-woo, whether read forward or backward."
+    },
+    "related_slugs": [
+      "hospital-playlist-2020",
+      "misaeng-2014",
+      "lovely-runner-2024"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "JQ2rukD8B8U",
+        "type": "trailer",
+        "title": "[이상한 변호사 우영우] 메인 예고편 공개!",
+        "channel": "스튜디오지니",
+        "official": true
+      },
+      "ost": {
+        "id": "Zwhr2cmyX90",
+        "title": "[이상한 변호사 우영우 OST] Part.1 김종완(of NELL) - 용기(Brave) (Official)",
+        "channel": "에이스토리 ASTORY",
+        "official": true
+      },
+      "episode1_free": null,
+      "highlight": null,
+      "behind": null
+    },
+    "awards": [
+      "백상예술대상 TV부문 대상 (박은빈)·연출상 (2023)",
+      "미국 크리틱스 초이스 어워즈 최우수 외국어시리즈상 노미네이트",
+      "아시아콘텐츠어워즈(ACA) 베스트 콘텐츠상·여자배우상"
+    ],
+    "records": [
+      "0.9%에서 17.5%로 19배 상승(ENA 역대 최고)",
+      "넷플릭스 글로벌 비영어 TV 7주 1위"
+    ]
+  },
+  {
+    "slug": "the-glory-2022",
+    "titles": {
+      "ko": "더 글로리",
+      "en": "The Glory",
+      "ja": "ザ・グローリー～輝かしき復讐～",
+      "zh": "黑暗荣耀",
+      "es": "La gloria",
+      "ar": "المجد",
+      "de": "The Glory",
+      "pt": "A Lição",
+      "id": "The Glory",
+      "hi": "The Glory"
+    },
+    "era": "2020s",
+    "year": 2022,
+    "end_year": 2023,
+    "network": [
+      "netflix"
+    ],
+    "global_ott": [
+      "netflix"
+    ],
+    "format": "miniseries",
+    "episodes": 16,
+    "avg_runtime_min": 55,
+    "status": "completed",
+    "rating": "19+",
+    "genres": {
+      "primary": "revenge_action",
+      "secondary": [
+        "thriller"
+      ],
+      "subgenres": [
+        "school_revenge",
+        "cider_revenge",
+        "psychological"
+      ]
+    },
+    "tropes": [
+      "school_bullying",
+      "mastermind_revenge",
+      "class_divide",
+      "corruption_fight"
+    ],
+    "moods": [
+      "cider_thrill",
+      "dark_intense"
+    ],
+    "ending_type": "happy",
+    "starter_pick": true,
+    "creators": {
+      "writers": [
+        "김은숙"
+      ],
+      "directors": [
+        "안길호"
+      ],
+      "cast": [
+        "송혜교",
+        "이도현",
+        "임지연",
+        "염혜란"
+      ],
+      "source": "original",
+      "studios": [
+        "화앤담픽쳐스",
+        "스튜디오드래곤"
+      ]
+    },
+    "prestige_tags": [
+      "baeksang_winner",
+      "blue_dragon",
+      "netflix_top10",
+      "hall_of_fame"
+    ],
+    "peak_rating_pct": null,
+    "summary_ko": "유년 시절 폭력으로 영혼까지 부서진 문동은이 온 생을 걸어 가해자들에게 치밀하고 우아한 복수를 완성해 가는 이야기. 김은숙 작가의 첫 본격 장르물 도전이자 사이다 복수극의 새로운 기준.",
+    "summary_en": "Years after surviving horrific school violence, Moon Dong-eun puts an elaborate, cold-blooded revenge scheme into motion against her tormentors.",
+    "famous_line": {
+      "ko": "오늘부터 내 꿈은 너야. 우리 꼭 또 보자, 박연진.",
+      "romanized": "Oneulbuteo nae kkumeun neoya, Park Yeon-jin.",
+      "en": "From today, my dream is you. Let's definitely meet again, Park Yeon-jin."
+    },
+    "related_slugs": [
+      "sky-castle-2018",
+      "squid-game-2021",
+      "goblin-2016"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "YQtgHb8tkYM",
+        "type": "trailer",
+        "title": "더 글로리 | 공식 예고편 | 넷플릭스",
+        "channel": "Netflix Korea 넷플릭스 코리아",
+        "official": true
+      },
+      "ost": {
+        "id": "qkESAgNWxQI",
+        "title": "PAUL KIM (폴킴) – You Remember (너는 기억한다) | The Glory OST (더글로리)",
+        "channel": "SoulTube 🅥",
+        "official": false
+      },
+      "episode1_free": null,
+      "highlight": null,
+      "behind": null
+    },
+    "awards": [
+      "백상예술대상 TV부문 작품상·여자최우수연기상(송혜교)·여자조연상(임지연) 3관왕 (2023)",
+      "청룡시리즈어워즈 대상 (송혜교)·여우조연상 (2023)",
+      "미국 크리틱스 초이스 어워즈 최우수 외국어시리즈상 노미네이트"
+    ],
+    "records": [
+      "넷플릭스 글로벌 비영어 TV 부문 1위 (공개 3일 만에 1억 2,400만 시간 시청)"
+    ]
+  },
+  {
+    "slug": "moving-2023",
+    "titles": {
+      "ko": "무빙",
+      "en": "Moving",
+      "ja": "ムービング",
+      "zh": "Moving",
+      "es": "Moving",
+      "ar": "متحرك",
+      "de": "Moving",
+      "pt": "Moving",
+      "id": "Moving",
+      "hi": "Moving"
+    },
+    "era": "2020s",
+    "year": 2023,
+    "end_year": 2023,
+    "network": [
+      "disneyplus"
+    ],
+    "global_ott": [
+      "disneyplus"
+    ],
+    "format": "miniseries",
+    "episodes": 20,
+    "avg_runtime_min": 50,
+    "status": "completed",
+    "rating": "19+",
+    "genres": {
+      "primary": "fantasy",
+      "secondary": [
+        "revenge_action",
+        "human"
+      ],
+      "subgenres": [
+        "superpower",
+        "family_human"
+      ]
+    },
+    "tropes": [
+      "parallel_timeline",
+      "hidden_identity",
+      "found_family",
+      "corruption_fight"
+    ],
+    "moods": [
+      "cider_thrill",
+      "warm_healing"
+    ],
+    "ending_type": "happy",
+    "starter_pick": true,
+    "creators": {
+      "writers": [
+        "강풀"
+      ],
+      "directors": [
+        "박인제",
+        "박윤서"
+      ],
+      "cast": [
+        "류승룡",
+        "한효주",
+        "조인성",
+        "이정하",
+        "고윤정"
+      ],
+      "source": "webtoon",
+      "studios": [
+        "스튜디오앤뉴",
+        "미스터로맨스"
+      ]
+    },
+    "prestige_tags": [
+      "baeksang_winner",
+      "blue_dragon"
+    ],
+    "peak_rating_pct": null,
+    "summary_ko": "초능력을 숨긴 채 살아가는 아이들과 아픈 비밀을 간직한 부모 세대가 거대한 위협에 맞서 가족을 지키는 한국형 히어로 액션 휴먼극. 디즈니+ 글로벌 최고 흥행을 이끈 웰메이드 수작.",
+    "summary_en": "Teens hiding inherited superpowers and their secret-agent parents unite to protect their loved ones in Korea's most heartfelt superhero epic.",
+    "famous_line": {
+      "ko": "공감 능력. 그게 진짜 초능력이야.",
+      "romanized": "Gonggam neungnyeok. Geuge jinjja choneungnyeogiya.",
+      "en": "Empathy. That is the real superpower."
+    },
+    "related_slugs": [
+      "kingdom-2019",
+      "the-glory-2022",
+      "signal-2016"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "9V2tVurYTxc",
+        "type": "trailer",
+        "title": "무빙ㅣ메인 예고편ㅣ디즈니+",
+        "channel": "Disney Plus Korea 디즈니 플러스 코리아",
+        "official": true
+      },
+      "ost": {
+        "id": "SZFRw7MSPog",
+        "title": "Moving | Official Trailer | Disney+ Singapore",
+        "channel": "Disney+ Singapore",
+        "official": true
+      },
+      "episode1_free": null,
+      "highlight": null,
+      "behind": null
+    },
+    "awards": [
+      "백상예술대상 TV부문 대상·극본상·남자신인상 3관왕 (2024)",
+      "청룡시리즈어워즈 대상·남녀신인상 3관왕 (2024)",
+      "미국 크리틱스 초이스 어워즈 최우수 외국어시리즈상 노미네이트",
+      "아시아콘텐츠어워즈 & 글로벌OTT어워즈 베스트 크리에이티브 포함 6관왕"
+    ],
+    "records": [
+      "디즈니+ · 훌루(Hulu) 전 세계 한국 오리지널 역대 최다 시청 1위"
+    ]
+  },
+  {
+    "slug": "lovely-runner-2024",
+    "titles": {
+      "ko": "선재 업고 튀어",
+      "en": "Lovely Runner",
+      "ja": "ソンジェ背負って走れ",
+      "zh": "背着善宰跑",
+      "es": "Corredora encantadora",
+      "ar": "العدّاءة اللطيفة",
+      "de": "Lovely Runner – Die schöne Läuferin",
+      "pt": "Adorável Corredora",
+      "id": "Lovely Runner",
+      "hi": "Lovely Runner"
+    },
+    "era": "2020s",
+    "year": 2024,
+    "end_year": 2024,
+    "network": [
+      "tvn"
+    ],
+    "global_ott": [
+      "viki",
+      "tving",
+      "netflix"
+    ],
+    "format": "miniseries",
+    "episodes": 16,
+    "avg_runtime_min": 65,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "romance",
+      "secondary": [
+        "fantasy",
+        "music_art"
+      ],
+      "subgenres": [
+        "time_slip",
+        "youth_romance",
+        "idol_showbiz"
+      ]
+    },
+    "tropes": [
+      "time_travel",
+      "unrequited_love",
+      "second_chance",
+      "nostalgia_retro"
+    ],
+    "moods": [
+      "heart_flutter",
+      "laugh_out_loud"
+    ],
+    "ending_type": "happy",
+    "starter_pick": true,
+    "creators": {
+      "writers": [
+        "이시은"
+      ],
+      "directors": [
+        "윤종호",
+        "김태엽"
+      ],
+      "cast": [
+        "변우석",
+        "김혜윤",
+        "송건희"
+      ],
+      "source": "webnovel",
+      "studios": [
+        "본팩토리",
+        "CJ ENM"
+      ]
+    },
+    "prestige_tags": [
+      "hall_of_fame"
+    ],
+    "peak_rating_pct": 5.8,
+    "summary_ko": "삶의 의지를 놓으려던 순간 자신을 살게 해 준 최애 아티스트 류선재를 구하기 위해 2008년으로 타임슬립한 임솔의 쌍방 구원 로맨스. 전 세계 SNS와 글로벌 팬덤을 들썩인 2024년 최고의 신드롬작.",
+    "summary_en": "A devoted fan travels back in time to 2008 to save her favorite pop star—only to discover he had been secretly in love with her all along.",
+    "famous_line": {
+      "ko": "오늘은 살아 봐요. 날이 너무 좋으니까.",
+      "romanized": "Oneureun sara bwayo. Nari neomu joeunikka.",
+      "en": "Try living today—because the weather is so lovely."
+    },
+    "related_slugs": [
+      "queen-of-tears-2024",
+      "goblin-2016",
+      "reply-1988-2015"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "aZ9I0t39Qqg",
+        "type": "trailer",
+        "title": "[5분 하이라이트] 최애 변우석을 지키러 2008년으로 향하는 김혜윤의 고군분투 타임슬립 로맨스💖 #선재업고튀어 EP.0",
+        "channel": "tvN DRAMA",
+        "official": true
+      },
+      "ost": {
+        "id": "MQMzMgqcuKk",
+        "title": "이클립스 (ECLIPSE) - 소나기 [선재 업고 튀어 OST] [가사/Lyrics]",
+        "channel": "웅키",
+        "official": false
+      },
+      "episode1_free": null,
+      "highlight": null,
+      "behind": null
+    },
+    "awards": [
+      "타임(TIME)지 선정 '2024 최고의 K-드라마 1위'",
+      "도쿄 드라마 어워즈 해외작품 특별상",
+      "아시아 아티스트 어워즈(AAA) 올해의 남우주연상·베스트 OST상"
+    ],
+    "records": [
+      "라쿠텐 비키(Viki) 130여 개국 1위",
+      "극중 밴드 이클립스 '소나기' 미국 빌보드 글로벌 200 차트 진입"
+    ]
+  },
+  {
+    "slug": "queen-of-tears-2024",
+    "titles": {
+      "ko": "눈물의 여왕",
+      "en": "Queen of Tears",
+      "ja": "涙の女王",
+      "zh": "泪之女王",
+      "es": "La reina de las lágrimas",
+      "ar": "ملكة الدموع",
+      "de": "Queen of Tears",
+      "pt": "Rainha das Lágrimas",
+      "id": "Queen of Tears",
+      "hi": "Queen of Tears"
+    },
+    "era": "2020s",
+    "year": 2024,
+    "end_year": 2024,
+    "network": [
+      "tvn"
+    ],
+    "global_ott": [
+      "netflix",
+      "tving"
+    ],
+    "format": "miniseries",
+    "episodes": 16,
+    "avg_runtime_min": 85,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "romance",
+      "secondary": [
+        "comedy",
+        "human"
+      ],
+      "subgenres": [
+        "romcom",
+        "melodrama"
+      ]
+    },
+    "tropes": [
+      "chaebol",
+      "second_chance",
+      "marriage_first",
+      "terminal_illness"
+    ],
+    "moods": [
+      "heart_flutter",
+      "tearjerker"
+    ],
+    "ending_type": "happy",
+    "starter_pick": true,
+    "creators": {
+      "writers": [
+        "박지은"
+      ],
+      "directors": [
+        "장영우",
+        "김희원"
+      ],
+      "cast": [
+        "김수현",
+        "김지원",
+        "박성훈",
+        "곽동연"
+      ],
+      "source": "original",
+      "studios": [
+        "스튜디오드래곤",
+        "문화창고",
+        "쇼러너스"
+      ]
+    },
+    "prestige_tags": [
+      "rating_20plus",
+      "netflix_top10",
+      "hall_of_fame"
+    ],
+    "peak_rating_pct": 24.9,
+    "summary_ko": "결혼 3년 차에 아찔한 위기를 맞은 퀸즈 그룹 재벌 3세 홍해인과 용두리 이장 아들 백현우의 기적처럼 다시 시작되는 사랑. tvN 역대 최고 시청률 24.9%를 경신한 글로벌 로맨스 흥행작.",
+    "summary_en": "A department-store heiress and her small-town lawyer husband rediscover their love amidst a marital crisis and a life-changing diagnosis.",
+    "famous_line": {
+      "ko": "사랑해, 해인아. 처음 본 순간부터 지금까지.",
+      "romanized": "Saranghae, Haein-a.",
+      "en": "I love you, Hae-in—from the first moment until now."
+    },
+    "related_slugs": [
+      "crash-landing-on-you-2019",
+      "my-love-from-the-star-2013",
+      "lovely-runner-2024"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "Vg3rT-vKm_o",
+        "type": "trailer",
+        "title": "내 남편 최고👍 김지원, 김수현을 향한 뜨거운 멜로 눈빛 ♡.♡ #눈물의여왕 EP.6 | tvN 240324 방송",
+        "channel": "tvN DRAMA",
+        "official": true
+      },
+      "ost": {
+        "id": "Z4qVfCi_lUI",
+        "title": "[MV] Crush - Love You With All My Heart(미안해 미워해 사랑해)",
+        "channel": "SUPER SOUND Bugs!",
+        "official": true
+      },
+      "episode1_free": null,
+      "highlight": null,
+      "behind": null
+    },
+    "awards": [
+      "아시안 텔레비전 어워즈(ATA) 최우수 연출상·극본상",
+      "서울드라마어워즈 한류드라마 작품상·OST상"
+    ],
+    "records": [
+      "tvN 역대 최고 시청률 24.9% 경신",
+      "넷플릭스 글로벌 비영어 TV 15주 연속 TOP 10 · 누적 6억 8천만 시간+"
+    ]
+  },
+  {
+    "slug": "when-life-gives-you-tangerines-2025",
+    "titles": {
+      "ko": "폭싹 속았수다",
+      "en": "When Life Gives You Tangerines",
+      "ja": "おつかれさま",
+      "zh": "苦尽柑来遇见你",
+      "es": "Si la vida te da mandarinas...",
+      "ar": "عندما تمنحك الحياة اليوسفي",
+      "de": "When Life Gives You Tangerines",
+      "pt": "Se a Vida Te Der Tangerinas...",
+      "id": "You Have Done Well",
+      "hi": "When Life Gives You Tangerines"
+    },
+    "era": "2020s",
+    "year": 2025,
+    "end_year": 2025,
+    "network": [
+      "netflix"
+    ],
+    "global_ott": [
+      "netflix"
+    ],
+    "format": "miniseries",
+    "episodes": 16,
+    "avg_runtime_min": 65,
+    "status": "completed",
+    "rating": "12+",
+    "genres": {
+      "primary": "human",
+      "secondary": [
+        "romance",
+        "sageuk"
+      ],
+      "subgenres": [
+        "rural_healing",
+        "family_human",
+        "modern_history"
+      ]
+    },
+    "tropes": [
+      "rural_village",
+      "childhood_friends",
+      "grief_healing",
+      "nostalgia_retro"
+    ],
+    "moods": [
+      "tearjerker",
+      "warm_healing"
+    ],
+    "ending_type": "bittersweet",
+    "starter_pick": true,
+    "creators": {
+      "writers": [
+        "임상춘"
+      ],
+      "directors": [
+        "김원석"
+      ],
+      "cast": [
+        "아이유",
+        "박보검",
+        "문소리",
+        "박해준"
+      ],
+      "source": "original",
+      "studios": [
+        "팬엔터테인먼트",
+        "바람픽쳐스"
+      ]
+    },
+    "prestige_tags": [
+      "baeksang_winner",
+      "netflix_top10",
+      "hall_of_fame"
+    ],
+    "peak_rating_pct": null,
+    "summary_ko": "1950년대 제주에서 태어난 '요망진 반항아' 애순이와 '팔불출 무쇠' 관식이의 모험 가득한 일생을 사계절로 풀어낸 대서사 휴먼 로맨스. 세대와 국경을 넘어 깊은 눈물과 위로를 안긴 걸작.",
+    "summary_en": "Across four seasons of life starting in 1950s Jeju, spirited Ae-sun and steadfast Gwan-sik weather poverty, loss, and decades of unwavering love.",
+    "famous_line": {
+      "ko": "살민 살아진다. 폭싹 속았수다.",
+      "romanized": "Salmin sarajinda. Pokssak sogatsuda.",
+      "en": "Live on, and life carries you through. You worked so hard."
+    },
+    "related_slugs": [
+      "my-mister-2018",
+      "reply-1988-2015",
+      "sandglass-1995"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "hYqE_mlPeHc",
+        "type": "trailer",
+        "title": "폭싹 속았수다 | 공식 예고편 | 넷플릭스",
+        "channel": "Netflix Korea 넷플릭스 코리아",
+        "official": true
+      },
+      "ost": {
+        "id": "4ECAaQkNAbc",
+        "title": "When Life Gives You Tangerines | Official Trailer | Netflix",
+        "channel": "Netflix",
+        "official": true
+      },
+      "episode1_free": null,
+      "highlight": null,
+      "behind": null
+    },
+    "awards": [
+      "백상예술대상 방송부문 작품상·극본상·남녀조연상 4관왕 (2025)",
+      "청룡시리즈어워즈 대상·여우주연상 (2025)"
+    ],
+    "records": [
+      "넷플릭스 글로벌 비영어 TV 1위 달성",
+      "IMDb 평점 9.2+ 글로벌 극찬"
+    ]
+  }
+]

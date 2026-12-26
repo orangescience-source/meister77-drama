@@ -1,0 +1,568 @@
+[
+  {
+    "slug": "sandglass-1995",
+    "titles": {
+      "ko": "모래시계",
+      "en": "Sandglass",
+      "ja": "砂時計",
+      "zh": "沙漏",
+      "es": "Sandglass",
+      "ar": "Sandglass",
+      "de": "Sandglass",
+      "pt": "Sandglass",
+      "id": "Sandglass",
+      "hi": "सैंडग्लास"
+    },
+    "era": "1990s",
+    "year": 1995,
+    "end_year": 1995,
+    "network": [
+      "sbs"
+    ],
+    "global_ott": [
+      "wavve",
+      "youtube_free"
+    ],
+    "format": "mid_epic",
+    "episodes": 24,
+    "avg_runtime_min": 60,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "revenge_action",
+      "secondary": [
+        "romance",
+        "sageuk"
+      ],
+      "subgenres": [
+        "noir_crime",
+        "modern_history"
+      ]
+    },
+    "tropes": [
+      "bromance",
+      "class_divide",
+      "love_triangle",
+      "corruption_fight"
+    ],
+    "moods": [
+      "deep_resonance",
+      "tearjerker"
+    ],
+    "ending_type": "sad",
+    "starter_pick": false,
+    "creators": {
+      "writers": [
+        "송지나"
+      ],
+      "directors": [
+        "김종학"
+      ],
+      "cast": [
+        "최민수",
+        "박상원",
+        "고현정",
+        "이정재"
+      ],
+      "source": "original",
+      "studios": [
+        "SBS 프로덕션"
+      ]
+    },
+    "prestige_tags": [
+      "baeksang_winner",
+      "rating_50plus",
+      "hall_of_fame"
+    ],
+    "peak_rating_pct": 64.5,
+    "summary_ko": "1970~80년대 한국 현대사의 격랑 속에서 엇갈린 운명을 살아가는 세 청춘의 사랑과 우정. 귀가시계라는 신조어를 낳으며 최고 시청률 64.5%를 기록한 불멸의 국민드라마.",
+    "summary_en": "Three youths navigate love, friendship, and colliding destinies across the turbulent modern history of 1970s–80s Korea, achieving a legendary 64.5% rating.",
+    "famous_line": {
+      "ko": "나 지금 떨고 있니?",
+      "romanized": "Na jigeum tteolgo inni?",
+      "en": "Am I trembling right now?"
+    },
+    "related_slugs": [
+      "first-love-1996",
+      "hur-jun-1999",
+      "when-life-gives-you-tangerines-2025"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "ZGGVvjZyk18",
+        "type": "trailer",
+        "title": "🔥시청률 64.5% 모래시계🔥 최민수-고현정-이정재-박상원 주연! 전국민을 귀가하게 만든 역대급 신드롬 대작 #명작리뷰",
+        "channel": "SBS 옛날 드라마 - 빽드",
+        "official": true
+      },
+      "ost": {
+        "id": "32zAE_XWZVU",
+        "title": "모래시계 OST 백학",
+        "channel": "배민채",
+        "official": false
+      },
+      "episode1_free": null,
+      "highlight": null,
+      "behind": null
+    },
+    "awards": [
+      "백상예술대상 TV부문 대상 (1995)",
+      "한국방송대상 TV드라마 작품상",
+      "SBS 연기대상 대상 (최민수)"
+    ],
+    "records": [
+      "최고 시청률 64.5% (역대 한국 드라마 Top 3)",
+      "'귀가시계' 신드롬 탄생"
+    ]
+  },
+  {
+    "slug": "first-love-1996",
+    "titles": {
+      "ko": "첫사랑",
+      "en": "First Love",
+      "ja": "初恋",
+      "zh": "初恋",
+      "es": "First Love",
+      "ar": "First Love",
+      "de": "First Love",
+      "pt": "First Love",
+      "id": "First Love",
+      "hi": "First Love"
+    },
+    "era": "1990s",
+    "year": 1996,
+    "end_year": 1997,
+    "network": [
+      "kbs2"
+    ],
+    "global_ott": [
+      "wavve",
+      "youtube_free"
+    ],
+    "format": "long_daily",
+    "episodes": 66,
+    "avg_runtime_min": 55,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "romance",
+      "secondary": [
+        "human"
+      ],
+      "subgenres": [
+        "melodrama",
+        "family_human"
+      ]
+    },
+    "tropes": [
+      "class_divide",
+      "love_triangle",
+      "underdog_rise",
+      "forbidden_love"
+    ],
+    "moods": [
+      "tearjerker",
+      "deep_resonance"
+    ],
+    "ending_type": "bittersweet",
+    "starter_pick": false,
+    "creators": {
+      "writers": [
+        "조소혜"
+      ],
+      "directors": [
+        "이응진"
+      ],
+      "cast": [
+        "최수종",
+        "배용준",
+        "이승연"
+      ],
+      "source": "original",
+      "studios": [
+        "KBS 드라마제작국"
+      ]
+    },
+    "prestige_tags": [
+      "rating_50plus",
+      "hall_of_fame"
+    ],
+    "peak_rating_pct": 65.8,
+    "summary_ko": "가난하지만 그림에 천부적 재능을 지닌 형과 냉철한 동생, 그리고 한 여인을 둘러싼 엇갈린 첫사랑. 한국 드라마 역대 최고 시청률 65.8%를 세운 전설의 주말극.",
+    "summary_en": "A gifted painter, his sharp younger brother, and a forbidden first love across class lines—holding the all-time Korean TV rating record of 65.8%.",
+    "famous_line": {
+      "ko": "처음 사랑한 사람은 평생 잊지 못해.",
+      "romanized": "Cheoeum saranghan sarameun pyeongsaeng itji mothae.",
+      "en": "You can never forget your very first love."
+    },
+    "related_slugs": [
+      "sandglass-1995",
+      "autumn-in-my-heart-2000",
+      "winter-sonata-2002"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "WVothfdtM3s",
+        "type": "trailer",
+        "title": "[#드라맛집] 시청률 65.8% 전설의 드라마 #첫사랑 ▶몰아보기◀ ㅣ KBS방송",
+        "channel": "KBS Drama Classic",
+        "official": true
+      },
+      "ost": {
+        "id": "9kHdYjy9seE",
+        "title": "첫사랑(1996) OST / Stratovarius - Forever",
+        "channel": "이용진",
+        "official": false
+      },
+      "episode1_free": null,
+      "highlight": null,
+      "behind": null
+    },
+    "awards": [
+      "KBS 연기대상 대상 (최수종)",
+      "한국방송대상 우수작품상"
+    ],
+    "records": [
+      "역대 한국 드라마 사상 최고 시청률 65.8% (불멸의 1위 기록)"
+    ]
+  },
+  {
+    "slug": "star-in-my-heart-1997",
+    "titles": {
+      "ko": "별은 내 가슴에",
+      "en": "Star in My Heart",
+      "ja": "星に願いを",
+      "zh": "星梦奇缘",
+      "es": "Un deseo en las estrellas",
+      "ar": "نجم في قلبي",
+      "de": "Wish Upon a Star",
+      "pt": "Star in My Heart",
+      "id": "Star in My Heart",
+      "hi": "स्टार इन माई हार्ट"
+    },
+    "era": "1990s",
+    "year": 1997,
+    "end_year": 1997,
+    "network": [
+      "mbc"
+    ],
+    "global_ott": [
+      "wavve",
+      "youtube_free"
+    ],
+    "format": "miniseries",
+    "episodes": 16,
+    "avg_runtime_min": 60,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "romance",
+      "secondary": [
+        "music_art"
+      ],
+      "subgenres": [
+        "melodrama",
+        "idol_showbiz"
+      ]
+    },
+    "tropes": [
+      "cinderella",
+      "love_triangle",
+      "cold_lead_warm_heart",
+      "underdog_rise"
+    ],
+    "moods": [
+      "heart_flutter",
+      "tearjerker"
+    ],
+    "ending_type": "happy",
+    "starter_pick": false,
+    "creators": {
+      "writers": [
+        "김기호",
+        "이선미"
+      ],
+      "directors": [
+        "이진석"
+      ],
+      "cast": [
+        "최진실",
+        "안재욱",
+        "차인표"
+      ],
+      "source": "original",
+      "studios": [
+        "MBC 드라마국"
+      ]
+    },
+    "prestige_tags": [
+      "rating_30plus",
+      "hall_of_fame"
+    ],
+    "peak_rating_pct": 49.3,
+    "summary_ko": "고아 출신 패션 디자이너 지망생 연이와 반항아 스타 가수 강민의 동화 같은 사랑. 중국·중화권에 1세대 한류 열풍을 본격적으로 점화한 90년대 대표 트렌디 드라마.",
+    "summary_en": "An orphan aspiring fashion designer and a rebellious pop star fall in love, igniting the very first Korean Wave across East Asia.",
+    "famous_line": {
+      "ko": "내가 부르는 노래는 전부 너를 위한 거야.",
+      "romanized": "Naega bureuneun noraeneun jeonbu neoreul wihan geoya.",
+      "en": "Every song I sing is for you."
+    },
+    "related_slugs": [
+      "autumn-in-my-heart-2000",
+      "boys-over-flowers-2009",
+      "lovely-runner-2024"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "-CKPDenqYkI",
+        "type": "trailer",
+        "title": "Happy Time, Masterpiece Theater #09, 명작극장 20070722",
+        "channel": "MBCentertainment",
+        "official": true
+      },
+      "ost": {
+        "id": "-lkJsc_b7B8",
+        "title": "[4K] 안재욱 - Forever(별은 내 가슴에 OST) 1997 드림콘서트 4K AI Upscaling",
+        "channel": "하늘지기 OLD KPOP",
+        "official": false
+      },
+      "episode1_free": null,
+      "highlight": null,
+      "behind": null
+    },
+    "awards": [
+      "MBC 연기대상 최우수연기상 (최진실)",
+      "MBC 연기대상 인기상 (안재욱)"
+    ],
+    "records": [
+      "최고 시청률 49.3%",
+      "중화권 1세대 한류 폭발의 기폭제"
+    ]
+  },
+  {
+    "slug": "soonpoong-clinic-1998",
+    "titles": {
+      "ko": "순풍산부인과",
+      "en": "Soonpoong Clinic",
+      "ja": "順風産婦人科",
+      "zh": "順風婦產科",
+      "es": "Soonpoong Clinic",
+      "ar": "Soonpoong Clinic",
+      "de": "Soonpoong Clinic",
+      "pt": "Soonpoong Clinic",
+      "id": "Soonpoong Clinic",
+      "hi": "सूनपूंग क्लिनिक"
+    },
+    "era": "1990s",
+    "year": 1998,
+    "end_year": 2000,
+    "network": [
+      "sbs"
+    ],
+    "global_ott": [
+      "wavve",
+      "youtube_free"
+    ],
+    "format": "long_daily",
+    "episodes": 682,
+    "avg_runtime_min": 30,
+    "status": "completed",
+    "rating": "12+",
+    "genres": {
+      "primary": "comedy",
+      "secondary": [
+        "human"
+      ],
+      "subgenres": [
+        "sitcom",
+        "slice_of_life"
+      ]
+    },
+    "tropes": [
+      "neighborhood_bond",
+      "nostalgia_retro",
+      "hospital_er"
+    ],
+    "moods": [
+      "laugh_out_loud",
+      "warm_healing"
+    ],
+    "ending_type": "happy",
+    "starter_pick": false,
+    "creators": {
+      "writers": [
+        "송재정",
+        "전현진"
+      ],
+      "directors": [
+        "김병욱"
+      ],
+      "cast": [
+        "오지명",
+        "선우용녀",
+        "박영규",
+        "송혜교"
+      ],
+      "source": "original",
+      "studios": [
+        "SBS 프로덕션"
+      ]
+    },
+    "prestige_tags": [
+      "rating_30plus",
+      "hall_of_fame"
+    ],
+    "peak_rating_pct": 33.4,
+    "summary_ko": "괴짜 원장 오지명 가족과 개성 넘치는 산부인과 식구들의 좌충우돌 일상. 유튜브 세대까지 밈과 레전드 클립으로 사랑받는 한국 시트콤의 영원한 교과서.",
+    "summary_en": "The hilarious daily chaos of an eccentric OB-GYN family—Korea's timeless sitcom classic still viral on YouTube decades later.",
+    "famous_line": {
+      "ko": "장인어른, 저 미달이 아빠예요!",
+      "romanized": "Jangineoreun, jeo Midari appayeyo!",
+      "en": "Father-in-law, it's me, Midal's dad!"
+    },
+    "related_slugs": [
+      "reply-1988-2015",
+      "hospital-playlist-2020"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "m5NO8Pq7m-U",
+        "type": "trailer",
+        "title": "[순풍 리마스터] \"내 좋은 바지 버렸어!!!\" 침대에서 땡강 부리는 사위와 사죄의 미니 사이즈 선물 | 84화 #순풍산부인과 #박영규 #박미달",
+        "channel": "SBS 옛날 예능 - 빽능",
+        "official": false
+      },
+      "ost": {
+        "id": "vrxr7Iy3wpk",
+        "title": "1998 SBS 순풍산부인과 오프닝",
+        "channel": "오프닝2 opening2",
+        "official": false
+      },
+      "episode1_free": null,
+      "highlight": null,
+      "behind": null
+    },
+    "awards": [
+      "SBS 연기대상 시트콤 부문 인기상",
+      "백상예술대상 TV부문 코미디상"
+    ],
+    "records": [
+      "총 682부작 최장수 레전드 시트콤",
+      "유튜브 누적 수억 뷰 역주행 클래식"
+    ]
+  },
+  {
+    "slug": "hur-jun-1999",
+    "titles": {
+      "ko": "허준",
+      "en": "Hur Jun",
+      "ja": "ホジュン 宮廷医官への道",
+      "zh": "医道",
+      "es": "Hur Jun",
+      "ar": "هور جون",
+      "de": "Hur Jun",
+      "pt": "Hur Jun",
+      "id": "Hur Jun",
+      "hi": "हुर जुन"
+    },
+    "era": "1990s",
+    "year": 1999,
+    "end_year": 2000,
+    "network": [
+      "mbc"
+    ],
+    "global_ott": [
+      "wavve",
+      "youtube_free"
+    ],
+    "format": "long_daily",
+    "episodes": 64,
+    "avg_runtime_min": 60,
+    "status": "completed",
+    "rating": "12+",
+    "genres": {
+      "primary": "sageuk",
+      "secondary": [
+        "professional",
+        "human"
+      ],
+      "subgenres": [
+        "authentic_sageuk",
+        "medical"
+      ]
+    },
+    "tropes": [
+      "underdog_rise",
+      "mentor_mentee",
+      "class_divide"
+    ],
+    "moods": [
+      "deep_resonance",
+      "warm_healing"
+    ],
+    "ending_type": "bittersweet",
+    "starter_pick": false,
+    "creators": {
+      "writers": [
+        "최완규"
+      ],
+      "directors": [
+        "이병훈"
+      ],
+      "cast": [
+        "전광렬",
+        "황수정",
+        "이순재"
+      ],
+      "source": "novel",
+      "studios": [
+        "MBC 드라마국"
+      ]
+    },
+    "prestige_tags": [
+      "baeksang_winner",
+      "rating_50plus",
+      "hall_of_fame"
+    ],
+    "peak_rating_pct": 64.8,
+    "summary_ko": "서얼이라는 신분의 벽을 넘어 스승 유의태의 가르침 아래 백성을 살리는 명의가 된 허준의 일대기. 최고 시청률 64.8%를 기록한 정통 의학 사극의 정점.",
+    "summary_en": "Rising above his lowly birth, Hur Jun dedicates his life to healing the poor and becomes Joseon's greatest royal physician.",
+    "famous_line": {
+      "ko": "심의가 되어라. 병이 아니라 사람을 고치는 의원 말이다.",
+      "romanized": "Simuiga doeeora.",
+      "en": "Become a physician of the heart who heals people, not just illness."
+    },
+    "related_slugs": [
+      "jewel-in-the-palace-2003",
+      "queen-seondeok-2009",
+      "hospital-playlist-2020"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "4tableN95lM",
+        "type": "trailer",
+        "title": "Happy Time, Masterpiece Theater #11, 명작극장 20080615",
+        "channel": "MBCentertainment",
+        "official": true
+      },
+      "ost": {
+        "id": "Xr5L-mfHOKA",
+        "title": "송인(드라마\"허준\"OST)-조수미",
+        "channel": "체리와 음악산책",
+        "official": false
+      },
+      "episode1_free": null,
+      "highlight": null,
+      "behind": null
+    },
+    "awards": [
+      "백상예술대상 TV부문 인기상",
+      "MBC 연기대상 대상 (전광렬)",
+      "한국방송대상 작품상"
+    ],
+    "records": [
+      "역대 사극 최고 시청률 64.8%",
+      "아시아·중동권 한류 사극 열풍"
+    ]
+  }
+]

@@ -1,0 +1,34 @@
+name: Weekly K-Drama Archive & Global Rankings Sync
+
+on:
+  schedule:
+    # 매주 수요일 오전 06:00 KST (넷플릭스 화요일 공식 Top 10 갱신 직후 + 신작 자동 반영)
+    - cron: "0 21 * * 2"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Sync all K-Dramas (new releases + archive)
+        run: python scripts/sync_archive.py
+      - name: Fetch Netflix Official 10-Country Rankings
+        run: python scripts/fetch_rankings.py
+      - name: Rebuild static site and verify metadata
+        run: |
+          python scripts/build_site.py
+          python scripts/check_meta.py
+      - name: Commit updated data if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/archive_all.json data/rankings.json data/search_index.json sitemap.xml
+          git diff --cached --quiet || git commit -m "chore: weekly auto-sync new K-dramas & global rankings"
+          git push

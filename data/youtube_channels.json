@@ -1,0 +1,15 @@
+{
+  "description": "공식 권리사·방송사·OTT·OST 유통 유튜브 채널 화이트리스트",
+  "channels": [
+    { "name": "Netflix", "aliases": ["Netflix", "Netflix Korea", "Netflix K-Content", "Netflix Asia", "넷플릭스 코리아"] },
+    { "name": "tvN drama", "aliases": ["tvN drama", "tvN D ENT", "tvN", "디글 :Diggle", "디글 클래식 :Diggle Classic"] },
+    { "name": "KBS Drama", "aliases": ["KBS Drama", "KBS Drama Classic", "KBS WORLD TV", "KBS StarTV", "KBS Entertain"] },
+    { "name": "MBCdrama", "aliases": ["MBCdrama", "MBCentertainment", "MBC CLASSIC", "옛능 : MBC 옛날 예능 Voyaging", "MBC WORLD"] },
+    { "name": "SBS Drama", "aliases": ["SBS Drama", "SBS Catch", "SBS NOW", "SBS 옛날 드라마 - 빽드", "SBS WORLD"] },
+    { "name": "JTBC Drama", "aliases": ["JTBC Drama", "JTBC Voyage", "JTBC Entertainment"] },
+    { "name": "Disney Plus Korea", "aliases": ["Disney Plus Korea", "디즈니 플러스 코리아", "Disney+"] },
+    { "name": "ENA", "aliases": ["ENA", "스튜디오지니", "ASTORY"] },
+    { "name": "TVING", "aliases": ["TVING", "티빙"] },
+    { "name": "Official OST", "aliases": ["Stone Music Entertainment", "1theK (원더케이)", "VLENDING", "GENIE MUSIC", "SUPER SOUND Bugs!", "SMTOWN", "JYP Entertainment", "HYBE LABELS", "MOSTCONTENTS", "DOM Studio", "WARNER MUSIC KOREA"] }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "K-DRAMA FOREST",
+  "short_name": "K-DRAMA FOREST",
+  "description": "한국의 모든 드라마를 8축 분류와 공식 유튜브 대표 영상으로 탐색하는 10개국어 글로벌 아카이브",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f3e8cc",
+  "theme_color": "#19532b",
+  "lang": "ko",
+  "icons": [
+    {
+      "src": "/assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

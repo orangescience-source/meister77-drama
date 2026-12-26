@@ -1,0 +1,58 @@
+[
+  {
+    "term": "재벌",
+    "romanized": "Chaebol",
+    "en": "Family-controlled Korean conglomerate heir",
+    "desc_ko": "대기업 오너 일가 및 후계자. 한국 로맨스·복수극의 가장 상징적인 신분 설정.",
+    "desc_en": "A wealthy heir of a family-run Korean conglomerate—one of K-Drama's most iconic character archetypes."
+  },
+  {
+    "term": "사극",
+    "romanized": "Sageuk",
+    "en": "Korean Historical Drama",
+    "desc_ko": "삼국·고려·조선 등 한국 역사를 배경으로 한 드라마. 정통 사극과 퓨전·판타지 사극으로 나뉜다.",
+    "desc_en": "Historical dramas set in Korean dynasties (Joseon, Silla, Goryeo), ranging from authentic epics to fantasy-fusion."
+  },
+  {
+    "term": "막장",
+    "romanized": "Makjang",
+    "en": "Over-the-top Melodrama",
+    "desc_ko": "출생의 비밀, 기억상실, 극단적 복수 등 파격적이고 중독성 강한 자극적 전개.",
+    "desc_en": "Wildly dramatic plotlines packed with birth secrets, revenge, betrayal, and addictive cliffhangers."
+  },
+  {
+    "term": "혐관",
+    "romanized": "Hyeomgwan",
+    "en": "Enemies-to-Lovers Relationship",
+    "desc_ko": "'혐오 관계'의 줄임말. 처음엔 서로 못 잡아먹어 안달이다가 깊은 사랑으로 발전하는 인기 서사.",
+    "desc_en": "Short for 'mutual hate relationship'—two rivals who bicker intensely before falling deeply in love."
+  },
+  {
+    "term": "회빙환",
+    "romanized": "Hoe-Bing-Hwan",
+    "en": "Regression · Possession · Rebirth",
+    "desc_ko": "회귀(과거로 돌아감), 빙의(다른 몸/작품 속 진입), 환생(다시 태어남)을 묶어 부르는 K-판타지 핵심 트로프.",
+    "desc_en": "The Holy Trinity of Korean fantasy tropes: Regression (time rewind), Possession (isekai), and Rebirth."
+  },
+  {
+    "term": "사이다",
+    "romanized": "Cider (Saida)",
+    "en": "Refreshing Catharsis",
+    "desc_ko": "답답한 고구마 전개를 한 방에 날려주는 통쾌한 복수·역전·사이다 결말.",
+    "desc_en": "A crisp, deeply satisfying moment of justice or comeback that relieves built-up frustration."
+  },
+  {
+    "term": "포장마차",
+    "romanized": "Pojangmacha",
+    "en": "Korean Street Food Tent",
+    "desc_ko": "주황색 천막 아래 소주와 안주를 나누며 속마음을 털어놓는 K-드라마 대표 명장면 무대.",
+    "desc_en": "Iconic orange street-food tents where characters share soju and pour out their true feelings at night."
+  },
+  {
+    "term": "본방사수",
+    "romanized": "Bonbang-Sasu",
+    "en": "Watching Live Broadcast",
+    "desc_ko": "재방송이나 클립이 아닌 최초 본방송 시간에 맞춰 실시간으로 시청하는 팬덤 문화.",
+    "desc_en": "Fiercely tuning in to watch an episode the moment it airs live."
+  }
+]

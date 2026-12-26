@@ -1,0 +1,1047 @@
+[
+  {
+    "slug": "secret-garden-2010",
+    "titles": {
+      "ko": "시크릿 가든",
+      "en": "Secret Garden",
+      "ja": "シークレット・ガーデン",
+      "zh": "秘密花园",
+      "es": "Jardín Secreto",
+      "ar": "الحديقة السرية",
+      "de": "Secret Garden",
+      "pt": "Secret Garden",
+      "id": "Secret Garden",
+      "hi": "सीक्रेट गार्डन"
+    },
+    "era": "2010s",
+    "year": 2010,
+    "end_year": 2011,
+    "network": [
+      "sbs"
+    ],
+    "global_ott": [
+      "netflix",
+      "wavve",
+      "viki"
+    ],
+    "format": "miniseries",
+    "episodes": 20,
+    "avg_runtime_min": 65,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "fantasy",
+      "secondary": [
+        "romance",
+        "comedy"
+      ],
+      "subgenres": [
+        "romcom"
+      ]
+    },
+    "tropes": [
+      "body_swap",
+      "chaebol",
+      "enemies_to_lovers",
+      "cinderella"
+    ],
+    "moods": [
+      "heart_flutter",
+      "laugh_out_loud"
+    ],
+    "ending_type": "happy",
+    "starter_pick": true,
+    "creators": {
+      "writers": [
+        "김은숙"
+      ],
+      "directors": [
+        "신우철"
+      ],
+      "cast": [
+        "현빈",
+        "하지원",
+        "윤상현",
+        "김사랑"
+      ],
+      "source": "original",
+      "studios": [
+        "화앤담픽쳐스"
+      ]
+    },
+    "prestige_tags": [
+      "baeksang_winner",
+      "rating_30plus",
+      "hall_of_fame"
+    ],
+    "peak_rating_pct": 35.2,
+    "summary_ko": "까칠한 백화점 재벌 김주원과 당찬 스턴트우먼 길라임의 영혼이 비가 오면 뒤바뀌며 벌어지는 판타지 로맨스. 거품 키스와 윗몸일으키기 명장면을 남긴 김은숙표 로코의 금자탑.",
+    "summary_en": "An arrogant department-store heir and a fearless stuntwoman mysteriously swap souls whenever it rains.",
+    "famous_line": {
+      "ko": "길라임 씨는 몇 살 때부터 그렇게 예뻤나?",
+      "romanized": "Gil Ra-im ssineun myeot sal ttaebuteo geureoke yeppeonna?",
+      "en": "Since what age have you been this pretty, Gil Ra-im?"
+    },
+    "related_slugs": [
+      "goblin-2016",
+      "my-lovely-sam-soon-2005",
+      "the-glory-2022"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "2rers8jsUw0",
+        "type": "trailer",
+        "title": "길라임씨는 언제부터 그렇게 예뻤나? 현빈♥︎하지원 #시크릿가든 3시간 병맛자막 몰아보기💫 #또보드",
+        "channel": "SBS 옛날 드라마 - 빽드",
+        "official": true
+      },
+      "ost": {
+        "id": "3yOJEb9MuFY",
+        "title": "[MV] BAEK JI YOUNG(백지영)_The woman(그여자) (SECRET GARDEN DRAMA OST Part.1)",
+        "channel": "1theK (원더케이)",
+        "official": true
+      },
+      "episode1_free": null,
+      "highlight": null,
+      "behind": null
+    },
+    "awards": [
+      "백상예술대상 TV부문 대상 (현빈)·작품상·극본상 (2011)",
+      "서울드라마어워즈 한류드라마 연출상·작가상"
+    ],
+    "records": [
+      "최고 시청률 35.2%",
+      "OST 음원 차트 올킬 신드롬"
+    ]
+  },
+  {
+    "slug": "my-love-from-the-star-2013",
+    "titles": {
+      "ko": "별에서 온 그대",
+      "en": "My Love from the Star",
+      "ja": "星から来たあなた",
+      "zh": "来自星星的你",
+      "es": "My Love From the Star",
+      "ar": "حبيبي من نجم آخر",
+      "de": "My Love From the Star",
+      "pt": "My Love from the Star",
+      "id": "My Love from the Star",
+      "hi": "My Love from the Star"
+    },
+    "era": "2010s",
+    "year": 2013,
+    "end_year": 2014,
+    "network": [
+      "sbs"
+    ],
+    "global_ott": [
+      "netflix",
+      "viki",
+      "wavve"
+    ],
+    "format": "miniseries",
+    "episodes": 21,
+    "avg_runtime_min": 60,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "fantasy",
+      "secondary": [
+        "romance",
+        "comedy"
+      ],
+      "subgenres": [
+        "superpower",
+        "romcom",
+        "idol_showbiz"
+      ]
+    },
+    "tropes": [
+      "cold_lead_warm_heart",
+      "cohabitation",
+      "enemies_to_lovers",
+      "fish_out_of_water"
+    ],
+    "moods": [
+      "heart_flutter",
+      "laugh_out_loud"
+    ],
+    "ending_type": "happy",
+    "starter_pick": true,
+    "creators": {
+      "writers": [
+        "박지은"
+      ],
+      "directors": [
+        "장태유"
+      ],
+      "cast": [
+        "김수현",
+        "전지현",
+        "박해진",
+        "유인나"
+      ],
+      "source": "original",
+      "studios": [
+        "HB엔터테인먼트"
+      ]
+    },
+    "prestige_tags": [
+      "baeksang_winner",
+      "rating_20plus",
+      "hall_of_fame"
+    ],
+    "peak_rating_pct": 28.1,
+    "summary_ko": "400년 전 조선에 떨어진 외계인 도민준과 천방지축 한류 톱스타 천송이의 기적 같은 로맨스. '치맥' 열풍을 아시아 전역에 일으킨 2세대 한류 최고의 메가 히트작.",
+    "summary_en": "An alien stranded on Earth for 400 years falls for his chaotic Hallyu superstar neighbor just months before returning home.",
+    "famous_line": {
+      "ko": "눈 오는 날엔 치킨에 맥주인데…",
+      "romanized": "Nun oneun naren chikine maekjuinde...",
+      "en": "On a snowy day, you just have to have fried chicken and beer..."
+    },
+    "related_slugs": [
+      "crash-landing-on-you-2019",
+      "queen-of-tears-2024",
+      "goblin-2016"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "PX3k11lAwc8",
+        "type": "trailer",
+        "title": "[별에서온그대]  '내가 외계인을 좋아할 줄은 몰랐어..' 8분 하이라이트 / 'My Love From the Star' Highlight | SBS NOW",
+        "channel": "SBS ",
+        "official": false
+      },
+      "ost": {
+        "id": "UAehQTLXIiQ",
+        "title": "린(LYn)- My Destiny/ 별에서 온 그대 OST Part 1 [가사/lyrics]",
+        "channel": "뮤직사이다 Music Cider",
+        "official": false
+      },
+      "episode1_free": null,
+      "highlight": null,
+      "behind": null
+    },
+    "awards": [
+      "백상예술대상 TV부문 대상 (전지현, 2014)",
+      "서울드라마어워즈 한류드라마 최우수작품상",
+      "상하이 TV 페스티벌 매그놀리아상 최우수 해외TV시리즈 은상"
+    ],
+    "records": [
+      "중국 온라인 누적 조회수 30억 뷰 돌파",
+      "아시아 전역 '치맥' 문화 열풍"
+    ]
+  },
+  {
+    "slug": "misaeng-2014",
+    "titles": {
+      "ko": "미생",
+      "en": "Misaeng: Incomplete Life",
+      "ja": "ミセン -未生-",
+      "zh": "未生",
+      "es": "Misaeng: Incomplete Life",
+      "ar": "Misaeng: Incomplete Life",
+      "de": "Misaeng: Incomplete Life",
+      "pt": "Misaeng: Incomplete Life",
+      "id": "Misaeng: Incomplete Life",
+      "hi": "Misaeng: Incomplete Life"
+    },
+    "era": "2010s",
+    "year": 2014,
+    "end_year": 2014,
+    "network": [
+      "tvn"
+    ],
+    "global_ott": [
+      "netflix",
+      "tving",
+      "viki"
+    ],
+    "format": "miniseries",
+    "episodes": 20,
+    "avg_runtime_min": 70,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "professional",
+      "secondary": [
+        "human"
+      ],
+      "subgenres": [
+        "office_corporate",
+        "slice_of_life"
+      ]
+    },
+    "tropes": [
+      "corporate_office",
+      "underdog_rise",
+      "career_burnout",
+      "mentor_mentee"
+    ],
+    "moods": [
+      "deep_resonance",
+      "warm_healing"
+    ],
+    "ending_type": "open",
+    "starter_pick": true,
+    "creators": {
+      "writers": [
+        "정윤정"
+      ],
+      "directors": [
+        "김원석"
+      ],
+      "cast": [
+        "임시완",
+        "이성민",
+        "강소라",
+        "강하늘"
+      ],
+      "source": "webtoon",
+      "studios": [
+        "넘버쓰리픽쳐스",
+        "스튜디오드래곤"
+      ]
+    },
+    "prestige_tags": [
+      "baeksang_winner",
+      "hall_of_fame"
+    ],
+    "peak_rating_pct": 8.4,
+    "summary_ko": "바둑 프로 입단에 실패한 고졸 청년 장그래가 냉혹한 대기업 종합상사 인턴으로 던져지며 벌어지는 리얼 직장 생존기. 대한민국 모든 직장인의 눈물과 공감을 자아낸 오피스 드라마의 교과서.",
+    "summary_en": "A failed Go prodigy enters a cutthroat trading corporation as an intern with only a GED, delivering the most authentic workplace drama ever made.",
+    "famous_line": {
+      "ko": "버텨라. 그게 이기는 거다.",
+      "romanized": "Beotyeora. Geuge igineun geoda.",
+      "en": "Hold on. Enduring is how you win."
+    },
+    "related_slugs": [
+      "my-mister-2018",
+      "signal-2016",
+      "reply-1988-2015"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "lT9RzxxDS10",
+        "type": "trailer",
+        "title": "(70분) 사회생활이 원래 이런 건가요,,?😢 공감 100%인 사회 초년생 직장생활 보여주는 장그래의 인턴 일지📝 | 미생",
+        "channel": "tvN DRAMA",
+        "official": true
+      },
+      "ost": {
+        "id": "ZfGzXCUqlJg",
+        "title": "[미생 OST Part 3] 이승열 - 날아 (Fly) MV",
+        "channel": "STONE MUSIC",
+        "official": false
+      },
+      "episode1_free": null,
+      "highlight": null,
+      "behind": null
+    },
+    "awards": [
+      "백상예술대상 TV부문 연출상·남자최우수연기상·남자신인연기상 (2015)",
+      "도쿄 드라마 어워즈 해외작품 특별상 (2015)"
+    ],
+    "records": [
+      "원작 웹툰 누적 10억 뷰 + 일본 후지TV 리메이크 제작"
+    ]
+  },
+  {
+    "slug": "reply-1988-2015",
+    "titles": {
+      "ko": "응답하라 1988",
+      "en": "Reply 1988",
+      "ja": "応答せよ1988",
+      "zh": "请回答1988",
+      "es": "Contéstame 1988",
+      "ar": "أجبني 1988",
+      "de": "Reply 1988",
+      "pt": "Reply 1988",
+      "id": "Reply 1988",
+      "hi": "Reply 1988"
+    },
+    "era": "2010s",
+    "year": 2015,
+    "end_year": 2016,
+    "network": [
+      "tvn"
+    ],
+    "global_ott": [
+      "netflix",
+      "tving",
+      "viki"
+    ],
+    "format": "miniseries",
+    "episodes": 20,
+    "avg_runtime_min": 95,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "human",
+      "secondary": [
+        "romance",
+        "comedy"
+      ],
+      "subgenres": [
+        "slice_of_life",
+        "family_human",
+        "retro_first_love"
+      ]
+    },
+    "tropes": [
+      "neighborhood_bond",
+      "childhood_friends",
+      "nostalgia_retro",
+      "love_triangle"
+    ],
+    "moods": [
+      "warm_healing",
+      "laugh_out_loud"
+    ],
+    "ending_type": "happy",
+    "starter_pick": true,
+    "creators": {
+      "writers": [
+        "이우정"
+      ],
+      "directors": [
+        "신원호"
+      ],
+      "cast": [
+        "혜리",
+        "박보검",
+        "류준열",
+        "고경표",
+        "이동휘"
+      ],
+      "source": "original",
+      "studios": [
+        "CJ ENM"
+      ]
+    },
+    "prestige_tags": [
+      "baeksang_winner",
+      "hall_of_fame"
+    ],
+    "peak_rating_pct": 18.8,
+    "summary_ko": "1988년 서울 쌍문동 한 골목에 모여 사는 다섯 가족과 소꿉친구 다섯 명의 왁자지껄한 일상과 첫사랑. 한국과 글로벌 팬 모두에게 '인생 드라마 1위'로 손꼽히는 따뜻한 명작.",
+    "summary_en": "Five families and five childhood friends share meals, secrets, and first loves on one cozy Seoul alley in 1988.",
+    "famous_line": {
+      "ko": "어른도 아파. 그냥 참는 것뿐이야.",
+      "romanized": "Eoreundo apa. Geunyang chamneun geoppuniya.",
+      "en": "Adults hurt too. They just endure it quietly."
+    },
+    "related_slugs": [
+      "hospital-playlist-2020",
+      "when-life-gives-you-tangerines-2025",
+      "my-mister-2018"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "Gc7Gr-Dahyk",
+        "type": "trailer",
+        "title": "[#응답하라1988] 그 시절 우리가 사랑했던 어남택..💘 심장을 간지럽히는 두근두근 덕선♥택 모먼트😳 #20tvN",
+        "channel": "tvN D ENT",
+        "official": true
+      },
+      "ost": {
+        "id": "y6uTU5Yvi-Y",
+        "title": "박보람 - 혜화동 (혹은 쌍문동) [응답하라 1988 OST] [가사/Lyrics]",
+        "channel": "웅키",
+        "official": false
+      },
+      "episode1_free": null,
+      "highlight": null,
+      "behind": null
+    },
+    "awards": [
+      "백상예술대상 TV부문 연출상·남자신인연기상 (2016)",
+      "케이블TV 방송대상 대상"
+    ],
+    "records": [
+      "방영 당시 케이블 역대 최고 시청률 18.8%",
+      "중국 더우반 평점 9.7 (역대 최고 수준)"
+    ]
+  },
+  {
+    "slug": "signal-2016",
+    "titles": {
+      "ko": "시그널",
+      "en": "Signal",
+      "ja": "シグナル",
+      "zh": "Signal",
+      "es": "Signal",
+      "ar": "إشارة",
+      "de": "Signal",
+      "pt": "Signal",
+      "id": "Signal",
+      "hi": "Signal"
+    },
+    "era": "2010s",
+    "year": 2016,
+    "end_year": 2016,
+    "network": [
+      "tvn"
+    ],
+    "global_ott": [
+      "netflix",
+      "tving",
+      "viki"
+    ],
+    "format": "miniseries",
+    "episodes": 16,
+    "avg_runtime_min": 65,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "thriller",
+      "secondary": [
+        "fantasy"
+      ],
+      "subgenres": [
+        "detective",
+        "time_slip",
+        "profiling"
+      ]
+    },
+    "tropes": [
+      "time_travel",
+      "parallel_timeline",
+      "whodunit_mystery",
+      "corruption_fight"
+    ],
+    "moods": [
+      "edge_of_seat",
+      "deep_resonance"
+    ],
+    "ending_type": "open",
+    "starter_pick": true,
+    "creators": {
+      "writers": [
+        "김은희"
+      ],
+      "directors": [
+        "김원석"
+      ],
+      "cast": [
+        "이제훈",
+        "김혜수",
+        "조진웅"
+      ],
+      "source": "original",
+      "studios": [
+        "에이스토리"
+      ]
+    },
+    "prestige_tags": [
+      "baeksang_winner",
+      "hall_of_fame"
+    ],
+    "peak_rating_pct": 12.5,
+    "summary_ko": "낡은 무전기로 연결된 과거의 형사와 현재의 프로파일러가 함께 장기 미제사건을 파헤친다. 실제 사건을 모티브로 한국 장르물의 격을 끌어올린 김은희 작가의 대표 수사 스릴러.",
+    "summary_en": "A mysterious walkie-talkie links a cold-case profiler in the present with a tenacious detective in 1989 to rewrite tragic unsolved crimes.",
+    "famous_line": {
+      "ko": "포기하지 마세요. 과거는 바뀔 수 있습니다.",
+      "romanized": "Pogihaji maseyo. Gwageoneun bakkwil su itseumnida.",
+      "en": "Don't give up. The past can be changed."
+    },
+    "related_slugs": [
+      "kingdom-2019",
+      "misaeng-2014",
+      "the-glory-2022"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "4BoKOq43TD0",
+        "type": "trailer",
+        "title": "[종합 예고] 바뀐 과거와 뒤틀린 현재, 시간을 넘나드는 새로운 추적의 시작 #두번째시그널",
+        "channel": "tvN DRAMA",
+        "official": true
+      },
+      "ost": {
+        "id": "d1yFWuuSLOA",
+        "title": "장범준 - 회상 [시그널 OST] [가사/Lyrics]",
+        "channel": "웅키",
+        "official": false
+      },
+      "episode1_free": null,
+      "highlight": null,
+      "behind": null
+    },
+    "awards": [
+      "백상예술대상 TV부문 작품상·극본상·여자최우수연기상 (2016)",
+      "도쿄 드라마 어워즈 해외작품 특별상"
+    ],
+    "records": [
+      "일본 칸사이TV·중국 공식 리메이크 제작",
+      "한국 타임슬립 수사물의 기준"
+    ]
+  },
+  {
+    "slug": "goblin-2016",
+    "titles": {
+      "ko": "쓸쓸하고 찬란하神 - 도깨비",
+      "en": "Guardian: The Lonely and Great God",
+      "ja": "トッケビ〜君がくれた愛しい日々〜",
+      "zh": "鬼怪",
+      "es": "Guardian: The Lonely and Great God",
+      "ar": "العفريت",
+      "de": "Goblin",
+      "pt": "Guardian: The Lonely and Great God",
+      "id": "Goblin",
+      "hi": "गोब्लिन"
+    },
+    "era": "2010s",
+    "year": 2016,
+    "end_year": 2017,
+    "network": [
+      "tvn"
+    ],
+    "global_ott": [
+      "netflix",
+      "tving",
+      "viki"
+    ],
+    "format": "miniseries",
+    "episodes": 16,
+    "avg_runtime_min": 75,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "fantasy",
+      "secondary": [
+        "romance",
+        "comedy"
+      ],
+      "subgenres": [
+        "mythology_afterlife",
+        "melodrama"
+      ]
+    },
+    "tropes": [
+      "bromance",
+      "cohabitation",
+      "regression_rebirth",
+      "age_gap"
+    ],
+    "moods": [
+      "heart_flutter",
+      "tearjerker"
+    ],
+    "ending_type": "happy",
+    "starter_pick": true,
+    "creators": {
+      "writers": [
+        "김은숙"
+      ],
+      "directors": [
+        "이응복"
+      ],
+      "cast": [
+        "공유",
+        "김고은",
+        "이동욱",
+        "유인나"
+      ],
+      "source": "original",
+      "studios": [
+        "화앤담픽쳐스",
+        "스튜디오드래곤"
+      ]
+    },
+    "prestige_tags": [
+      "baeksang_winner",
+      "rating_20plus",
+      "hall_of_fame"
+    ],
+    "peak_rating_pct": 20.5,
+    "summary_ko": "불멸의 삶을 끝내기 위해 도깨비 신부를 기다리는 939세 도깨비 김신과 기억을 잃은 저승사자, 그리고 당찬 소녀 지은탁의 찬란한 신화 로맨스. 압도적 영상미와 전설적 OST의 결정체.",
+    "summary_en": "An immortal goblin seeking his destined bride to end his eternal life shares a home with an amnesiac Grim Reaper in a visual and musical masterpiece.",
+    "famous_line": {
+      "ko": "너와 함께한 시간 모두 눈부셨다. 날이 좋아서, 날이 좋지 않아서, 날이 적당해서.",
+      "romanized": "Nari joaseo, nari jochi anaseo, nari jeokdanghaeseo.",
+      "en": "Every moment I spent with you shined—because the weather was good, bad, and good enough."
+    },
+    "related_slugs": [
+      "secret-garden-2010",
+      "coffee-prince-2007",
+      "crash-landing-on-you-2019"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "UqwrhhEPxEc",
+        "type": "trailer",
+        "title": "Guardian : The Lonely and Great God [하이라이트] 초특급 판타지 로맨스 도깨비 6분 하이라이트 ′오직 도깨비 신부만이 그 검을 뽑을 것이다′ 16120",
+        "channel": "tvN DRAMA",
+        "official": true
+      },
+      "ost": {
+        "id": "pcKR0LPwoYs",
+        "title": "[도깨비 OST Part 1] 찬열, 펀치 (CHANYEOL, PUNCH) - Stay With Me MV",
+        "channel": "STONE MUSIC",
+        "official": false
+      },
+      "episode1_free": null,
+      "highlight": null,
+      "behind": null
+    },
+    "awards": [
+      "백상예술대상 TV부문 대상 (김은숙)·남자최우수연기상 (공유, 2017)",
+      "한국방송대상 작품상"
+    ],
+    "records": [
+      "최고 시청률 20.5%",
+      "OST 'Stay With Me' 유튜브 4억 뷰+ · 에일리 '첫눈처럼 너에게 가겠다' 연간 1위"
+    ]
+  },
+  {
+    "slug": "my-mister-2018",
+    "titles": {
+      "ko": "나의 아저씨",
+      "en": "My Mister",
+      "ja": "マイ・ディア・ミスター",
+      "zh": "我的大叔",
+      "es": "Mi señor",
+      "ar": "سيدي",
+      "de": "My Mister",
+      "pt": "Meu Senhor",
+      "id": "My Mister",
+      "hi": "My Mister"
+    },
+    "era": "2010s",
+    "year": 2018,
+    "end_year": 2018,
+    "network": [
+      "tvn"
+    ],
+    "global_ott": [
+      "netflix",
+      "tving",
+      "viki"
+    ],
+    "format": "miniseries",
+    "episodes": 16,
+    "avg_runtime_min": 75,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "human",
+      "secondary": [
+        "professional"
+      ],
+      "subgenres": [
+        "slice_of_life",
+        "office_corporate"
+      ]
+    },
+    "tropes": [
+      "grief_healing",
+      "career_burnout",
+      "found_family",
+      "neighborhood_bond"
+    ],
+    "moods": [
+      "deep_resonance",
+      "warm_healing"
+    ],
+    "ending_type": "happy",
+    "starter_pick": true,
+    "creators": {
+      "writers": [
+        "박해영"
+      ],
+      "directors": [
+        "김원석"
+      ],
+      "cast": [
+        "이선균",
+        "아이유",
+        "박호산",
+        "송새벽"
+      ],
+      "source": "original",
+      "studios": [
+        "초록뱀미디어",
+        "스튜디오드래곤"
+      ]
+    },
+    "prestige_tags": [
+      "baeksang_winner",
+      "hall_of_fame"
+    ],
+    "peak_rating_pct": 7.4,
+    "summary_ko": "삶의 무게를 묵묵히 버티는 40대 엔지니어 박동훈과 거친 세상을 홀로 견뎌온 20대 이지안이 서로의 상처를 통해 인간다움을 회복하는 이야기. 전 세계 평단과 시청자가 꼽는 최고의 휴먼 걸작.",
+    "summary_en": "A weary 40-something engineer and a fiercely guarded young woman burdened by debt quietly heal each other's deepest wounds.",
+    "famous_line": {
+      "ko": "아무것도 아니다. 네가 대수롭지 않게 받아들이면 남들도 대수롭지 않게 생각해.",
+      "romanized": "Amugeotdo anida.",
+      "en": "It's nothing. If you treat it as nothing, others will too."
+    },
+    "related_slugs": [
+      "misaeng-2014",
+      "when-life-gives-you-tangerines-2025",
+      "reply-1988-2015"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "lqh6KvHsy54",
+        "type": "trailer",
+        "title": "[#나의아저씨] 5시간 동안 내 삶을 위로해 주는 인생 드라마",
+        "channel": "디글 :Diggle",
+        "official": true
+      },
+      "ost": {
+        "id": "iqe220lkJzc",
+        "title": "Sondia - 어른 [나의 아저씨 OST] [가사/Lyrics]",
+        "channel": "웅키",
+        "official": false
+      },
+      "episode1_free": null,
+      "highlight": null,
+      "behind": null
+    },
+    "awards": [
+      "백상예술대상 TV부문 작품상·극본상 (2019)",
+      "서울드라마어워즈 우수상"
+    ],
+    "records": [
+      "MyDramaList 역대 최고 평점 최상위권(9.0+)",
+      "전 세계 비평가 선정 21세기 최고 휴먼 드라마"
+    ]
+  },
+  {
+    "slug": "sky-castle-2018",
+    "titles": {
+      "ko": "SKY 캐슬",
+      "en": "SKY Castle",
+      "ja": "SKYキャッスル",
+      "zh": "天空城堡",
+      "es": "Sky Castle",
+      "ar": "قلعة السماء",
+      "de": "SKY Castle",
+      "pt": "Sky Castle",
+      "id": "Sky Castle",
+      "hi": "SKY Castle"
+    },
+    "era": "2010s",
+    "year": 2018,
+    "end_year": 2019,
+    "network": [
+      "jtbc"
+    ],
+    "global_ott": [
+      "netflix",
+      "tving",
+      "viki"
+    ],
+    "format": "miniseries",
+    "episodes": 20,
+    "avg_runtime_min": 65,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "family_makjang",
+      "secondary": [
+        "thriller",
+        "comedy"
+      ],
+      "subgenres": [
+        "exam_education",
+        "black_comedy"
+      ]
+    },
+    "tropes": [
+      "social_satire",
+      "class_divide",
+      "whodunit_mystery",
+      "twist_ending"
+    ],
+    "moods": [
+      "edge_of_seat",
+      "dark_intense"
+    ],
+    "ending_type": "happy",
+    "starter_pick": false,
+    "creators": {
+      "writers": [
+        "유현미"
+      ],
+      "directors": [
+        "조현탁"
+      ],
+      "cast": [
+        "염정아",
+        "이태란",
+        "윤세아",
+        "김서형"
+      ],
+      "source": "original",
+      "studios": [
+        "HB엔터테인먼트",
+        "SLL"
+      ]
+    },
+    "prestige_tags": [
+      "baeksang_winner",
+      "rating_20plus",
+      "hall_of_fame"
+    ],
+    "peak_rating_pct": 23.8,
+    "summary_ko": "대한민국 상위 0.1%가 모여 사는 초호화 석조 주택단지에서 자녀를 의대에 보내기 위해 모든 것을 거는 부모들의 욕망과 파국. 한국 입시 현실을 예리하게 비튼 블랙코미디 스릴러.",
+    "summary_en": "Inside an exclusive estate for Korea's top 0.1%, affluent parents go to terrifying extremes to get their children into elite medical schools.",
+    "famous_line": {
+      "ko": "어머니, 전적으로 저를 믿으셔야 합니다.",
+      "romanized": "Eomeoni, jeonjeogeuro jeoreul mideusyeoya hamnida.",
+      "en": "Mother, you must trust me completely."
+    },
+    "related_slugs": [
+      "the-glory-2022",
+      "squid-game-2021",
+      "signal-2016"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "bUzrIcfwGws",
+        "type": "trailer",
+        "title": "[하이라이트] 명문 家 엄마들의 리얼 욕망 〈SKY 캐슬〉 11월 23일 첫 방송",
+        "channel": "JTBC Drama",
+        "official": true
+      },
+      "ost": {
+        "id": "PdDfuWJc9dA",
+        "title": "하진 - We All Lie (SKY 캐슬 OST) [Official Video]",
+        "channel": "워너뮤직코리아 (Warner Music Korea)",
+        "official": true
+      },
+      "episode1_free": null,
+      "highlight": null,
+      "behind": null
+    },
+    "awards": [
+      "백상예술대상 TV부문 연출상·여자최우수연기상·남자조연상·여자신인상 (2019)",
+      "아시안 텔레비전 어워즈(ATA) 최우수 드라마상"
+    ],
+    "records": [
+      "1.7%에서 시작해 23.8%로 14배 폭등한 역대급 역주행 기록",
+      "일본 TV아사히 공식 리메이크"
+    ]
+  },
+  {
+    "slug": "crash-landing-on-you-2019",
+    "titles": {
+      "ko": "사랑의 불시착",
+      "en": "Crash Landing on You",
+      "ja": "愛の不時着",
+      "zh": "爱的迫降",
+      "es": "Aterrizaje de emergencia en tu corazón",
+      "ar": "هبوط طارئ للحب",
+      "de": "Crash Landing on You",
+      "pt": "Pousando no Amor",
+      "id": "Crash Landing on You",
+      "hi": "क्रैश लैंडिंग ऑन यू"
+    },
+    "era": "2010s",
+    "year": 2019,
+    "end_year": 2020,
+    "network": [
+      "tvn"
+    ],
+    "global_ott": [
+      "netflix"
+    ],
+    "format": "miniseries",
+    "episodes": 16,
+    "avg_runtime_min": 85,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "romance",
+      "secondary": [
+        "comedy",
+        "human"
+      ],
+      "subgenres": [
+        "romcom",
+        "melodrama"
+      ]
+    },
+    "tropes": [
+      "north_south_korea",
+      "chaebol",
+      "forbidden_love",
+      "found_family",
+      "fish_out_of_water"
+    ],
+    "moods": [
+      "heart_flutter",
+      "tearjerker"
+    ],
+    "ending_type": "happy",
+    "starter_pick": true,
+    "creators": {
+      "writers": [
+        "박지은"
+      ],
+      "directors": [
+        "이정효"
+      ],
+      "cast": [
+        "현빈",
+        "손예진",
+        "서지혜",
+        "김정현"
+      ],
+      "source": "original",
+      "studios": [
+        "문화창고",
+        "스튜디오드래곤"
+      ]
+    },
+    "prestige_tags": [
+      "baeksang_winner",
+      "rating_20plus",
+      "netflix_top10",
+      "hall_of_fame"
+    ],
+    "peak_rating_pct": 21.7,
+    "summary_ko": "패러글라이딩 사고로 북한에 불시착한 남한 재벌 상속녀 윤세리와 그녀를 숨기고 지켜주는 북한 장교 리정혁의 절대 극비 로맨스. 팬데믹 시기 전 세계에 K-드라마 입문 폭풍을 일으킨 글로벌 대표작.",
+    "summary_en": "A South Korean chaebol heiress crash-lands by paraglider into North Korea, where a principled army officer risks everything to hide and protect her.",
+    "famous_line": {
+      "ko": "잘못 탄 기차가 때로는 목적지에 데려다준다.",
+      "romanized": "Jalmot tan gichaga ttaeroneun mokjeokjie deryeodajunda.",
+      "en": "Sometimes the wrong train takes you to the right station."
+    },
+    "related_slugs": [
+      "queen-of-tears-2024",
+      "my-love-from-the-star-2013",
+      "goblin-2016"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "b3onEnb3HSc",
+        "type": "trailer",
+        "title": "[5화 예고] 현빈의 폭탄 발언 '난 여자가 있소!' | 사랑의불시착 Crash Landing on You EP.5",
+        "channel": "tvN DRAMA",
+        "official": true
+      },
+      "ost": {
+        "id": "FFmdTU4Cpr8",
+        "title": "[사랑의 불시착 OST Part 4] 백예린 (Yerin Baek) - 다시 난, 여기 (Here I Am Again) MV",
+        "channel": "STONE MUSIC",
+        "official": false
+      },
+      "episode1_free": null,
+      "highlight": null,
+      "behind": null
+    },
+    "awards": [
+      "백상예술대상 TV부문 여자조연상·인기상 (2020)",
+      "아시안 아카데미 크리에이티브 어워즈(AACA) 최우수 드라마상",
+      "도쿄 드라마 어워즈 해외작품 특별상"
+    ],
+    "records": [
+      "tvN 방영 당시 최고 시청률 21.7%",
+      "일본 넷플릭스 10개월 연속 TOP 10 장기 흥행"
+    ]
+  }
+]
