@@ -208,6 +208,35 @@
     }
 
     var API_BASE = window.KDRAMA_API_BASE || 'https://kdrama-forest-api.orangescience.workers.dev';
+    var TURNSTILE_SITEKEY = '0x4AAAAAAHKViEsSegiPpy4r';
+    var turnstileToken = '';
+    var turnstileWidgetId = null;
+
+    (function mountTurnstile() {
+      var slot = document.getElementById('turnstileSlot');
+      if (!slot || !TURNSTILE_SITEKEY) return;
+      function renderWidget() {
+        if (!window.turnstile || turnstileWidgetId !== null) return;
+        slot.innerHTML = '';
+        turnstileWidgetId = window.turnstile.render(slot, {
+          sitekey: TURNSTILE_SITEKEY,
+          theme: 'light',
+          callback: function (tok) { turnstileToken = tok || ''; },
+          'expired-callback': function () { turnstileToken = ''; },
+          'error-callback': function () { turnstileToken = ''; }
+        });
+      }
+      if (window.turnstile) { renderWidget(); return; }
+      var existing = document.querySelector('script[data-kdrama-turnstile]');
+      if (existing) { existing.addEventListener('load', renderWidget); return; }
+      var sc = document.createElement('script');
+      sc.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';
+      sc.async = true;
+      sc.defer = true;
+      sc.setAttribute('data-kdrama-turnstile', '1');
+      sc.onload = renderWidget;
+      document.head.appendChild(sc);
+    })();
 
     function drawReviewItems(list) {
       if (!list.length) {
@@ -288,6 +317,7 @@
           spoiler: !!document.getElementById('revSpoiler').checked,
           text: text,
           lang: getLang(),
+          turnstileToken: turnstileToken,
           hp: ''
         };
         fetch(API_BASE + '/api/reviews', {
@@ -300,12 +330,20 @@
             localStorage.setItem(LAST_POST_KEY, String(Date.now()));
             document.getElementById('revText').value = '';
             document.getElementById('revSpoiler').checked = false;
+            if (window.turnstile && turnstileWidgetId !== null) window.turnstile.reset(turnstileWidgetId);
+            turnstileToken = '';
             revMsg.textContent = t('cOkMsg'); revMsg.style.color = '#1e7e56';
             renderReviews();
           })
           .catch(function (err) {
             if (err && err.message === 'abuse_blocked') {
               revMsg.textContent = '⚠️ ' + t('cErrBad'); revMsg.style.color = '#e11d48';
+              return;
+            }
+            if (err && err.message === 'turnstile_failed') {
+              revMsg.textContent = '⚠️ ' + t('cBotNote'); revMsg.style.color = '#e11d48';
+              if (window.turnstile && turnstileWidgetId !== null) window.turnstile.reset(turnstileWidgetId);
+              turnstileToken = '';
               return;
             }
             var allRev = loadJson(REVIEWS_KEY, {});
