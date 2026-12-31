@@ -27,7 +27,7 @@
     }
 
     // 배포 후 Cloudflare Worker / Vercel API가 설정된 경우 실시간 글로벌 조회수로 동기화
-    var apiBase = window.KDRAMA_COUNTER_API || '';
+    var apiBase = window.KDRAMA_COUNTER_API || 'https://kdrama-forest-api.orangescience.workers.dev/api/visit';
     function render(sCnt, pCnt) {
       var siteEl = document.getElementById('siteVisitCounter');
       if (siteEl) siteEl.textContent = t('lblSiteViews', { n: Number(sCnt).toLocaleString() });

@@ -207,27 +207,30 @@
       });
     }
 
-    function renderReviews() {
-      var allRev = loadJson(REVIEWS_KEY, {});
-      var list = (allRev[slug] || []).filter(function (r) { return (r.reports || 0) < 3; });
+    var API_BASE = window.KDRAMA_API_BASE || 'https://kdrama-forest-api.orangescience.workers.dev';
+
+    function drawReviewItems(list) {
       if (!list.length) {
         revListEl.innerHTML = '<p style="color:var(--muted);font-size:0.9rem">' + esc(t('cEmpty')) + '</p>';
         return;
       }
       revListEl.innerHTML = list.map(function (r) {
-        var pts = (r.points || []).map(function (pid) {
+        var ptsArr = Array.isArray(r.points) ? r.points : (function () { try { return JSON.parse(r.points || '[]'); } catch (e) { return []; } })();
+        var pts = ptsArr.map(function (pid) {
           var po = PRAISE_POINTS.find(function (x) { return x.id === pid; });
           return '<span class="mini-tag">' + esc(po ? t(po.key) : pid) + '</span>';
         }).join('');
+        var txt = r.body || r.text || '';
+        var dt = r.created_at || r.date || '';
         var bodyHtml = r.spoiler
-          ? '<div class="spoiler-mask" onclick="this.classList.toggle(\'revealed\')"><span>' + esc(t('cSpoilerMask')) + '</span><span class="spoiler-val">' + esc(r.text) + '</span></div>'
-          : '<p style="margin:8px 0 0;color:var(--text)">' + esc(r.text) + '</p>';
+          ? '<div class="spoiler-mask" onclick="this.classList.toggle(\'revealed\')"><span>' + esc(t('cSpoilerMask')) + '</span><span class="spoiler-val">' + esc(txt) + '</span></div>'
+          : '<p style="margin:8px 0 0;color:var(--text)">' + esc(txt) + '</p>';
         return (
           '<article class="review-item">' +
           '  <div class="review-head">' +
           '    <div><strong>' + esc(r.nick) + '</strong> <span style="color:var(--gold)">' + '★'.repeat(r.rating) + '</span> <span class="badge">' + esc((r.lang || 'ko').toUpperCase()) + '</span></div>' +
-          '    <div style="display:flex;gap:8px;align-items:center"><span style="color:var(--muted);font-size:0.78rem">' + r.date + '</span>' +
-          '      <button type="button" class="btn btn-ghost btn-sm" data-report-id="' + r.id + '">' + esc(t('cReport')) + '(' + (r.reports || 0) + ')</button>' +
+          '    <div style="display:flex;gap:8px;align-items:center"><span style="color:var(--muted);font-size:0.78rem">' + esc(dt) + '</span>' +
+          '      <button type="button" class="btn btn-ghost btn-sm" data-report-id="' + esc(r.id) + '">' + esc(t('cReport')) + '(' + (r.reports || 0) + ')</button>' +
           '    </div>' +
           '  </div>' +
           (pts ? '<div class="pill-row" style="margin-top:8px">' + pts + '</div>' : '') +
@@ -237,14 +240,31 @@
       }).join('');
     }
 
+    function renderReviews() {
+      fetch(API_BASE + '/api/reviews?slug=' + encodeURIComponent(slug))
+        .then(function (res) { if (!res.ok) throw new Error('HTTP ' + res.status); return res.json(); })
+        .then(function (data) { drawReviewItems(data.items || []); })
+        .catch(function () {
+          var allRev = loadJson(REVIEWS_KEY, {});
+          var list = (allRev[slug] || []).filter(function (r) { return (r.reports || 0) < 3; });
+          drawReviewItems(list);
+        });
+    }
+
     if (revListEl) {
       revListEl.addEventListener('click', function (e) {
         var btn = e.target.closest('[data-report-id]');
         if (!btn) return;
         var rid = btn.getAttribute('data-report-id');
-        var allRev = loadJson(REVIEWS_KEY, {});
-        var target = (allRev[slug] || []).find(function (x) { return x.id === rid; });
-        if (target) { target.reports = (target.reports || 0) + 1; saveJson(REVIEWS_KEY, allRev); renderReviews(); }
+        fetch(API_BASE + '/api/report', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ id: rid })
+        }).then(function () { renderReviews(); }).catch(function () {
+          var allRev = loadJson(REVIEWS_KEY, {});
+          var target = (allRev[slug] || []).find(function (x) { return x.id === rid; });
+          if (target) { target.reports = (target.reports || 0) + 1; saveJson(REVIEWS_KEY, allRev); renderReviews(); }
+        });
       });
     }
 
@@ -259,21 +279,50 @@
         var text = (document.getElementById('revText').value || '').trim();
         var checkBody = checkCleanText(text);
         if (!checkBody.ok) { revMsg.textContent = '⚠️ ' + checkBody.reason; revMsg.style.color = '#e11d48'; return; }
-        var allRev = loadJson(REVIEWS_KEY, {});
-        var list = allRev[slug] || [];
-        list.unshift({
-          id: 'rev_' + Date.now(), nick: nick,
+
+        var payload = {
+          slug: slug,
+          nick: nick,
           rating: parseInt(document.getElementById('revRating').value || '5', 10),
-          points: selectedPoints.slice(), spoiler: !!document.getElementById('revSpoiler').checked,
-          text: text, lang: getLang(), date: new Date().toISOString().slice(0, 10), reports: 0
-        });
-        allRev[slug] = list;
-        saveJson(REVIEWS_KEY, allRev);
-        localStorage.setItem(LAST_POST_KEY, String(Date.now()));
-        document.getElementById('revText').value = '';
-        document.getElementById('revSpoiler').checked = false;
-        revMsg.textContent = t('cOkMsg'); revMsg.style.color = '#1e7e56';
-        renderReviews();
+          points: selectedPoints.slice(),
+          spoiler: !!document.getElementById('revSpoiler').checked,
+          text: text,
+          lang: getLang(),
+          hp: ''
+        };
+        fetch(API_BASE + '/api/reviews', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        })
+          .then(function (res) { return res.json().then(function (d) { if (!res.ok) throw new Error(d.error || 'error'); return d; }); })
+          .then(function () {
+            localStorage.setItem(LAST_POST_KEY, String(Date.now()));
+            document.getElementById('revText').value = '';
+            document.getElementById('revSpoiler').checked = false;
+            revMsg.textContent = t('cOkMsg'); revMsg.style.color = '#1e7e56';
+            renderReviews();
+          })
+          .catch(function (err) {
+            if (err && err.message === 'abuse_blocked') {
+              revMsg.textContent = '⚠️ ' + t('cErrBad'); revMsg.style.color = '#e11d48';
+              return;
+            }
+            var allRev = loadJson(REVIEWS_KEY, {});
+            var list = allRev[slug] || [];
+            list.unshift({
+              id: 'rev_' + Date.now(), nick: payload.nick, rating: payload.rating,
+              points: payload.points, spoiler: payload.spoiler, text: payload.text,
+              lang: payload.lang, date: new Date().toISOString().slice(0, 10), reports: 0
+            });
+            allRev[slug] = list;
+            saveJson(REVIEWS_KEY, allRev);
+            localStorage.setItem(LAST_POST_KEY, String(Date.now()));
+            document.getElementById('revText').value = '';
+            document.getElementById('revSpoiler').checked = false;
+            revMsg.textContent = t('cOkMsg'); revMsg.style.color = '#1e7e56';
+            renderReviews();
+          });
       });
     }
     renderReviews();
