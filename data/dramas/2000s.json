@@ -232,7 +232,7 @@
       "ko": "대장금",
       "en": "Dae Jang Geum",
       "ja": "宮廷女官チャングムの誓い",
-      "zh": "大长今",
+      "zh": "大長今",
       "es": "Una joya en el palacio",
       "ar": "جوهرة القصر",
       "de": "Jewel in the Palace",
@@ -808,5 +808,351 @@
       "최고 시청률 44.9%",
       "한국 사극 여성 서사의 정점"
     ]
+  },
+  {
+    "slug": "all-in-2003",
+    "titles": {
+      "ko": "올인",
+      "en": "All In",
+      "ja": "オールイン 運命の愛",
+      "zh": "All In 真爱赌注",
+      "es": "All In",
+      "ar": "الكل في",
+      "de": "All In",
+      "pt": "All In",
+      "id": "All In",
+      "hi": "ऑल इन"
+    },
+    "era": "2000s",
+    "year": 2003,
+    "end_year": 2003,
+    "network": [
+      "sbs"
+    ],
+    "global_ott": [
+      "wavve",
+      "youtube_free"
+    ],
+    "format": "mid_epic",
+    "episodes": 24,
+    "avg_runtime_min": 65,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "romance",
+      "secondary": [
+        "revenge_action"
+      ],
+      "subgenres": [
+        "melodrama",
+        "noir_crime"
+      ]
+    },
+    "tropes": [
+      "underdog_rise",
+      "second_chance",
+      "love_triangle",
+      "mastermind_revenge"
+    ],
+    "moods": [
+      "deep_resonance",
+      "edge_of_seat"
+    ],
+    "ending_type": "happy",
+    "starter_pick": false,
+    "creators": {
+      "writers": [
+        "최완규"
+      ],
+      "directors": [
+        "유철용"
+      ],
+      "studios": [
+        "초록뱀미디어",
+        "SBS 프로덕션"
+      ],
+      "cast": [
+        "이병헌",
+        "송혜교",
+        "지성",
+        "박솔미"
+      ],
+      "source": "true_story"
+    },
+    "prestige_tags": [
+      "baeksang_winner",
+      "rating_30plus",
+      "hall_of_fame"
+    ],
+    "peak_rating_pct": 47.7,
+    "awards": [
+      "백상예술대상 TV부문 남자최우수연기상 (이병헌, 2003)",
+      "SBS 연기대상 대상 (이병헌, 2003)",
+      "한국방송대상 작품상"
+    ],
+    "records": [
+      "최고 시청률 47.7% 기록",
+      "제주 섭지코지 한류 성지 열풍"
+    ],
+    "summary_ko": "불우한 어린 시절을 딛고 세계적 프로 갬블러로 거듭난 김인하와 첫사랑 민수연의 운명적 사랑과 승부를 그린 대서사 멜로.",
+    "summary_en": "Based on a real pro gambler's life, Kim In-ha rises from street brawls to the high-stakes tables of Las Vegas while fighting for his first love.",
+    "famous_line": {
+      "ko": "내가 가진 모든 걸 걸겠어. 내 전부를.",
+      "romanized": "Naega gajin modeun geol geolgesseo.",
+      "en": "I'm putting everything I have on the line."
+    },
+    "related_slugs": [
+      "sandglass-1995",
+      "autumn-in-my-heart-2000",
+      "iris-2009"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "IKQzmnflylU",
+        "type": "trailer",
+        "title": "💥올인 몰아보기💥이병헌-송혜교-지성 주연 최고 시청률 47.7%🔥 블록버스터급 대작 카지노 드라마 #명작리뷰",
+        "channel": "SBS 옛날 드라마 - 빽드",
+        "official": true
+      },
+      "ost": {
+        "id": "HXomquNMoOk",
+        "title": "박용하 - 처음 그 날처럼 (올인 OST) [1시간/가사/lyrics]",
+        "channel": "에딩",
+        "official": false
+      },
+      "episode1_free": null,
+      "highlight": null,
+      "behind": null
+    }
+  },
+  {
+    "slug": "full-house-2004",
+    "titles": {
+      "ko": "풀하우스",
+      "en": "Full House",
+      "ja": "フルハウス",
+      "zh": "浪漫满屋",
+      "es": "Full House",
+      "ar": "منزل مليئ بالحب",
+      "de": "Full House",
+      "pt": "Full House",
+      "id": "Full House",
+      "hi": "फुल हाउस"
+    },
+    "era": "2000s",
+    "year": 2004,
+    "end_year": 2004,
+    "network": [
+      "kbs2"
+    ],
+    "global_ott": [
+      "wavve",
+      "viki",
+      "youtube_free"
+    ],
+    "format": "miniseries",
+    "episodes": 16,
+    "avg_runtime_min": 65,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "romance",
+      "secondary": [
+        "comedy"
+      ],
+      "subgenres": [
+        "romcom"
+      ]
+    },
+    "tropes": [
+      "contract_romance",
+      "cohabitation",
+      "enemies_to_lovers",
+      "marriage_first"
+    ],
+    "moods": [
+      "laugh_out_loud",
+      "heart_flutter"
+    ],
+    "ending_type": "happy",
+    "starter_pick": true,
+    "creators": {
+      "writers": [
+        "민효정"
+      ],
+      "directors": [
+        "표민수"
+      ],
+      "studios": [
+        "김종학프로덕션"
+      ],
+      "cast": [
+        "송혜교",
+        "비",
+        "한은정",
+        "김성수"
+      ],
+      "source": "novel"
+    },
+    "prestige_tags": [
+      "rating_30plus",
+      "hall_of_fame"
+    ],
+    "peak_rating_pct": 40.2,
+    "awards": [
+      "KBS 연기대상 최우수연기상·인기상·베스트커플상 (2004)"
+    ],
+    "records": [
+      "최고 시청률 40.2%",
+      "태국·필리핀·중국 등 다수 국가 공식 리메이크된 K-로코 원조"
+    ],
+    "summary_ko": "집을 사기 당한 순수한 작가 지은과 톱스타 영재가 한 지붕 아래 계약결혼을 시작하며 벌어지는 유쾌한 동거 로맨스.",
+    "summary_en": "Swindled out of her beloved home, an aspiring writer enters a contract marriage with the superstar actor who bought it.",
+    "famous_line": {
+      "ko": "곰 세 마리가 한 집에 있어!",
+      "romanized": "Gom se mariga han jibe isseo!",
+      "en": "Three bears live in one house!"
+    },
+    "related_slugs": [
+      "my-lovely-sam-soon-2005",
+      "coffee-prince-2007",
+      "boys-over-flowers-2009"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "qQKpxWk70FU",
+        "type": "trailer",
+        "title": "[숏뭅X30분요약] 사기를 당한 송혜교🙊 비와 풀하우스에서 같이 산다? 드라마 풀하우스 | KBS명작 콜라보 | KBS 방송",
+        "channel": "KBS Drama Classic",
+        "official": true
+      },
+      "ost": {
+        "id": "QWFbTtyfe9I",
+        "title": "운명 - 풀하우스OST (Why - Fate) Lyrics",
+        "channel": "Rendi IR",
+        "official": false
+      },
+      "episode1_free": null,
+      "highlight": null,
+      "behind": null
+    }
+  },
+  {
+    "slug": "iris-2009",
+    "titles": {
+      "ko": "아이리스",
+      "en": "Iris",
+      "ja": "IRIS-アイリス-",
+      "zh": "IRIS",
+      "es": "Iris",
+      "ar": "آيريس",
+      "de": "Iris",
+      "pt": "Iris",
+      "id": "Iris",
+      "hi": "आइरिस"
+    },
+    "era": "2000s",
+    "year": 2009,
+    "end_year": 2009,
+    "network": [
+      "kbs2"
+    ],
+    "global_ott": [
+      "wavve",
+      "youtube_free"
+    ],
+    "format": "miniseries",
+    "episodes": 20,
+    "avg_runtime_min": 65,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "revenge_action",
+      "secondary": [
+        "thriller",
+        "romance"
+      ],
+      "subgenres": [
+        "military_spy",
+        "noir_crime"
+      ]
+    },
+    "tropes": [
+      "hidden_identity",
+      "mastermind_revenge",
+      "north_south_korea",
+      "forbidden_love"
+    ],
+    "moods": [
+      "edge_of_seat",
+      "dark_intense"
+    ],
+    "ending_type": "sad",
+    "starter_pick": false,
+    "creators": {
+      "writers": [
+        "김현준",
+        "조규원",
+        "김재은"
+      ],
+      "directors": [
+        "김규태",
+        "양윤호"
+      ],
+      "studios": [
+        "태원엔터테인먼트"
+      ],
+      "cast": [
+        "이병헌",
+        "김태희",
+        "정준호",
+        "김소연"
+      ],
+      "source": "original"
+    },
+    "prestige_tags": [
+      "baeksang_winner",
+      "rating_30plus",
+      "hall_of_fame"
+    ],
+    "peak_rating_pct": 39.9,
+    "awards": [
+      "백상예술대상 TV부문 작품상·남자최우수연기상 (이병헌, 2010)",
+      "도쿄 드라마 어워즈 해외작품 특별상 (2010)"
+    ],
+    "records": [
+      "최고 시청률 39.9%",
+      "한국 첩보 블록버스터 드라마의 신호탄"
+    ],
+    "summary_ko": "국가안전국(NSS) 특수요원들이 비밀 조직 아이리스의 음모와 배신 속에서 펼치는 초대형 첩보 액션 멜로.",
+    "summary_en": "Elite intelligence agents uncover a shadowy global conspiracy called IRIS that threatens peace on the Korean peninsula.",
+    "famous_line": {
+      "ko": "사탕 키스, 기억해?",
+      "romanized": "Satang kiseu, gieokhae?",
+      "en": "Remember the candy kiss?"
+    },
+    "related_slugs": [
+      "sandglass-1995",
+      "all-in-2003",
+      "descendants-of-the-sun-2016"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "BQvqN-oCI-k",
+        "type": "trailer",
+        "title": "[EP1-02] 티격태격 캐미? 태쁘 김태희 X 연기의신 이병헌 원샷대결! [아이리스] ㅣ KBS방송",
+        "channel": "KBS Drama Classic",
+        "official": true
+      },
+      "ost": {
+        "id": "tmp_1hc3p2A",
+        "title": "백지영 - 잊지 말아요 [아이리스 OST] [가사/Lyrics]",
+        "channel": "웅키",
+        "official": false
+      },
+      "episode1_free": null,
+      "highlight": null,
+      "behind": null
+    }
   }
 ]

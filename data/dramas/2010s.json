@@ -1043,5 +1043,933 @@
       "tvN 방영 당시 최고 시청률 21.7%",
       "일본 넷플릭스 10개월 연속 TOP 10 장기 흥행"
     ]
+  },
+  {
+    "slug": "descendants-of-the-sun-2016",
+    "titles": {
+      "ko": "태양의 후예",
+      "en": "Descendants of the Sun",
+      "ja": "太陽の末裔",
+      "zh": "太阳的后裔",
+      "es": "Descendientes del sol",
+      "ar": "أحفاد الشمس",
+      "de": "Descendants of the Sun",
+      "pt": "Descendentes do Sol",
+      "id": "Descendants of the Sun",
+      "hi": "डिसेंडेंट्स ऑफ़ द सन"
+    },
+    "era": "2010s",
+    "year": 2016,
+    "end_year": 2016,
+    "network": [
+      "kbs2"
+    ],
+    "global_ott": [
+      "netflix",
+      "viki",
+      "wavve"
+    ],
+    "format": "miniseries",
+    "episodes": 16,
+    "avg_runtime_min": 60,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "romance",
+      "secondary": [
+        "professional",
+        "revenge_action"
+      ],
+      "subgenres": [
+        "military_spy",
+        "medical",
+        "melodrama"
+      ]
+    },
+    "tropes": [
+      "second_chance",
+      "forbidden_love",
+      "hospital_er",
+      "found_family"
+    ],
+    "moods": [
+      "heart_flutter",
+      "edge_of_seat"
+    ],
+    "ending_type": "happy",
+    "starter_pick": true,
+    "creators": {
+      "writers": [
+        "김은숙",
+        "김원석"
+      ],
+      "directors": [
+        "이응복",
+        "백상훈"
+      ],
+      "studios": [
+        "NEW",
+        "바른손"
+      ],
+      "cast": [
+        "송중기",
+        "송혜교",
+        "진구",
+        "김지원"
+      ],
+      "source": "original"
+    },
+    "prestige_tags": [
+      "baeksang_winner",
+      "rating_30plus",
+      "hall_of_fame"
+    ],
+    "peak_rating_pct": 38.8,
+    "awards": [
+      "백상예술대상 TV부문 대상 (2016)",
+      "KBS 연기대상 대상 (송중기·송혜교)",
+      "한국방송대상 작품상"
+    ],
+    "records": [
+      "최고 시청률 38.8%",
+      "중국 아이치이 누적 20억 뷰+ · 전 세계 32개국 수출 신드롬"
+    ],
+    "summary_ko": "낯선 재난 지역 우르크에 파병된 특전사 대위 유시진과 의료봉사단 외과의사 강모연이 생사의 기로에서 키워가는 기적 같은 사랑.",
+    "summary_en": "An elite special-forces captain and a principled surgeon fall in love amid earthquakes and crises in a distant peacekeeping zone.",
+    "famous_line": {
+      "ko": "사과할까요, 고백할까요?",
+      "romanized": "Sagwahalkkayo, gobaekhalkkayo?",
+      "en": "Should I apologize, or should I confess?"
+    },
+    "related_slugs": [
+      "goblin-2016",
+      "crash-landing-on-you-2019",
+      "mr-sunshine-2018"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "yz7pqgrkatc",
+        "type": "trailer",
+        "title": "‘ 태양의 후예 ’ 송혜교x송중기 1차 메인예고편 대공개! ㅣ KBS방송",
+        "channel": "KBS Drama Classic",
+        "official": true
+      },
+      "ost": {
+        "id": "JdhMyRio_Es",
+        "title": "윤미래 - ALWAYS [태양의 후예 OST] [가사/Lyrics]",
+        "channel": "웅키",
+        "official": false
+      },
+      "episode1_free": null,
+      "highlight": null,
+      "behind": null
+    }
+  },
+  {
+    "slug": "moon-lovers-2016",
+    "titles": {
+      "ko": "달의 연인 - 보보경심 려",
+      "en": "Moon Lovers: Scarlet Heart Ryeo",
+      "ja": "麗 〜花萌ゆる8人の皇子たち〜",
+      "zh": "步步惊心：丽",
+      "es": "Moon Lovers: Scarlet Heart Ryeo",
+      "ar": "أحباء القمر - القلب القرمزي ريو",
+      "de": "Moon Lovers: Scarlet Heart Ryeo",
+      "pt": "Moon Lovers: Scarlet Heart Ryeo",
+      "id": "Scarlet Heart: Ryeo",
+      "hi": "Moon Lovers: Scarlet Heart Ryeo"
+    },
+    "era": "2010s",
+    "year": 2016,
+    "end_year": 2016,
+    "network": [
+      "sbs"
+    ],
+    "global_ott": [
+      "viki",
+      "wavve"
+    ],
+    "format": "miniseries",
+    "episodes": 20,
+    "avg_runtime_min": 60,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "sageuk",
+      "secondary": [
+        "romance",
+        "fantasy"
+      ],
+      "subgenres": [
+        "romance_sageuk",
+        "time_slip",
+        "melodrama"
+      ]
+    },
+    "tropes": [
+      "time_travel",
+      "palace_intrigue",
+      "love_triangle",
+      "forbidden_love"
+    ],
+    "moods": [
+      "tearjerker",
+      "heart_flutter"
+    ],
+    "ending_type": "sad",
+    "starter_pick": true,
+    "creators": {
+      "writers": [
+        "조윤영"
+      ],
+      "directors": [
+        "김규태"
+      ],
+      "studios": [
+        "바람이분다",
+        "NBC유니버설"
+      ],
+      "cast": [
+        "이준기",
+        "아이유",
+        "강하늘",
+        "홍종현"
+      ],
+      "source": "remake"
+    },
+    "prestige_tags": [
+      "hall_of_fame"
+    ],
+    "peak_rating_pct": 11.3,
+    "awards": [
+      "SBS 연기대상 베스트커플상·10대스타상 (이준기·아이유, 2016)"
+    ],
+    "records": [
+      "해외 팬덤 시즌2 청원 최다 기록",
+      "글로벌 누적 스트리밍 수억 뷰 기록"
+    ],
+    "summary_ko": "개기일식 날 21세기에서 고려 황실로 타임슬립한 해수가 차가운 4황자 왕소와 비극적 권력 다툼 속에서 펼치는 애절한 궁중 로맨스.",
+    "summary_en": "Swept back in time during a solar eclipse to the Goryeo dynasty, a modern woman is caught between royal brothers and a fierce throne struggle.",
+    "famous_line": {
+      "ko": "너와 나의 세계가 같지 않다면 내가 너를 찾아가겠어.",
+      "romanized": "Naega neoreul chajagagesseo.",
+      "en": "If our worlds are different, I will come find you."
+    },
+    "related_slugs": [
+      "goblin-2016",
+      "hotel-del-luna-2019",
+      "my-mister-2018"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "6dV_hlPzReE",
+        "type": "trailer",
+        "title": "[#또보드] 21세기 아이유가 고려에 불시착하다?!😲 험난하고도 귀여운(?) 고려 생활 적응기🧡 #달의연인 #보보경심려",
+        "channel": "SBS 옛날 드라마 - 빽드",
+        "official": true
+      },
+      "ost": {
+        "id": "JvjWy4saR08",
+        "title": "[달의 연인 - 보보경심 려 OST Part 1] 첸, 백현, 시우민 (EXO) - 너를 위해 MV",
+        "channel": "STONE MUSIC",
+        "official": false
+      },
+      "episode1_free": null,
+      "highlight": null,
+      "behind": null
+    }
+  },
+  {
+    "slug": "weightlifting-fairy-kim-bok-joo-2016",
+    "titles": {
+      "ko": "역도요정 김복주",
+      "en": "Weightlifting Fairy Kim Bok-Joo",
+      "ja": "力道妖精キム・ボクジュ",
+      "zh": "举重妖精金福珠",
+      "es": "Weightlifting Fairy Kim Bok Joo",
+      "ar": "جنية رفع الأثقال كيم بوك جو",
+      "de": "Weightlifting Fairy Kim Bok Joo",
+      "pt": "Weightlifting Fairy Kim Bok-joo",
+      "id": "Weightlifting Fairy Kim Bok-Joo",
+      "hi": "Weightlifting Fairy Kim Bok-Joo"
+    },
+    "era": "2010s",
+    "year": 2016,
+    "end_year": 2017,
+    "network": [
+      "mbc"
+    ],
+    "global_ott": [
+      "netflix",
+      "viki",
+      "wavve"
+    ],
+    "format": "miniseries",
+    "episodes": 16,
+    "avg_runtime_min": 60,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "youth",
+      "secondary": [
+        "romance",
+        "comedy"
+      ],
+      "subgenres": [
+        "campus",
+        "youth_romance",
+        "sports"
+      ]
+    },
+    "tropes": [
+      "childhood_friends",
+      "enemies_to_lovers",
+      "underdog_rise",
+      "food_comfort"
+    ],
+    "moods": [
+      "heart_flutter",
+      "laugh_out_loud"
+    ],
+    "ending_type": "happy",
+    "starter_pick": true,
+    "creators": {
+      "writers": [
+        "양희승",
+        "김수진"
+      ],
+      "directors": [
+        "오현종"
+      ],
+      "studios": [
+        "초록뱀미디어"
+      ],
+      "cast": [
+        "이성경",
+        "남주혁",
+        "경수진",
+        "이재윤"
+      ],
+      "source": "original"
+    },
+    "prestige_tags": [
+      "hall_of_fame"
+    ],
+    "peak_rating_pct": 5.4,
+    "awards": [
+      "MBC 연기대상 미니시리즈 우수연기상 (이성경)·신인상 (남주혁, 2016)"
+    ],
+    "records": [
+      "국내 시청률 대비 글로벌 OTT·유튜브 역주행 1위 청춘 로코",
+      "'메시 좋아하세요?' 글로벌 밈 탄생"
+    ],
+    "summary_ko": "바벨만 들던 스물한 살 역도선수 김복주에게 닥친 폭풍 같은 첫사랑과, 체대 청춘들의 풋풋하고 건강한 성장기를 그린 힐링 캠퍼스 로코.",
+    "summary_en": "A dedicated college weightlifter experiences her chaotic first love alongside a teasing swimmer in Korea's most beloved feel-good campus rom-com.",
+    "famous_line": {
+      "ko": "메시 좋아하세요?",
+      "romanized": "Messi joahaseyo?",
+      "en": "Do you like Messi?"
+    },
+    "related_slugs": [
+      "strong-woman-do-bong-soon-2017",
+      "twenty-five-twenty-one-2022",
+      "lovely-runner-2024"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "ngICCUqBHWI",
+        "type": "trailer",
+        "title": "이성경&남주혁 데이트를 하다?!Make a date with friends",
+        "channel": "MBCdrama",
+        "official": true
+      },
+      "ost": {
+        "id": "9XDTYPnhxXY",
+        "title": "한희정 Han Hee Jung - 꿈꾼다 Dream (역도요정 김복주 OST PART 3) Official M/V",
+        "channel": "GENIE MUSIC",
+        "official": true
+      },
+      "episode1_free": null,
+      "highlight": null,
+      "behind": null
+    }
+  },
+  {
+    "slug": "strong-woman-do-bong-soon-2017",
+    "titles": {
+      "ko": "힘쎈여자 도봉순",
+      "en": "Strong Woman Do Bong-soon",
+      "ja": "力の強い女ト・ボンスン",
+      "zh": "大力女子都奉顺",
+      "es": "Strong Woman Do Bong-soon",
+      "ar": "المرأة القوية دو بونغ سون",
+      "de": "Strong Girl Bong-soon",
+      "pt": "Strong Woman Do Bong-soon",
+      "id": "Strong Woman Do Bong-soon",
+      "hi": "Strong Woman Do Bong-soon"
+    },
+    "era": "2010s",
+    "year": 2017,
+    "end_year": 2017,
+    "network": [
+      "jtbc"
+    ],
+    "global_ott": [
+      "netflix",
+      "viki",
+      "tving"
+    ],
+    "format": "miniseries",
+    "episodes": 16,
+    "avg_runtime_min": 65,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "comedy",
+      "secondary": [
+        "romance",
+        "fantasy"
+      ],
+      "subgenres": [
+        "romcom",
+        "superpower"
+      ]
+    },
+    "tropes": [
+      "hidden_identity",
+      "corporate_office",
+      "love_triangle",
+      "unrequited_love"
+    ],
+    "moods": [
+      "laugh_out_loud",
+      "heart_flutter"
+    ],
+    "ending_type": "happy",
+    "starter_pick": true,
+    "creators": {
+      "writers": [
+        "백미경"
+      ],
+      "directors": [
+        "이형민"
+      ],
+      "studios": [
+        "JS픽쳐스",
+        "드라마하우스"
+      ],
+      "cast": [
+        "박보영",
+        "박형식",
+        "지수"
+      ],
+      "source": "original"
+    },
+    "prestige_tags": [
+      "hall_of_fame"
+    ],
+    "peak_rating_pct": 9.7,
+    "awards": [
+      "서울드라마어워즈 한류드라마 여자연기자상 (박보영, 2017)"
+    ],
+    "records": [
+      "방영 당시 JTBC 역대 드라마 최고 시청률 경신(9.7%)",
+      "박보영·박형식 '멍뭉커플' 글로벌 열풍"
+    ],
+    "summary_ko": "선천적으로 어마어마한 괴력을 타고난 도봉순이 엉뚱한 게임회사 CEO 안민혁의 경호원이 되며 벌어지는 유쾌한 판타지 로코.",
+    "summary_en": "Born with superhuman strength, tiny Do Bong-soon becomes bodyguard to an eccentric gaming CEO while catching a neighborhood kidnapper.",
+    "famous_line": {
+      "ko": "땅콩처럼 작은 게 내 마음속엔 꽉 찼네.",
+      "romanized": "Ttangkoncheoreom jageun ge nae maeumsogen kkwak channe.",
+      "en": "Someone as tiny as a peanut has completely filled my heart."
+    },
+    "related_slugs": [
+      "weightlifting-fairy-kim-bok-joo-2016",
+      "secretary-kim-2018",
+      "business-proposal-2022"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "sFYow0NUtNI",
+        "type": "trailer",
+        "title": "\"가세요, 제발!!\" 시한폭탄과 함께 갇힌 박보영, 갈 수 없는 박형식 힘쎈여자 도봉순 14회",
+        "channel": "JTBC Drama",
+        "official": true
+      },
+      "ost": {
+        "id": "tUUk7ktOy4Y",
+        "title": "정은지 (Jeong Eun Ji) - 그대란 정원 (힘쎈여자 도봉순 OST) [Music Video]",
+        "channel": "워너뮤직코리아 (Warner Music Korea)",
+        "official": true
+      },
+      "episode1_free": null,
+      "highlight": null,
+      "behind": null
+    }
+  },
+  {
+    "slug": "stranger-2017",
+    "titles": {
+      "ko": "비밀의 숲",
+      "en": "Stranger",
+      "ja": "秘密の森〜深い闇の向こうに〜",
+      "zh": "秘密森林",
+      "es": "Stranger",
+      "ar": "الغابة السرية",
+      "de": "Stranger",
+      "pt": "Stranger",
+      "id": "Stranger",
+      "hi": "Stranger"
+    },
+    "era": "2010s",
+    "year": 2017,
+    "end_year": 2020,
+    "network": [
+      "tvn"
+    ],
+    "global_ott": [
+      "netflix",
+      "tving"
+    ],
+    "format": "seasonal",
+    "episodes": 32,
+    "avg_runtime_min": 65,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "thriller",
+      "secondary": [
+        "professional"
+      ],
+      "subgenres": [
+        "legal_crime",
+        "detective",
+        "psychological"
+      ]
+    },
+    "tropes": [
+      "corruption_fight",
+      "whodunit_mystery",
+      "cold_lead_warm_heart",
+      "courtroom"
+    ],
+    "moods": [
+      "edge_of_seat",
+      "deep_resonance"
+    ],
+    "ending_type": "open",
+    "starter_pick": true,
+    "creators": {
+      "writers": [
+        "이수연"
+      ],
+      "directors": [
+        "안길호",
+        "박현석"
+      ],
+      "studios": [
+        "시그널엔터테인먼트",
+        "아이오케이미디어",
+        "스튜디오드래곤"
+      ],
+      "cast": [
+        "조승우",
+        "배두나",
+        "이준혁",
+        "유재명"
+      ],
+      "source": "original"
+    },
+    "prestige_tags": [
+      "baeksang_winner",
+      "emmy_global",
+      "hall_of_fame"
+    ],
+    "peak_rating_pct": 9.4,
+    "awards": [
+      "백상예술대상 TV부문 대상·극본상·남자최우수연기상(조승우) 3관왕 (2018)",
+      "뉴욕타임스 선정 '2017 최고의 인터내셔널 TV쇼 Top 10'"
+    ],
+    "records": [
+      "뉴욕타임스 베스트 인터내셔널 TV쇼 선정",
+      "한국 웰메이드 검찰 수사물의 절대 기준"
+    ],
+    "summary_ko": "감정을 느끼지 못하는 외톨이 검사 황시목과 정의로운 형사 한여진이 검찰 스폰서 살인사건과 거대 부패 카르텔의 실체를 파헤치는 치밀한 추적극.",
+    "summary_en": "An emotionless prosecutor teams up with a warm-hearted detective to unravel a murder tied to deep institutional corruption.",
+    "famous_line": {
+      "ko": "침묵하는 자가 공범이다.",
+      "romanized": "Chimmukhaneun jaga gongbeomida.",
+      "en": "Those who stay silent are accomplices."
+    },
+    "related_slugs": [
+      "signal-2016",
+      "my-mister-2018",
+      "vincenzo-2021"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "U0_QJw2nY9w",
+        "type": "trailer",
+        "title": "Stranger [최초]조승우가 범인? 모두가 동기를 가진 용의자!(시간 순삭 1분 하이라이트) 170602 EP.0",
+        "channel": "tvN DRAMA",
+        "official": true
+      },
+      "ost": {
+        "id": "RPYLUU__UFQ",
+        "title": "[MV] 윤미래 - Lost [비밀의 숲2 OST Part.5 (Stranger2 OST Part.5)]",
+        "channel": "VLENDING 블렌딩",
+        "official": true
+      },
+      "episode1_free": null,
+      "highlight": null,
+      "behind": null
+    }
+  },
+  {
+    "slug": "mr-sunshine-2018",
+    "titles": {
+      "ko": "미스터 션샤인",
+      "en": "Mr. Sunshine",
+      "ja": "ミスター・サンシャイン",
+      "zh": "阳光先生",
+      "es": "Mr. Sunshine",
+      "ar": "السيد المشرق",
+      "de": "Mr. Sunshine",
+      "pt": "Mr. Sunshine",
+      "id": "Mr. Sunshine",
+      "hi": "Mr. Sunshine"
+    },
+    "era": "2010s",
+    "year": 2018,
+    "end_year": 2018,
+    "network": [
+      "tvn"
+    ],
+    "global_ott": [
+      "netflix",
+      "tving"
+    ],
+    "format": "mid_epic",
+    "episodes": 24,
+    "avg_runtime_min": 75,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "sageuk",
+      "secondary": [
+        "romance",
+        "revenge_action"
+      ],
+      "subgenres": [
+        "modern_history",
+        "melodrama"
+      ]
+    },
+    "tropes": [
+      "forbidden_love",
+      "class_divide",
+      "love_triangle",
+      "mastermind_revenge"
+    ],
+    "moods": [
+      "deep_resonance",
+      "tearjerker"
+    ],
+    "ending_type": "sad",
+    "starter_pick": true,
+    "creators": {
+      "writers": [
+        "김은숙"
+      ],
+      "directors": [
+        "이응복"
+      ],
+      "studios": [
+        "화앤담픽쳐스",
+        "스튜디오드래곤"
+      ],
+      "cast": [
+        "이병헌",
+        "김태리",
+        "유연석",
+        "김민정",
+        "변요한"
+      ],
+      "source": "original"
+    },
+    "prestige_tags": [
+      "baeksang_winner",
+      "netflix_top10",
+      "hall_of_fame"
+    ],
+    "peak_rating_pct": 18.1,
+    "awards": [
+      "백상예술대상 TV부문 남자최우수연기상 (이병헌, 2019)",
+      "아시아태평양 스타어워즈 대상 (이병헌) · 올해의 드라마상"
+    ],
+    "records": [
+      "tvN 역대 최고 시청률 최상위권(18.1%)",
+      "전 세계 영화급 미장센으로 극찬받은 구한말 의병 대서사"
+    ],
+    "summary_ko": "신미양요 때 군함에 승선해 미국으로 건너간 노비 출신 미 해병대 장교 유진 초이가 조선으로 돌아와 사대부 애기씨 고애신과 조국의 독립을 마주하는 대서사.",
+    "summary_en": "Returning to late-Joseon Korea as a US Marine officer, a former slave meets a noblewoman secretly fighting as a freedom sniper.",
+    "famous_line": {
+      "ko": "합시다, 러브. 나랑 같이.",
+      "romanized": "Hapsida, reobeu. Narang gachi.",
+      "en": "Let's do 'love.' Together with me."
+    },
+    "related_slugs": [
+      "goblin-2016",
+      "twenty-five-twenty-one-2022",
+      "sandglass-1995"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "-sHaszIAyLE",
+        "type": "trailer",
+        "title": "Mr. Sunshine [예고] 이병헌을 이방인이라 단정하는 김태리, 그 이유는?! 180707 EP.0",
+        "channel": "tvN DRAMA",
+        "official": true
+      },
+      "ost": {
+        "id": "BbMVsmPxC3c",
+        "title": "Park Hyo Shin - The Day(그 날) [Mr. Sunshine OST]",
+        "channel": "Kpop MV",
+        "official": false
+      },
+      "episode1_free": null,
+      "highlight": null,
+      "behind": null
+    }
+  },
+  {
+    "slug": "secretary-kim-2018",
+    "titles": {
+      "ko": "김비서가 왜 그럴까",
+      "en": "What's Wrong with Secretary Kim",
+      "ja": "キム秘書はいったい、なぜ?",
+      "zh": "金秘书为何那样",
+      "es": "What's Wrong with Secretary Kim",
+      "ar": "ما هو الخطأ مع وزير كيم؟",
+      "de": "Was ist los mit Sekretärin Kim?",
+      "pt": "What's Wrong with Secretary Kim",
+      "id": "What's Wrong with Secretary Kim",
+      "hi": "What's Wrong with Secretary Kim"
+    },
+    "era": "2010s",
+    "year": 2018,
+    "end_year": 2018,
+    "network": [
+      "tvn"
+    ],
+    "global_ott": [
+      "netflix",
+      "viki",
+      "tving"
+    ],
+    "format": "miniseries",
+    "episodes": 16,
+    "avg_runtime_min": 65,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "romance",
+      "secondary": [
+        "comedy"
+      ],
+      "subgenres": [
+        "office_romance",
+        "romcom"
+      ]
+    },
+    "tropes": [
+      "corporate_office",
+      "chaebol",
+      "childhood_friends",
+      "cold_lead_warm_heart"
+    ],
+    "moods": [
+      "heart_flutter",
+      "laugh_out_loud"
+    ],
+    "ending_type": "happy",
+    "starter_pick": true,
+    "creators": {
+      "writers": [
+        "백선우",
+        "최보림"
+      ],
+      "directors": [
+        "박준화"
+      ],
+      "studios": [
+        "본팩토리",
+        "스튜디오드래곤"
+      ],
+      "cast": [
+        "박서준",
+        "박민영",
+        "이태환"
+      ],
+      "source": "webnovel"
+    },
+    "prestige_tags": [
+      "hall_of_fame"
+    ],
+    "peak_rating_pct": 8.7,
+    "awards": [
+      "아시아태평양 스타어워즈 중편드라마 남자최우수연기상 (박서준)",
+      "코리아드라마어워즈 여자우수연기상 (박민영)"
+    ],
+    "records": [
+      "유튜브 클립 누적 조회수 수억 뷰 오피스 로코 교과서",
+      "필리핀 등 해외 리메이크"
+    ],
+    "summary_ko": "재력·얼굴·수완을 모두 갖춘 나르시시스트 부회장 이영준과 그를 9년간 완벽히 보좌해온 비서계 레전드 김미소의 갑작스러운 퇴사 밀당 로맨스.",
+    "summary_en": "A narcissistic vice-chairman panics when his flawless secretary of nine years suddenly hands in her resignation.",
+    "famous_line": {
+      "ko": "내가 영준이니까. 완벽한 이영준이니까.",
+      "romanized": "Wabyeokhan Lee Young-jun-inikka.",
+      "en": "Because I am Lee Young-joon. Perfection himself."
+    },
+    "related_slugs": [
+      "business-proposal-2022",
+      "strong-woman-do-bong-soon-2017",
+      "itaewon-class-2020"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "OE3T2_WEDX8",
+        "type": "trailer",
+        "title": "EP8-14 밀치고 날아가던던 과거는 안녕🤗  트라우마는 개나 줘버린 박서준, 키스 기관차 본격 출발합니다💓 | 김비서가왜그럴까",
+        "channel": "디글 클래식 :Diggle Classic",
+        "official": true
+      },
+      "ost": {
+        "id": "Q9mGbEpB_sk",
+        "title": "[MV] Kihyun (Monsta X) & Seola (WJSN) – Love Virus | What's Wrong With Secretary Kim OST PART 1",
+        "channel": "JRUOST",
+        "official": false
+      },
+      "episode1_free": null,
+      "highlight": null,
+      "behind": null
+    }
+  },
+  {
+    "slug": "hotel-del-luna-2019",
+    "titles": {
+      "ko": "호텔 델루나",
+      "en": "Hotel del Luna",
+      "ja": "ホテルデルーナ",
+      "zh": "德鲁纳酒店",
+      "es": "Hotel Del Luna",
+      "ar": "فندق ديل لونا",
+      "de": "Hotel del Luna",
+      "pt": "Hotel del Luna",
+      "id": "Hotel del Luna",
+      "hi": "Hotel del Luna"
+    },
+    "era": "2010s",
+    "year": 2019,
+    "end_year": 2019,
+    "network": [
+      "tvn"
+    ],
+    "global_ott": [
+      "netflix",
+      "viki",
+      "tving"
+    ],
+    "format": "miniseries",
+    "episodes": 16,
+    "avg_runtime_min": 75,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "fantasy",
+      "secondary": [
+        "romance",
+        "horror"
+      ],
+      "subgenres": [
+        "mythology_afterlife",
+        "melodrama"
+      ]
+    },
+    "tropes": [
+      "regression_rebirth",
+      "grief_healing",
+      "cold_lead_warm_heart",
+      "enemies_to_lovers"
+    ],
+    "moods": [
+      "heart_flutter",
+      "tearjerker"
+    ],
+    "ending_type": "bittersweet",
+    "starter_pick": true,
+    "creators": {
+      "writers": [
+        "홍정은",
+        "홍미란"
+      ],
+      "directors": [
+        "오충환"
+      ],
+      "studios": [
+        "지티스트",
+        "스튜디오드래곤"
+      ],
+      "cast": [
+        "아이유",
+        "여진구",
+        "신정근",
+        "배해선"
+      ],
+      "source": "original"
+    },
+    "prestige_tags": [
+      "hall_of_fame"
+    ],
+    "peak_rating_pct": 12.0,
+    "awards": [
+      "멜론뮤직어워드 베스트 OST상 (거미)",
+      "코리아드라마어워즈 작품상 노미네이트"
+    ],
+    "records": [
+      "2019년 tvN 최고 시청률 1위(12.0%)",
+      "OST 6곡 이상 음원 차트 1위 올킬 기록"
+    ],
+    "summary_ko": "엘리트 호텔리어 구찬성이 천 년의 세월을 갇혀 살던 까칠하고 아름다운 사장 장만월의 귀신 전용 호텔 '델루나'를 운영하며 겪는 판타지 로맨스.",
+    "summary_en": "An elite hotelier becomes manager of a mystical Seoul hotel exclusively serving lingering ghosts and its fiercely stylish millennia-old owner.",
+    "famous_line": {
+      "ko": "사라져야 할 것들은 사라져야 해. 그래야 다음이 오는 거야.",
+      "romanized": "Geuraeya daeumi oneun geoya.",
+      "en": "What must fade away has to go, so the next chapter can arrive."
+    },
+    "related_slugs": [
+      "goblin-2016",
+      "my-mister-2018",
+      "alchemy-of-souls-2022"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "7qzpLGHNDCo",
+        "type": "trailer",
+        "title": "[하이라이트] '일 하고 싶지?' 이지은x여진구 [호텔 델루나] 첫 영업 시작합니다 호텔 델루나 Hotel Del Luna",
+        "channel": "tvN DRAMA",
+        "official": true
+      },
+      "ost": {
+        "id": "OJ8nt2XV4TQ",
+        "title": "거미 (Gummy) - 기억해줘요 내 모든 날과 그때를 | 가사 | 호텔델루나 OST (Hotel DelLuna OST)",
+        "channel": "Hello, My Music Player",
+        "official": false
+      },
+      "episode1_free": null,
+      "highlight": null,
+      "behind": null
+    }
   }
 ]

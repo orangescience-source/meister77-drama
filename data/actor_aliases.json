@@ -19,7 +19,17 @@
     "이선균": ["lee sun-kyun", "이선균", "イ・ソンギュン", "李善均"],
     "조정석": ["jo jung-suk", "チョ・ジョンソク", "曹政奭"],
     "김고은": ["kim go-eun", "김고은", "キム・ゴウン", "金高银"],
-    "이동욱": ["lee dong-wook", "저승사자", "イ・ドンウク", "李栋旭"]
+    "이동욱": ["lee dong-wook", "저승사자", "イ・ドンウク", "李栋旭"],
+    "송중기": ["song joong-ki", "유시진", "빈센조", "진도준", "ソン・ジュンギ", "宋仲基"],
+    "박서준": ["park seo-joon", "박새로이", "이영준", "パク・ソジュン", "朴叙俊"],
+    "박민영": ["park min-young", "김미소", "パク・ミニョン", "朴敏英"],
+    "김태리": ["kim tae-ri", "고애신", "나희도", "キム・テリ", "金泰梨"],
+    "남주혁": ["nam joo-hyuk", "백이진", "ナム・ジュヒョク", "南柱赫"],
+    "박보영": ["park bo-young", "도봉순", "뽀블리", "パク・ボヨン", "朴宝英"],
+    "안효섭": ["ahn hyo-seop", "강태무", "アン・ヒョソプ", "安孝燮"],
+    "김세정": ["kim se-jeong", "신하리", "キム・セジョン", "金世正"],
+    "이재욱": ["lee jae-wook", "장욱", "イ・ジェウク", "李宰旭"],
+    "고윤정": ["go youn-jung", "낙수", "장희수", "コ・ユンジョン", "高允贞"]
   },
   "trending_keywords": [
     { "label_ko": "배용준(욘사마)", "label_en": "Bae Yong-joon (Yonsama)", "q": "배용준", "type": "actor" },
@@ -31,6 +41,8 @@
     { "label_ko": "이정재", "label_en": "Lee Jung-jae", "q": "이정재", "type": "actor" },
     { "label_ko": "변우석", "label_en": "Byeon Woo-seok", "q": "변우석", "type": "actor" },
     { "label_ko": "김은숙 작가", "label_en": "Kim Eun-sook", "q": "김은숙", "type": "creator" },
-    { "label_ko": "스튜디오드래곤", "label_en": "Studio Dragon", "q": "스튜디오드래곤", "type": "creator" }
+    { "label_ko": "스튜디오드래곤", "label_en": "Studio Dragon", "q": "스튜디오드래곤", "type": "creator" },
+    { "label_ko": "송중기", "label_en": "Song Joong-ki", "q": "송중기", "type": "actor" },
+    { "label_ko": "김태리", "label_en": "Kim Tae-ri", "q": "김태리", "type": "actor" }
   ]
 }

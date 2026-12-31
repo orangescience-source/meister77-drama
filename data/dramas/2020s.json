@@ -1042,5 +1042,1047 @@
       "넷플릭스 글로벌 비영어 TV 1위 달성",
       "IMDb 평점 9.2+ 글로벌 극찬"
     ]
+  },
+  {
+    "slug": "itaewon-class-2020",
+    "titles": {
+      "ko": "이태원 클라쓰",
+      "en": "Itaewon Class",
+      "ja": "梨泰院クラス",
+      "zh": "梨泰院CLASS",
+      "es": "Itaewon Class",
+      "ar": "إتايوان كلاس",
+      "de": "Itaewon Class",
+      "pt": "Itaewon Class",
+      "id": "Itaewon Class",
+      "hi": "Itaewon Class"
+    },
+    "era": "2020s",
+    "year": 2020,
+    "end_year": 2020,
+    "network": [
+      "jtbc"
+    ],
+    "global_ott": [
+      "netflix",
+      "tving"
+    ],
+    "format": "miniseries",
+    "episodes": 16,
+    "avg_runtime_min": 70,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "revenge_action",
+      "secondary": [
+        "human",
+        "professional"
+      ],
+      "subgenres": [
+        "cider_revenge",
+        "coming_of_age"
+      ]
+    },
+    "tropes": [
+      "underdog_rise",
+      "mastermind_revenge",
+      "found_family",
+      "love_triangle"
+    ],
+    "moods": [
+      "cider_thrill",
+      "deep_resonance"
+    ],
+    "ending_type": "happy",
+    "starter_pick": true,
+    "creators": {
+      "writers": [
+        "광진"
+      ],
+      "directors": [
+        "김성윤"
+      ],
+      "studios": [
+        "쇼박스",
+        "지음"
+      ],
+      "cast": [
+        "박서준",
+        "김다미",
+        "유재명",
+        "권나라"
+      ],
+      "source": "webtoon"
+    },
+    "prestige_tags": [
+      "baeksang_winner",
+      "netflix_top10",
+      "hall_of_fame"
+    ],
+    "peak_rating_pct": 16.5,
+    "awards": [
+      "백상예술대상 TV부문 여자신인연기상 (김다미, 2020)",
+      "아시안 텔레비전 어워즈 최우수 드라마상"
+    ],
+    "records": [
+      "일본 넷플릭스 장기 1위 & 일본판 '롯폰기 클라쓰' 리메이크",
+      "JTBC 역대 시청률 최상위권(16.5%)"
+    ],
+    "summary_ko": "불합리한 세상과 거대 외식 기업에 맞서 이태원 작은 포차 '단밤'에서 시작해 소신과 패기로 역전 드라마를 써 내려가는 청춘들의 통쾌한 반란.",
+    "summary_en": "An ex-convict and his misfit crew open a street bar in Itaewon, vowing to topple the food conglomerate that ruined his family.",
+    "famous_line": {
+      "ko": "소신 있게, 꺾이지 마. 내 가치는 내가 정해.",
+      "romanized": "Nae gachineun naega jeonghae.",
+      "en": "Stick to your convictions. I decide my own worth."
+    },
+    "related_slugs": [
+      "misaeng-2014",
+      "reborn-rich-2022",
+      "vincenzo-2021"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "67fnZvwVamM",
+        "type": "trailer",
+        "title": "[하이라이트] 고집&객기로 똘똘 뭉친 청춘들의 힙한 반란 〈이태원 클라쓰〉 1/31 (금) 첫 방송",
+        "channel": "JTBC Drama",
+        "official": true
+      },
+      "ost": {
+        "id": "6LDg0YGYVw4",
+        "title": "[MV] 가호 - '시작' ＜이태원 클라쓰(Itaewon class)＞ OST Part.2♪",
+        "channel": "JTBC Drama",
+        "official": true
+      },
+      "episode1_free": null,
+      "highlight": null,
+      "behind": null
+    }
+  },
+  {
+    "slug": "vincenzo-2021",
+    "titles": {
+      "ko": "빈센조",
+      "en": "Vincenzo",
+      "ja": "ヴィンチェンツォ",
+      "zh": "黑道律师文森佐",
+      "es": "Vincenzo",
+      "ar": "فينتشنزو",
+      "de": "Vincenzo",
+      "pt": "Vincenzo",
+      "id": "Vincenzo",
+      "hi": "विन्सेन्ज़ो"
+    },
+    "era": "2020s",
+    "year": 2021,
+    "end_year": 2021,
+    "network": [
+      "tvn"
+    ],
+    "global_ott": [
+      "netflix",
+      "tving"
+    ],
+    "format": "miniseries",
+    "episodes": 20,
+    "avg_runtime_min": 80,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "revenge_action",
+      "secondary": [
+        "comedy",
+        "thriller"
+      ],
+      "subgenres": [
+        "cider_revenge",
+        "black_comedy",
+        "legal_crime"
+      ]
+    },
+    "tropes": [
+      "mastermind_revenge",
+      "corruption_fight",
+      "found_family",
+      "courtroom"
+    ],
+    "moods": [
+      "cider_thrill",
+      "laugh_out_loud"
+    ],
+    "ending_type": "happy",
+    "starter_pick": true,
+    "creators": {
+      "writers": [
+        "박재범"
+      ],
+      "directors": [
+        "김희원"
+      ],
+      "studios": [
+        "로고스필름",
+        "스튜디오드래곤"
+      ],
+      "cast": [
+        "송중기",
+        "전여빈",
+        "옥택연",
+        "김여진"
+      ],
+      "source": "original"
+    },
+    "prestige_tags": [
+      "netflix_top10",
+      "hall_of_fame"
+    ],
+    "peak_rating_pct": 14.6,
+    "awards": [
+      "서울드라마어워즈 한류드라마 최우수작품상·남자연기자상 (송중기, 2021)"
+    ],
+    "records": [
+      "넷플릭스 글로벌 TV TOP 10 장기 흥행",
+      "한국형 다크히어로 법정 복수극의 대표작"
+    ],
+    "summary_ko": "이탈리아 마피아 변호사 빈센조 까사노가 한국 금가프라자 사람들과 손잡고 법으로 처단할 수 없는 악덕 재벌을 마피아 방식으로 응징하는 블랙코미디.",
+    "summary_en": "An Italian mafia consigliere returns to Korea and teams up with a fiery lawyer to deliver ruthless justice against a corrupt conglomerate.",
+    "famous_line": {
+      "ko": "악은 악으로 처단한다.",
+      "romanized": "Ageun ageuro cheodanhanda.",
+      "en": "Evil is punished by evil."
+    },
+    "related_slugs": [
+      "the-glory-2022",
+      "itaewon-class-2020",
+      "reborn-rich-2022"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "dP_UauAcX3Y",
+        "type": "trailer",
+        "title": "예고된 이별이 내심 아쉬운 송중기X전여빈, 애써 쿨한척ㅠㅠ#빈센조 | Vincenzo EP.5 | tvN 210306 방송",
+        "channel": "tvN DRAMA",
+        "official": true
+      },
+      "ost": {
+        "id": "R514wlTL-OY",
+        "title": "Aalia (알리아) - Adrenaline (Italian ver.) | Vincenzo OST Part. 2 (빈센조) MV",
+        "channel": "ClsQ",
+        "official": false
+      },
+      "episode1_free": null,
+      "highlight": null,
+      "behind": null
+    }
+  },
+  {
+    "slug": "hometown-cha-cha-cha-2021",
+    "titles": {
+      "ko": "갯마을 차차차",
+      "en": "Hometown Cha-Cha-Cha",
+      "ja": "海街チャチャチャ",
+      "zh": "海岸村恰恰恰",
+      "es": "Hometown Cha Cha Cha",
+      "ar": "مسقط رأس تشا تشا تشا",
+      "de": "Hometown Cha-Cha-Cha",
+      "pt": "Hometown Cha-Cha-Cha",
+      "id": "Hometown Cha-Cha-Cha",
+      "hi": "Hometown Cha-Cha-Cha"
+    },
+    "era": "2020s",
+    "year": 2021,
+    "end_year": 2021,
+    "network": [
+      "tvn"
+    ],
+    "global_ott": [
+      "netflix",
+      "tving"
+    ],
+    "format": "miniseries",
+    "episodes": 16,
+    "avg_runtime_min": 75,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "romance",
+      "secondary": [
+        "human",
+        "comedy"
+      ],
+      "subgenres": [
+        "romcom",
+        "rural_healing"
+      ]
+    },
+    "tropes": [
+      "rural_village",
+      "enemies_to_lovers",
+      "grief_healing",
+      "neighborhood_bond"
+    ],
+    "moods": [
+      "warm_healing",
+      "heart_flutter"
+    ],
+    "ending_type": "happy",
+    "starter_pick": true,
+    "creators": {
+      "writers": [
+        "신하은"
+      ],
+      "directors": [
+        "유제원"
+      ],
+      "studios": [
+        "지티스트",
+        "스튜디오드래곤"
+      ],
+      "cast": [
+        "신민아",
+        "김선호",
+        "이상이"
+      ],
+      "source": "remake"
+    },
+    "prestige_tags": [
+      "netflix_top10",
+      "hall_of_fame"
+    ],
+    "peak_rating_pct": 12.7,
+    "awards": [
+      "에이판 스타 어워즈 인기상·글로벌 스타상",
+      "포브스(Forbes) 선정 2021 최고의 한국 드라마"
+    ],
+    "records": [
+      "넷플릭스 글로벌 비영어 TV 16주 연속 TOP 10 대기록",
+      "포항 촬영지 글로벌 관광 성지화"
+    ],
+    "summary_ko": "현실주의 치과의사 윤혜진과 바닷마을 공진의 만능 백수 홍반장이 짭짤한 바다 내음과 정겨운 이웃들 속에서 서로의 상처를 보듬어가는 힐링 로맨스.",
+    "summary_en": "A big-city dentist opens a clinic in a seaside village and clashes—then falls—for the town's charming jack-of-all-trades.",
+    "famous_line": {
+      "ko": "인생이 꼭 공평하진 않지만, 그래도 살 만한 날들이 분명히 와요.",
+      "romanized": "Sal manhan naldeuri bunmyeonghi wayo.",
+      "en": "Life isn't always fair, yet days worth living surely come."
+    },
+    "related_slugs": [
+      "when-life-gives-you-tangerines-2025",
+      "hospital-playlist-2020",
+      "reply-1988-2015"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "gUMsL_A0QlA",
+        "type": "trailer",
+        "title": "12화#하이라이트# 신민아, 멍뭉미 폭발하는 남친 김선호에 잇몸 만개ing #갯마을차차차 EP.12",
+        "channel": "tvN DRAMA",
+        "official": true
+      },
+      "ost": {
+        "id": "MholbY2BVWg",
+        "title": "카더가든 - 로맨틱 선데이 (갯마을 차차차 OST PART.01) / 가사",
+        "channel": "Music is my life",
+        "official": false
+      },
+      "episode1_free": null,
+      "highlight": null,
+      "behind": null
+    }
+  },
+  {
+    "slug": "all-of-us-are-dead-2022",
+    "titles": {
+      "ko": "지금 우리 학교는",
+      "en": "All of Us Are Dead",
+      "ja": "今、私たちの学校は…",
+      "zh": "现在我们学校",
+      "es": "All of Us Are Dead",
+      "ar": "كلنا موتى",
+      "de": "All of Us Are Dead",
+      "pt": "All of Us Are Dead",
+      "id": "All of Us Are Dead",
+      "hi": "ऑल ऑफ़ उस अरे डेड"
+    },
+    "era": "2020s",
+    "year": 2022,
+    "end_year": 2022,
+    "network": [
+      "netflix"
+    ],
+    "global_ott": [
+      "netflix"
+    ],
+    "format": "seasonal",
+    "episodes": 12,
+    "avg_runtime_min": 60,
+    "status": "completed",
+    "rating": "19+",
+    "genres": {
+      "primary": "horror",
+      "secondary": [
+        "youth",
+        "revenge_action"
+      ],
+      "subgenres": [
+        "zombie_creature",
+        "high_school",
+        "disaster_survival"
+      ]
+    },
+    "tropes": [
+      "survival_game",
+      "school_bullying",
+      "found_family",
+      "unrequited_love"
+    ],
+    "moods": [
+      "edge_of_seat",
+      "dark_intense"
+    ],
+    "ending_type": "open",
+    "starter_pick": true,
+    "creators": {
+      "writers": [
+        "천성일"
+      ],
+      "directors": [
+        "이재규",
+        "김남수"
+      ],
+      "studios": [
+        "필름몬스터",
+        "SLL",
+        "김종학프로덕션"
+      ],
+      "cast": [
+        "박지후",
+        "윤찬영",
+        "조이현",
+        "로몬"
+      ],
+      "source": "webtoon"
+    },
+    "prestige_tags": [
+      "baeksang_winner",
+      "netflix_top10"
+    ],
+    "peak_rating_pct": null,
+    "awards": [
+      "백상예술대상 TV부문 남자신인연기상 (유인수, 2022)",
+      "아시아콘텐츠어워즈 베스트 라이징스타상"
+    ],
+    "records": [
+      "공개 직후 넷플릭스 전 세계 TV쇼 1위(90여 개국 TOP 10)",
+      "누적 5억 6천만 시간 시청 (K-좀비 학원물 신화)"
+    ],
+    "summary_ko": "좀비 바이러스가 순식간에 퍼진 효산고등학교에 고립된 학생들이 구조의 손길을 기다리며 우정과 생존을 걸고 사투를 벌이는 하이틴 좀비 스릴러.",
+    "summary_en": "Trapped inside their high school as a zombie virus erupts, students must improvise weapons and fight together to survive.",
+    "famous_line": {
+      "ko": "우리는 절대 친구를 버리지 않아.",
+      "romanized": "Urineun jeoldae chingureul beoriji ana.",
+      "en": "We never leave a friend behind."
+    },
+    "related_slugs": [
+      "kingdom-2019",
+      "squid-game-2021",
+      "moving-2023"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "lXLWXjukWqU",
+        "type": "trailer",
+        "title": "지금 우리 학교는 | 공식 예고편 | 넷플릭스",
+        "channel": "Netflix Korea 넷플릭스 코리아",
+        "official": true
+      },
+      "ost": {
+        "id": "IN5TD4VRcSM",
+        "title": "All of Us Are Dead | Official Trailer | Netflix",
+        "channel": "Netflix",
+        "official": true
+      },
+      "episode1_free": null,
+      "highlight": null,
+      "behind": null
+    }
+  },
+  {
+    "slug": "twenty-five-twenty-one-2022",
+    "titles": {
+      "ko": "스물다섯 스물하나",
+      "en": "Twenty-Five Twenty-One",
+      "ja": "二十五、二十一",
+      "zh": "二十五，二十一",
+      "es": "Twenty-Five Twenty-One",
+      "ar": "Twenty-Five Twenty-One",
+      "de": "Twenty-Five Twenty-One",
+      "pt": "Twenty-Five Twenty-One",
+      "id": "Twenty-Five Twenty-One",
+      "hi": "Twenty-Five Twenty-One"
+    },
+    "era": "2020s",
+    "year": 2022,
+    "end_year": 2022,
+    "network": [
+      "tvn"
+    ],
+    "global_ott": [
+      "netflix",
+      "tving"
+    ],
+    "format": "miniseries",
+    "episodes": 16,
+    "avg_runtime_min": 75,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "youth",
+      "secondary": [
+        "romance",
+        "human"
+      ],
+      "subgenres": [
+        "retro_first_love",
+        "sports",
+        "coming_of_age"
+      ]
+    },
+    "tropes": [
+      "nostalgia_retro",
+      "underdog_rise",
+      "second_chance",
+      "found_family"
+    ],
+    "moods": [
+      "heart_flutter",
+      "tearjerker"
+    ],
+    "ending_type": "bittersweet",
+    "starter_pick": true,
+    "creators": {
+      "writers": [
+        "권도은"
+      ],
+      "directors": [
+        "정지현"
+      ],
+      "studios": [
+        "화앤담픽쳐스",
+        "스튜디오드래곤"
+      ],
+      "cast": [
+        "김태리",
+        "남주혁",
+        "보나",
+        "최현욱"
+      ],
+      "source": "original"
+    },
+    "prestige_tags": [
+      "baeksang_winner",
+      "netflix_top10",
+      "hall_of_fame"
+    ],
+    "peak_rating_pct": 11.5,
+    "awards": [
+      "백상예술대상 TV부문 여자최우수연기상·인기상 (김태리, 2022)",
+      "NME 선정 '2022 최고의 한국 드라마'"
+    ],
+    "records": [
+      "넷플릭스 글로벌 비영어 TV 10주 연속 TOP 10",
+      "전 세계 2030 세대 인생 청춘 드라마 1순위"
+    ],
+    "summary_ko": "1998년 IMF 시대에 꿈을 빼앗긴 청춘들이 스물둘과 열여덟에 만나 서로의 이름을 부르며 치열하게 사랑하고 성장한 눈부신 청춘 기록.",
+    "summary_en": "Amid the 1998 financial crisis, a fearless teenage fencer and a struggling young reporter push each other toward their dreams.",
+    "famous_line": {
+      "ko": "네가 어디에 있든 네가 있는 곳에 내 응원이 닿게 할게.",
+      "romanized": "Nae eungwoni dakke halkke.",
+      "en": "Wherever you are, I'll make sure my cheering reaches you."
+    },
+    "related_slugs": [
+      "reply-1988-2015",
+      "lovely-runner-2024",
+      "weightlifting-fairy-kim-bok-joo-2016"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "yhY83oqBzZ8",
+        "type": "trailer",
+        "title": "[하이라이트] 김태리x남주혁x보나x최현욱x이주명, 1998년 청춘들이 옵니다♡ #스물다섯스물하나 EP.1",
+        "channel": "tvN DRAMA",
+        "official": true
+      },
+      "ost": {
+        "id": "gJdnAGNcmb0",
+        "title": "1시간 / 가사 | 비비 (BIBI) - 아주, 천천히 | 앨범 : 스물다섯 스물하나 OST Part 3",
+        "channel": "흰둥이스토커",
+        "official": false
+      },
+      "episode1_free": null,
+      "highlight": null,
+      "behind": null
+    }
+  },
+  {
+    "slug": "business-proposal-2022",
+    "titles": {
+      "ko": "사내맞선",
+      "en": "Business Proposal",
+      "ja": "社内お見合い",
+      "zh": "社内相亲",
+      "es": "Propuesta laboral",
+      "ar": "اقتراح عمل",
+      "de": "Business Proposal",
+      "pt": "Business Proposal",
+      "id": "The Office Blind Date",
+      "hi": "बिज़नेस प्रपोज़ल"
+    },
+    "era": "2020s",
+    "year": 2022,
+    "end_year": 2022,
+    "network": [
+      "sbs"
+    ],
+    "global_ott": [
+      "netflix",
+      "wavve"
+    ],
+    "format": "miniseries",
+    "episodes": 12,
+    "avg_runtime_min": 60,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "romance",
+      "secondary": [
+        "comedy"
+      ],
+      "subgenres": [
+        "office_romance",
+        "romcom"
+      ]
+    },
+    "tropes": [
+      "contract_romance",
+      "hidden_identity",
+      "chaebol",
+      "corporate_office"
+    ],
+    "moods": [
+      "laugh_out_loud",
+      "heart_flutter"
+    ],
+    "ending_type": "happy",
+    "starter_pick": true,
+    "creators": {
+      "writers": [
+        "한설희",
+        "홍보희"
+      ],
+      "directors": [
+        "박선호"
+      ],
+      "studios": [
+        "크로스픽쳐스",
+        "스튜디오S"
+      ],
+      "cast": [
+        "안효섭",
+        "김세정",
+        "김민규",
+        "설인아"
+      ],
+      "source": "webnovel"
+    },
+    "prestige_tags": [
+      "netflix_top10"
+    ],
+    "peak_rating_pct": 11.6,
+    "awards": [
+      "SBS 연기대상 최우수연기상·베스트커플상 (안효섭·김세정, 2022)"
+    ],
+    "records": [
+      "넷플릭스 글로벌 비영어 TV 부문 3주 연속 1위",
+      "12부작 콤팩트 로코의 글로벌 흥행 표준"
+    ],
+    "summary_ko": "친구를 대신해 부캐로 나간 맞선 자리에서 자기 회사 대표 강태무를 만난 직원 신하리의 아슬아슬한 이중생활 사내 로코.",
+    "summary_en": "In disguise on a blind date to scare off a suitor, an office worker discovers her date is actually her company's perfectionist CEO.",
+    "famous_line": {
+      "ko": "사만다랑 레이첼한테 안부 전해 주세요!",
+      "romanized": "Samandarang Reichelhante anbu jeonhae juseyo!",
+      "en": "Say hello to Samantha and Rachel!"
+    },
+    "related_slugs": [
+      "secretary-kim-2018",
+      "strong-woman-do-bong-soon-2017",
+      "crash-landing-on-you-2019"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "L9jC4Gfgkco",
+        "type": "trailer",
+        "title": "[스페셜 티저] 2022년 SBS 새 월화 드라마 '사내맞선' 안효섭X김세정 범상치 않은 로코 2월 첫 방송💛 #SBSCatch",
+        "channel": "SBS Catch",
+        "official": true
+      },
+      "ost": {
+        "id": "UoBsiQW23IY",
+        "title": "[MV] MeloMance(멜로망스) _ Love, Maybe(사랑인가 봐) (사내맞선 OST 스페셜 트랙(A Business Proposal OST Special Track))",
+        "channel": "1theK (원더케이)",
+        "official": true
+      },
+      "episode1_free": null,
+      "highlight": null,
+      "behind": null
+    }
+  },
+  {
+    "slug": "my-liberation-notes-2022",
+    "titles": {
+      "ko": "나의 해방일지",
+      "en": "My Liberation Notes",
+      "ja": "私の解放日誌",
+      "zh": "我的解放日记",
+      "es": "Mi diario de liberación",
+      "ar": "مذكراتي التحريرية",
+      "de": "My Liberation Notes",
+      "pt": "My Liberation Notes",
+      "id": "My Liberation Diary",
+      "hi": "My Liberation Notes"
+    },
+    "era": "2020s",
+    "year": 2022,
+    "end_year": 2022,
+    "network": [
+      "jtbc"
+    ],
+    "global_ott": [
+      "netflix",
+      "tving"
+    ],
+    "format": "miniseries",
+    "episodes": 16,
+    "avg_runtime_min": 65,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "human",
+      "secondary": [
+        "romance"
+      ],
+      "subgenres": [
+        "slice_of_life",
+        "family_human"
+      ]
+    },
+    "tropes": [
+      "career_burnout",
+      "rural_village",
+      "grief_healing",
+      "cold_lead_warm_heart"
+    ],
+    "moods": [
+      "deep_resonance",
+      "warm_healing"
+    ],
+    "ending_type": "happy",
+    "starter_pick": false,
+    "creators": {
+      "writers": [
+        "박해영"
+      ],
+      "directors": [
+        "김석윤"
+      ],
+      "studios": [
+        "스튜디오피닉스",
+        "초록뱀미디어",
+        "SLL"
+      ],
+      "cast": [
+        "이민기",
+        "김지원",
+        "손석구",
+        "이엘"
+      ],
+      "source": "original"
+    },
+    "prestige_tags": [
+      "baeksang_winner",
+      "netflix_top10",
+      "hall_of_fame"
+    ],
+    "peak_rating_pct": 6.7,
+    "awards": [
+      "백상예술대상 TV부문 극본상 (박해영, 2023)",
+      "에이판 스타 어워즈 남자우수연기상 (손석구)"
+    ],
+    "records": [
+      "'추앙' 신드롬 및 손석구 글로벌 스타덤 등극",
+      "글로벌 비평가 극찬 웰메이드 어른 휴먼 드라마"
+    ],
+    "summary_ko": "경기도 산포에서 매일 서울로 출퇴근하며 꽉 막힌 일상을 견디던 삼 남매와 미스터리한 외지인 구씨가 서로를 '추앙'하며 해방으로 나아가는 이야기.",
+    "summary_en": "Three weary siblings commuting from a quiet suburb and a mysterious stranger seek emotional liberation from their suffocating routines.",
+    "famous_line": {
+      "ko": "날 추앙해요. 봄이 오면 피어나게.",
+      "romanized": "Nal chuanghaeyo.",
+      "en": "Worship me, so I can bloom when spring comes."
+    },
+    "related_slugs": [
+      "my-mister-2018",
+      "misaeng-2014",
+      "when-life-gives-you-tangerines-2025"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "MjdtmgFZM64",
+        "type": "trailer",
+        "title": "[하이라이트] 우리 다 행복했으면 좋겠어, 구겨진 것 하나 없이│〈나의 해방일지〉 4/9(토) 밤 10시 30분 첫 방송",
+        "channel": "JTBC Drama",
+        "official": true
+      },
+      "ost": {
+        "id": "tAVLh96DzxU",
+        "title": "[MV] 헨 - '푹' 《나의 해방일지》 OST Part.1 ♪ | JTBC 220410 방송",
+        "channel": "JTBC Drama",
+        "official": true
+      },
+      "episode1_free": null,
+      "highlight": null,
+      "behind": null
+    }
+  },
+  {
+    "slug": "alchemy-of-souls-2022",
+    "titles": {
+      "ko": "환혼",
+      "en": "Alchemy of Souls",
+      "ja": "還魂",
+      "zh": "还魂",
+      "es": "Alquimia de almas",
+      "ar": "خيمياء الأرواح",
+      "de": "Alchemy of Souls",
+      "pt": "Alchemy of Souls",
+      "id": "Soul Marriage",
+      "hi": "ह्वनहोन"
+    },
+    "era": "2020s",
+    "year": 2022,
+    "end_year": 2023,
+    "network": [
+      "tvn"
+    ],
+    "global_ott": [
+      "netflix",
+      "tving"
+    ],
+    "format": "seasonal",
+    "episodes": 30,
+    "avg_runtime_min": 80,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "fantasy",
+      "secondary": [
+        "sageuk",
+        "romance"
+      ],
+      "subgenres": [
+        "fantasy_sageuk",
+        "superpower"
+      ]
+    },
+    "tropes": [
+      "possession_isekai",
+      "mentor_mentee",
+      "hidden_identity",
+      "forbidden_love"
+    ],
+    "moods": [
+      "heart_flutter",
+      "cider_thrill"
+    ],
+    "ending_type": "happy",
+    "starter_pick": true,
+    "creators": {
+      "writers": [
+        "홍정은",
+        "홍미란"
+      ],
+      "directors": [
+        "박준화"
+      ],
+      "studios": [
+        "스튜디오드래곤",
+        "하이퀄리티"
+      ],
+      "cast": [
+        "이재욱",
+        "정소민",
+        "고윤정",
+        "황민현"
+      ],
+      "source": "original"
+    },
+    "prestige_tags": [
+      "netflix_top10",
+      "hall_of_fame"
+    ],
+    "peak_rating_pct": 9.7,
+    "awards": [
+      "코리아드라마어워즈 글로벌 우수연기상 (이재욱)",
+      "아시아 아티스트 어워즈 베스트 액팅 퍼포먼스"
+    ],
+    "records": [
+      "넷플릭스 글로벌 비영어 TV 파트1·2 연속 TOP 10",
+      "한국 무협 판타지 사극의 새 지평"
+    ],
+    "summary_ko": "영혼을 바꾸는 금술 '환혼술'로 얽힌 가상의 나라 대호국 술사들이, 천하제일 살수 낙수의 혼이 깃든 무덕이와 도련님 장욱을 중심으로 운명을 개척하는 판타지 활극.",
+    "summary_en": "In a mythical realm of mages, a fierce assassin's soul trapped inside a frail servant's body trains a troubled young noble.",
+    "famous_line": {
+      "ko": "당신의 도련님으로, 나의 제자로.",
+      "romanized": "Dangsinui doryeonnimuro, naui jejaro.",
+      "en": "As my young master, and as my pupil."
+    },
+    "related_slugs": [
+      "goblin-2016",
+      "hotel-del-luna-2019",
+      "moving-2023"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "PpV1F3XyQlo",
+        "type": "trailer",
+        "title": "[하이라이트] 빛과 그림자 같은 운명적인 만남, 그리고 다시 시작되는 술사들의 이야기!#환혼빛과그림자 EP.0",
+        "channel": "tvN DRAMA",
+        "official": true
+      },
+      "ost": {
+        "id": "B6Sqm01Sx8s",
+        "title": "상처는 아름다운 흔적이 되어 -  카더가든                  환혼 OST Part 1",
+        "channel": "소녀감성아카시아2",
+        "official": false
+      },
+      "episode1_free": null,
+      "highlight": null,
+      "behind": null
+    }
+  },
+  {
+    "slug": "reborn-rich-2022",
+    "titles": {
+      "ko": "재벌집 막내아들",
+      "en": "Reborn Rich",
+      "ja": "財閥家の末息子",
+      "zh": "财阀家的小儿子",
+      "es": "The Youngest Son of a Chaebol Family",
+      "ar": "الابن الأصغر لتكتل",
+      "de": "Reborn Rich",
+      "pt": "Reborn Rich",
+      "id": "The Youngest Son of a Conglomerate",
+      "hi": "Reborn Rich"
+    },
+    "era": "2020s",
+    "year": 2022,
+    "end_year": 2022,
+    "network": [
+      "jtbc"
+    ],
+    "global_ott": [
+      "netflix",
+      "viki",
+      "tving"
+    ],
+    "format": "miniseries",
+    "episodes": 16,
+    "avg_runtime_min": 65,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "revenge_action",
+      "secondary": [
+        "fantasy",
+        "professional"
+      ],
+      "subgenres": [
+        "cider_revenge",
+        "office_corporate",
+        "time_slip"
+      ]
+    },
+    "tropes": [
+      "regression_rebirth",
+      "chaebol",
+      "mastermind_revenge",
+      "class_divide"
+    ],
+    "moods": [
+      "cider_thrill",
+      "edge_of_seat"
+    ],
+    "ending_type": "bittersweet",
+    "starter_pick": true,
+    "creators": {
+      "writers": [
+        "김태희",
+        "장은재"
+      ],
+      "directors": [
+        "정대윤"
+      ],
+      "studios": [
+        "SLL",
+        "래몽래인"
+      ],
+      "cast": [
+        "송중기",
+        "이성민",
+        "신현빈"
+      ],
+      "source": "webnovel"
+    },
+    "prestige_tags": [
+      "baeksang_winner",
+      "rating_20plus",
+      "hall_of_fame"
+    ],
+    "peak_rating_pct": 26.9,
+    "awards": [
+      "백상예술대상 TV부문 남자최우수연기상 (이성민, 2023)",
+      "서울드라마어워즈 한류드라마 작품상·남자연기자상"
+    ],
+    "records": [
+      "최고 시청률 26.9% (JTBC 역대 2위)",
+      "전 세계 라쿠텐 비키(Viki) 50여 개국 1위 & '회빙환' 글로벌 흥행 증명"
+    ],
+    "summary_ko": "재벌 총수 일가의 오너리스크를 관리하던 비서 윤현우가 억울하게 살해된 뒤, 그 재벌가의 막내아들 진도준으로 회귀해 거대 그룹을 통째로 집어삼키는 복수극.",
+    "summary_en": "Betrayed and murdered by the chaebol family he faithfully served, a loyal secretary is reborn in 1987 as the family's youngest grandson.",
+    "famous_line": {
+      "ko": "돈으로 못 사는 게 어딨어? 아직 덜 줘서 그렇지.",
+      "romanized": "Ajik deol jwoseo geureochi.",
+      "en": "What can't money buy? It just means you haven't offered enough yet."
+    },
+    "related_slugs": [
+      "vincenzo-2021",
+      "itaewon-class-2020",
+      "the-glory-2022"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "pYRkp5py30w",
+        "type": "trailer",
+        "title": "재벌가 비서였던 송중기가 막내아들로 회귀했다 l 재벌집 막내아들 l 넷플릭스",
+        "channel": "Netflix Korea 넷플릭스 코리아",
+        "official": true
+      },
+      "ost": {
+        "id": "ycWyU6McZb8",
+        "title": "[MV] 종호 (Jong Ho) (ATEEZ) - GRAVITY 《재벌집 막내아들》 OST Part.1 ♪",
+        "channel": "JTBC Drama",
+        "official": true
+      },
+      "episode1_free": null,
+      "highlight": null,
+      "behind": null
+    }
   }
 ]
