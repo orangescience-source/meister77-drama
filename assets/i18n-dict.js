@@ -88,7 +88,13 @@ window.KDRAMA_DICT = {
       blkWatchWhere: '📺 어디서 볼 수 있나요? (공식 시청 플랫폼)', watchNote: '※ 국가·지역에 따라 제공 플랫폼이 다를 수 있습니다. 공식 사이트에서 바로 검색해 보세요.',
       blkYoutuber: '🌍 해외에서 시청이 어렵나요? 유튜버 리뷰 · 요약 · 리액션 모아보기', youtuberNote: '현지 OTT 미제공 지역에서도 전 세계 유튜버들의 요약·결말 해석·리액션·OST 분석으로 작품을 즐겨보세요.',
       ytRev1: '🎬 전체 줄거리 요약 · 리뷰', ytRev2: '🎭 해외 팬 리액션 · 명장면 분석', ytRev3: '🎵 대표 OST · 비하인드 스토리', ytRev4: '🔍 결말 해석 · 숨은 의미',
-      rouletteTitle: '🎲 오늘 뭐 보지? 3초 K-드라마 룰렛', rouletteSub: '내 관심사와 아직 안 본 작품 중에서 지금 볼 드라마 1편을 바로 뽑아드립니다!', rouletteBtn: '🎲 지금 1편 뽑기!'
+      rouletteTitle: '🎲 오늘 뭐 보지? 3초 K-드라마 룰렛', rouletteSub: '내 관심사와 아직 안 본 작품 중에서 지금 볼 드라마 1편을 바로 뽑아드립니다!', rouletteBtn: '🎲 지금 1편 뽑기!',
+      hubTitle: '🌲 K-DRAMA FOREST 전체 자료 총괄 지도', hubSub: '아카이브·순위·인물·영상·용어·내 기록까지 모든 자료를 4대 영역으로 한눈에 이동합니다.',
+      pillar1Title: '🌲 탐색 · 전수 아카이브', pillar2Title: '🌍 트렌드 · 인물 · 영상', pillar3Title: '📚 큐레이션 · 문화 지식', pillar4Title: '📝 내 기록 · 커뮤니티',
+      descForest: '60년 시대 흐름·장르 생태계·거장 계보 한눈에', descCatalog: '시대·장르·트로프·감정 톤 8축 교차 검색', descArchive: '1960년대~최신작 전수 데이터 & 외부 위키·유튜브', descEras: '90년대부터 2020년대까지 연대별 대표작 흐름',
+      descRankings: '이번 주 글로벌 10개국 넷플릭스 공식 TV 순위', descCreators: '작가·감독·제작사·배우별 모든 참여작 모아보기', descTheater: '공식 예고편 & 대표 OST 연속 감상 시어터',
+      descCourses: '입문자·힐링·스릴러·사극 테마별 정주행 로드맵', descGlossary: '재벌·사극·막장 등 K-드라마 핵심 문화 용어 해설', descMe: 'OTT 구독 관리·감상 노트·미션·노션 CSV 내보내기',
+      secGlossaryPreview: '📖 K-드라마 핵심 문화 용어 미리보기', kpiYoutube: '공식 유튜브 대표 영상 · OST'
     },
     en: {
       navHome: 'Home', navForest: 'Drama Forest', navCatalog: '8-Axis DB', navArchive: 'All 4,800+', navRankings: 'Rankings', navTheater: 'YT Theater', navCourses: 'Courses', navEras: 'Timeline', navGlossary: 'Glossary', navMe: 'My Notes',
@@ -171,7 +177,13 @@ window.KDRAMA_DICT = {
       blkWatchWhere: '📺 Where to Watch (Official Platforms)', watchNote: '※ Availability varies by region. Click any official platform below to search.',
       blkYoutuber: '🌍 Unavailable in Your Region? Watch YouTuber Recaps & Reviews', youtuberNote: 'Enjoy full story recaps, reactions, ending breakdowns, and OST stories by creators worldwide.',
       ytRev1: '🎬 Full Story Recap & Review', ytRev2: '🎭 Fan Reactions & Best Scenes', ytRev3: '🎵 Official OST & Behind Scenes', ytRev4: '🔍 Ending & Hidden Meaning Explained',
-      rouletteTitle: '🎲 What to Watch Tonight? 3-Second Roulette', rouletteSub: 'Spin to pick 1 unwatched K-Drama tailored to your interests instantly!', rouletteBtn: '🎲 Spin Now!'
+      rouletteTitle: '🎲 What to Watch Tonight? 3-Second Roulette', rouletteSub: 'Spin to pick 1 unwatched K-Drama tailored to your interests instantly!', rouletteBtn: '🎲 Spin Now!',
+      hubTitle: '🌲 K-DRAMA FOREST Master Directory', hubSub: 'Jump to every archive, chart, creator hub, video theater, glossary, and personal note from one organized map.',
+      pillar1Title: '🌲 Explore & Full Archive', pillar2Title: '🌍 Trends, Creators & Video', pillar3Title: '📚 Curated Courses & Lore', pillar4Title: '📝 My Notes & Community',
+      descForest: '60-year skyline, genre ecosystem & creator lineages', descCatalog: '8-axis cross-filter by era, trope, mood & OTT', descArchive: 'Complete 1960s–present index with Wiki & YouTube', descEras: 'Chronological timeline of landmark Korean dramas',
+      descRankings: 'Weekly official Netflix TV Top 10 across 10 countries', descCreators: 'Browse every drama by writer, director, studio & cast', descTheater: 'Continuous official trailers & iconic OST theater',
+      descCourses: 'Themed binge roadmaps for starters, healing & thrillers', descGlossary: 'Essential K-Drama cultural terms explained clearly', descMe: 'OTT tracker, private journal, missions & Notion CSV',
+      secGlossaryPreview: '📖 Essential K-Drama Terms Preview', kpiYoutube: 'Official YouTube Trailers & OSTs'
     },
     ja: {
       navHome: 'ホーム', navForest: 'ドラマの森', navCatalog: '8軸図鑑', navArchive: '全4,800作+', navRankings: '世界順位', navTheater: 'YTシアター', navCourses: 'おすすめコース', navEras: '年代史', navGlossary: '用語辞典', navMe: 'マイノート',
@@ -254,7 +266,13 @@ window.KDRAMA_DICT = {
       blkWatchWhere: '📺 どこで観られる？（公式配信プラットフォーム）', watchNote: '※ 国・地域により配信状況が異なる場合があります。',
       blkYoutuber: '🌍 海外で視聴できない時は？YouTuber解説・あらすじ・リアクション', youtuberNote: '配信対象外地域でも、あらすじ解説・考察・リアクション動画で作品の魅力を楽しめます。',
       ytRev1: '🎬 あらすじ要約・レビュー', ytRev2: '🎭 名シーン・リアクション', ytRev3: '🎵 代表OST・メイキング', ytRev4: '🔍 結末解説・考察動画',
-      rouletteTitle: '🎲 今夜どれ観る？3秒K-ドラマルーレット', rouletteSub: '好みと未視聴作品から今すぐ観る1本をランダム選出！', rouletteBtn: '🎲 1本引く！'
+      rouletteTitle: '🎲 今夜どれ観る？3秒K-ドラマルーレット', rouletteSub: '好みと未視聴作品から今すぐ観る1本をランダム選出！', rouletteBtn: '🎲 1本引く！',
+      hubTitle: '🌲 K-DRAMA FOREST 全資料マスターマップ', hubSub: 'アーカイブ・ランキング・制作陣・映像・用語・マイノートを4つの柱で整理しました。',
+      pillar1Title: '🌲 探索・全数アーカイブ', pillar2Title: '🌍 トレンド・人物・映像', pillar3Title: '📚 キュレーション・文化知識', pillar4Title: '📝 マイ記録・コミュニティ',
+      descForest: '60年の時代推移・ジャンル生態系・巨匠系譜を一望', descCatalog: '時代・ジャンル・感情トーンなど8軸クロス検索', descArchive: '1960年代〜最新作の網羅データと公式映像', descEras: '90年代から2020年代までの年代別名作ガイド',
+      descRankings: '今週の世界10カ国Netflix公式テレビランキング', descCreators: '脚本家・監督・制作会社・俳優別の全参加作品', descTheater: '公式予告編と代表OSTを連続再生できるシアター',
+      descCourses: '入門・ヒーリング・サスペンスなどテーマ別完走コース', descGlossary: '財閥・時代劇・マクチャンなど韓国ドラマ文化用語集', descMe: 'OTT管理・感想ノート・ミッション・Notion CSV出力',
+      secGlossaryPreview: '📖 韓国ドラマ必須文化用語プレビュー', kpiYoutube: '公式YouTube予告編・OST'
     },
     es: {
       navHome: 'Inicio', navForest: 'Bosque K-Drama', navCatalog: 'Catálogo', navArchive: 'Archivo 4800+', navRankings: 'Rankings', navTheater: 'Cine YT', navCourses: 'Rutas', navEras: 'Historia', navGlossary: 'Glosario', navMe: 'Mis Notas',
@@ -333,7 +351,13 @@ window.KDRAMA_DICT = {
       blkWatchWhere: '📺 ¿Dónde verlo? (Plataformas oficiales)', watchNote: '※ La disponibilidad varía según el país.',
       blkYoutuber: '🌍 ¿No disponible en tu país? Resúmenes y reseñas en YouTube', youtuberNote: 'Descubre resúmenes, reacciones, análisis del final y OST de creadores en YouTube.',
       ytRev1: '🎬 Resumen y reseña completa', ytRev2: '🎭 Reacciones y mejores escenas', ytRev3: '🎵 OST y detrás de cámaras', ytRev4: '🔍 Final explicado y análisis',
-      rouletteTitle: '🎲 ¿Qué ver hoy? Ruleta de 3 segundos', rouletteSub: '¡Gira y descubre tu próximo K-Drama al instante!', rouletteBtn: '🎲 ¡Girar!'
+      rouletteTitle: '🎲 ¿Qué ver hoy? Ruleta de 3 segundos', rouletteSub: '¡Gira y descubre tu próximo K-Drama al instante!', rouletteBtn: '🎲 ¡Girar!',
+      hubTitle: '🌲 Mapa Maestro de K-DRAMA FOREST', hubSub: 'Accede a todo el archivo, rankings, creadores, videos, glosario y tus notas desde un solo lugar.',
+      pillar1Title: '🌲 Explorar y Archivo Completo', pillar2Title: '🌍 Tendencias, Creadores y Video', pillar3Title: '📚 Rutas y Cultura K-Drama', pillar4Title: '📝 Mis Notas y Comunidad',
+      descForest: 'Panorama de 60 años, géneros y linajes de autores', descCatalog: 'Filtro de 8 ejes por época, tropo, tono y plataforma', descArchive: 'Índice completo desde los años 60 hasta hoy', descEras: 'Cronología de obras clave por cada década',
+      descRankings: 'Top 10 oficial semanal de Netflix en 10 países', descCreators: 'Obras agrupadas por guionista, director, estudio y reparto', descTheater: 'Cine continuo de tráileres oficiales y OST',
+      descCourses: 'Rutas temáticas para principiantes, romance y suspenso', descGlossary: 'Términos culturales esenciales del K-Drama explicados', descMe: 'Control de OTT, diario personal, misiones y CSV Notion',
+      secGlossaryPreview: '📖 Vista previa de términos culturales K-Drama', kpiYoutube: 'Tráileres y OST Oficiales en YouTube'
     },
     ar: {
       navHome: 'الرئيسية', navForest: 'غابة الدراما', navCatalog: 'الدليل', navArchive: 'الأرشيف 4800+', navRankings: 'التصنيف', navTheater: 'مسرح يوتيوب', navCourses: 'قوائم', navEras: 'التسلسل', navGlossary: 'المصطلحات', navMe: 'مذكراتي',
@@ -412,7 +436,13 @@ window.KDRAMA_DICT = {
       blkWatchWhere: '📺 أين يمكنك المشاهدة؟ (المنصات الرسمية)', watchNote: '※ يختلف التوفر حسب الدولة والمنطقة.',
       blkYoutuber: '🌍 غير متاح في بلدك؟ شاهد ملخصات ومراجعات يوتيوب', youtuberNote: 'استمتع بملخصات القصة، ردود الأفعال، شرح النهاية وأغاني OST على يوتيوب.',
       ytRev1: '🎬 ملخص القصة والمراجعة', ytRev2: '🎭 ردود أفعال وأجمل المشاهد', ytRev3: '🎵 أغاني OST والكواليس', ytRev4: '🔍 شرح النهاية والتحليل',
-      rouletteTitle: '🎲 ماذا أشاهد الليلة؟ عجلة الـ 3 ثوانٍ', rouletteSub: 'اضغط لاختيار دراما كورية مناسبة لذوقك فوراً!', rouletteBtn: '🎲 اختر لي عملاً!'
+      rouletteTitle: '🎲 ماذا أشاهد الليلة؟ عجلة الـ 3 ثوانٍ', rouletteSub: 'اضغط لاختيار دراما كورية مناسبة لذوقك فوراً!', rouletteBtn: '🎲 اختر لي عملاً!',
+      hubTitle: '🌲 الدليل الشامل لمكتبة K-DRAMA FOREST', hubSub: 'انتقل بسهولة إلى الأرشيف والتصنيفات العالمية وصنّاع الأعمال والمسرح والملاحظات من خريطة واحدة.',
+      pillar1Title: '🌲 الاستكشاف والأرشيف الشامل', pillar2Title: '🌍 الترند والصنّاع والفيديو', pillar3Title: '📚 قوائم المشاهدة والثقافة', pillar4Title: '📝 ملاحظاتي والمجتمع',
+      descForest: 'خريطة 60 عاماً من الدراما الكورية وتطور أنواعها', descCatalog: 'تصفية بـ 8 محاور حسب الحقبة والمزاج والمنصة', descArchive: 'سجل شامل منذ الستينيات حتى أحدث الإصدارات', descEras: 'الجدول الزمني لأبرز الأعمال عبر العقود',
+      descRankings: 'أفضل 10 أعمال رسمياً على نتفليكس في 10 دول', descCreators: 'تصفح الأعمال حسب الكاتب والمخرج والشركة والممثلين', descTheater: 'مسرح مستمر للإعلانات الرسمية والموسيقى التصويرية',
+      descCourses: 'مسارات مشاهدة منظمة للمبتدئين والرومانسية والإثارة', descGlossary: 'شرح مبسط لأهم المصطلحات الثقافية للدراما الكورية', descMe: 'إدارة اشتراكات OTT ومفكرتي والمهام وتصدير Notion',
+      secGlossaryPreview: '📖 معاينة مصطلحات الدراما الكورية', kpiYoutube: 'مقاطع يوتيوب وموسيقى رسمية'
     },
     de: {
       navHome: 'Start', navForest: 'Drama-Wald', navCatalog: 'Katalog', navArchive: 'Archiv 4800+', navRankings: 'Charts', navTheater: 'YT-Kino', navCourses: 'Kurse', navEras: 'Epochen', navGlossary: 'Glossar', navMe: 'Notizen',
@@ -489,7 +519,13 @@ window.KDRAMA_DICT = {
       blkWatchWhere: '📺 Wo streamen? (Offizielle Plattformen)', watchNote: '※ Verfügbarkeit variiert je nach Region.',
       blkYoutuber: '🌍 Nicht in deiner Region verfügbar? YouTube-Recaps & Reviews', youtuberNote: 'Entdecke Zusammenfassungen, Reaktionen, OSTs und Analysen von YouTubern.',
       ytRev1: '🎬 Story-Recap & Review', ytRev2: '🎭 Reaktionen & Highlights', ytRev3: '🎵 OST & Making-of', ytRev4: '🔍 Ende erklärt & Analyse',
-      rouletteTitle: '🎲 Was heute schauen? 3-Sekunden-Roulette', rouletteSub: 'Zieh sofort ein passendes K-Drama für heute Abend!', rouletteBtn: '🎲 Jetzt drehen!'
+      rouletteTitle: '🎲 Was heute schauen? 3-Sekunden-Roulette', rouletteSub: 'Zieh sofort ein passendes K-Drama für heute Abend!', rouletteBtn: '🎲 Jetzt drehen!',
+      hubTitle: '🌲 K-DRAMA FOREST Gesamtübersicht', hubSub: 'Alle Archive, Charts, Kreativen, Videos, Glossar und persönliche Notizen klar in vier Bereichen gebündelt.',
+      pillar1Title: '🌲 Entdecken & Vollarchiv', pillar2Title: '🌍 Trends, Kreative & Video', pillar3Title: '📚 Kuratierte Routen & Wissen', pillar4Title: '📝 Meine Notizen & Community',
+      descForest: '60 Jahre K-Drama-Geschichte, Genres und Autorenlinien', descCatalog: '8-Achsen-Filter nach Ära, Trope, Stimmung & OTT', descArchive: 'Vollindex von den 1960ern bis zu aktuellen Hits', descEras: 'Chronik der wichtigsten Serien pro Jahrzehnt',
+      descRankings: 'Wöchentliche offizielle Netflix-Top-10 aus 10 Ländern', descCreators: 'Alle Werke nach Autor, Regie, Studio & Cast sortiert', descTheater: 'Durchlaufendes Kino für offizielle Trailer & OSTs',
+      descCourses: 'Themenrouten für Einsteiger, Heilung & Thriller', descGlossary: 'Wichtige K-Drama-Kulturbegriffe verständlich erklärt', descMe: 'OTT-Abos, Tagebuch, Missionen & Notion-CSV-Export',
+      secGlossaryPreview: '📖 Vorschau: Wichtige K-Drama-Begriffe', kpiYoutube: 'Offizielle YouTube-Trailer & OSTs'
     },
     pt: {
       navHome: 'Início', navForest: 'Floresta K-Drama', navCatalog: 'Catálogo', navArchive: 'Arquivo 4800+', navRankings: 'Rankings', navTheater: 'Cine YT', navCourses: 'Rotas', navEras: 'Eras', navGlossary: 'Glossário', navMe: 'Minhas Notas',
@@ -566,7 +602,13 @@ window.KDRAMA_DICT = {
       blkWatchWhere: '📺 Onde assistir? (Plataformas oficiais)', watchNote: '※ A disponibilidade pode variar por região.',
       blkYoutuber: '🌍 Indisponível na sua região? Resumos e reviews no YouTube', youtuberNote: 'Acompanhe resumos, reações, análises do final e OSTs feitos por criadores.',
       ytRev1: '🎬 Resumo e review completo', ytRev2: '🎭 Reações e melhores cenas', ytRev3: '🎵 OST e bastidores', ytRev4: '🔍 Final explicado e análise',
-      rouletteTitle: '🎲 O que assistir hoje? Roleta 3s', rouletteSub: 'Gire para sortear um dorama perfeito para o seu gosto!', rouletteBtn: '🎲 Girar agora!'
+      rouletteTitle: '🎲 O que assistir hoje? Roleta 3s', rouletteSub: 'Gire para sortear um dorama perfeito para o seu gosto!', rouletteBtn: '🎲 Girar agora!',
+      hubTitle: '🌲 Diretório Mestre K-DRAMA FOREST', hubSub: 'Acesse todo o arquivo, rankings, criadores, vídeos, glossário e suas notas em quatro pilares organizados.',
+      pillar1Title: '🌲 Explorar & Arquivo Completo', pillar2Title: '🌍 Tendências, Criadores & Vídeo', pillar3Title: '📚 Trilhas & Cultura Dorama', pillar4Title: '📝 Minhas Notas & Comunidade',
+      descForest: 'Panorama de 60 anos, ecossistema de gêneros e autores', descCatalog: 'Filtro de 8 eixos por era, tropo, clima e streaming', descArchive: 'Catálogo completo dos anos 1960 até os lançamentos', descEras: 'Linha do tempo das obras marcantes por década',
+      descRankings: 'Top 10 oficial semanal da Netflix em 10 países', descCreators: 'Obras por roteirista, diretor, estúdio e elenco', descTheater: 'Cinema contínuo com trailers oficiais e OSTs',
+      descCourses: 'Roteiros temáticos para iniciantes, cura e suspense', descGlossary: 'Termos culturais essenciais dos K-Dramas explicados', descMe: 'Gestor de OTT, diário, missões e CSV para Notion',
+      secGlossaryPreview: '📖 Prévia de Termos Culturais K-Drama', kpiYoutube: 'Trailers e OSTs Oficiais no YouTube'
     },
     id: {
       navHome: 'Beranda', navForest: 'Hutan Drakor', navCatalog: 'Katalog', navArchive: 'Arsip 4800+', navRankings: 'Peringkat', navTheater: 'Teater YT', navCourses: 'Rute', navEras: 'Linimasa', navGlossary: 'Glosarium', navMe: 'Catatanku',
@@ -643,7 +685,13 @@ window.KDRAMA_DICT = {
       blkWatchWhere: '📺 Nonton di Mana? (Platform Resmi)', watchNote: '※ Ketersediaan berbeda di tiap negara.',
       blkYoutuber: '🌍 Tidak tersedia di negaramu? Tonton Review & Alur Cerita YouTube', youtuberNote: 'Nikmati alur cerita, reaksi penggemar, OST, dan penjelasan ending dari para YouTuber.',
       ytRev1: '🎬 Alur Cerita & Review', ytRev2: '🎭 Reaksi & Adegan Terbaik', ytRev3: '🎵 OST & Di Balik Layar', ytRev4: '🔍 Penjelasan Ending',
-      rouletteTitle: '🎲 Nonton Apa Hari Ini? Rolet 3 Detik', rouletteSub: 'Putar untuk memilih 1 drakor sesuai seleramu secara instan!', rouletteBtn: '🎲 Putar Sekarang!'
+      rouletteTitle: '🎲 Nonton Apa Hari Ini? Rolet 3 Detik', rouletteSub: 'Putar untuk memilih 1 drakor sesuai seleramu secara instan!', rouletteBtn: '🎲 Putar Sekarang!',
+      hubTitle: '🌲 Peta Utama Seluruh Data K-DRAMA FOREST', hubSub: 'Jelajahi arsip lengkap, peringkat global, kreator, video resmi, glosarium, dan catatan pribadi dalam 4 pilar.',
+      pillar1Title: '🌲 Eksplorasi & Arsip Lengkap', pillar2Title: '🌍 Tren, Kreator & Video', pillar3Title: '📚 Kurasi & Pengetahuan Budaya', pillar4Title: '📝 Catatanku & Komunitas',
+      descForest: 'Peta 60 tahun sejarah drakor, genre & silsilah kreator', descCatalog: 'Filter 8 sumbu berdasarkan era, trope, mood & OTT', descArchive: 'Indeks lengkap era 1960-an hingga rilisan terbaru', descEras: 'Kronologi drama legendaris dari dekade ke dekade',
+      descRankings: 'Top 10 resmi mingguan Netflix di 10 negara', descCreators: 'Kumpulan karya per penulis, sutradara, studio & aktor', descTheater: 'Teater maraton trailer resmi dan OST ikonik',
+      descCourses: 'Rute maraton bertema pemula, healing & thriller', descGlossary: 'Istilah budaya penting K-Drama dijelaskan ringkas', descMe: 'Manajer OTT, jurnal pribadi, misi & ekspor CSV Notion',
+      secGlossaryPreview: '📖 Pratinjau Istilah Budaya K-Drama', kpiYoutube: 'Trailer & OST Resmi YouTube'
     },
     hi: {
       navHome: 'होम', navForest: 'ड्रामा फॉरेस्ट', navCatalog: 'कैटलॉग', navArchive: 'सभी 4800+', navRankings: 'रैंकिंग', navTheater: 'YT थिएटर', navCourses: 'कोर्स', navEras: 'समयरेखा', navGlossary: 'शब्दकोश', navMe: 'मेरे नोट्स',
@@ -720,7 +768,13 @@ window.KDRAMA_DICT = {
       blkWatchWhere: '📺 कहाँ देखें? (आधिकारिक प्लेटफॉर्म)', watchNote: '※ उपलब्धता देश के अनुसार भिन्न हो सकती है।',
       blkYoutuber: '🌍 आपके क्षेत्र में उपलब्ध नहीं? YouTube रिव्यू और सारांश देखें', youtuberNote: 'दुनिया भर के क्रिएटर्स द्वारा कहानी का सारांश, रिएक्शन और OST विश्लेषण देखें।',
       ytRev1: '🎬 कहानी का सारांश और रिव्यू', ytRev2: '🎭 फैन रिएक्शन और मुख्य दृश्य', ytRev3: '🎵 OST और बिहाइंड द सीन', ytRev4: '🔍 अंत की व्याख्या',
-      rouletteTitle: '🎲 आज क्या देखें? 3-सेकंड रूलेट', rouletteSub: 'अपनी पसंद के अनुसार तुरंत 1 K-Drama चुनें!', rouletteBtn: '🎲 अभी घुमाएँ!'
+      rouletteTitle: '🎲 आज क्या देखें? 3-सेकंड रूलेट', rouletteSub: 'अपनी पसंद के अनुसार तुरंत 1 K-Drama चुनें!', rouletteBtn: '🎲 अभी घुमाएँ!',
+      hubTitle: '🌲 K-DRAMA FOREST मास्टर निर्देशिका', hubSub: 'सभी आर्काइव, वैश्विक रैंकिंग, क्रिएटर्स, वीडियो, शब्दावली और अपने नोट्स को 4 मुख्य स्तंभों में देखें।',
+      pillar1Title: '🌲 खोज और पूर्ण आर्काइव', pillar2Title: '🌍 ट्रेंड्स, क्रिएटर्स और वीडियो', pillar3Title: '📚 क्यूरेटेड कोर्स और संस्कृति', pillar4Title: '📝 मेरे नोट्स और समुदाय',
+      descForest: '60 वर्षों का इतिहास, शैलियाँ और निर्देशक वंश एक साथ', descCatalog: 'युग, ट्रोप, मूड और प्लेटफॉर्म के 8-अक्ष फ़िल्टर', descArchive: '1960 के दशक से नवीनतम शो तक संपूर्ण सूची', descEras: 'दशक के अनुसार प्रमुख क्लासिक और आधुनिक ड्रामा',
+      descRankings: '10 देशों में साप्ताहिक आधिकारिक Netflix TV Top 10', descCreators: 'लेखक, निर्देशक, स्टूडियो और कलाकारों के अनुसार संग्रह', descTheater: 'आधिकारिक ट्रेलर और OST का निरंतर वीडियो थिएटर',
+      descCourses: 'शुरुआती, हीलिंग और थ्रिलर दर्शकों के लिए रोडमैप', descGlossary: 'K-Drama के प्रमुख सांस्कृतिक शब्दों की सरल व्याख्या', descMe: 'OTT ट्रैकर, निजी डायरी, मिशन और Notion CSV निर्यात',
+      secGlossaryPreview: '📖 K-Drama सांस्कृतिक शब्दावली झलक', kpiYoutube: 'आधिकारिक YouTube ट्रेलर व OST'
     },
     zh: {
       navHome: '首页', navForest: '韩剧全景森林', navCatalog: '8维百科', navArchive: '全剧4800+', navRankings: '全球榜单', navTheater: '视频剧场', navCourses: '追剧路线', navEras: '年代史', navGlossary: '韩剧词典', navMe: '我的笔记',
@@ -797,7 +851,13 @@ window.KDRAMA_DICT = {
       blkWatchWhere: '📺 在哪里可以观看？（官方正版平台）', watchNote: '※ 各地区版权与上线平台可能有所不同，点击下方平台即可搜索。',
       blkYoutuber: '🌍 海外地区无法观看？精选 YouTube 博主深度解说与剧评', youtuberNote: '即使所在地区暂无正版源，也可通过全球博主的剧情解说、名场面反应与OST幕后领略魅力。',
       ytRev1: '🎬 全剧深度解说与剧评', ytRev2: '🎭 观众反应与名场面赏析', ytRev3: '🎵 代表OST与幕后花絮', ytRev4: '🔍 结局解析与隐藏彩蛋',
-      rouletteTitle: '🎲 今晚看什么？3秒韩剧转盘', rouletteSub: '结合你的兴趣与未看清单，立刻随机抽选1部今晚必看韩剧！', rouletteBtn: '🎲 立刻抽1部！'
+      rouletteTitle: '🎲 今晚看什么？3秒韩剧转盘', rouletteSub: '结合你的兴趣与未看清单，立刻随机抽选1部今晚必看韩剧！', rouletteBtn: '🎲 立刻抽1部！',
+      hubTitle: '🌲 K-DRAMA FOREST 全站资料总览地图', hubSub: '从单一入口直达全库档案、全球榜单、主创合集、官方视频、文化词典与个人观剧笔记四大板块。',
+      pillar1Title: '🌲 探索 · 全量档案', pillar2Title: '🌍 趋势 · 主创 · 视频', pillar3Title: '📚 专题片单 · 文化词典', pillar4Title: '📝 个人笔记 · 社区',
+      descForest: '纵览韩剧60年时代脉络、类型生态与名导谱系', descCatalog: '按年代、桥段、情绪氛围与平台进行8维交叉筛选', descArchive: '收录1960年代至今全量剧集与维基/油管入口', descEras: '从90年代到2020年代的分年代代表作时间线',
+      descRankings: '本周全球10国 Netflix 官方电视排行榜', descCreators: '按编剧、导演、制作公司与演员聚合全部作品', descTheater: '连续播放官方预告片与经典OST的视频剧场',
+      descCourses: '入门必看、治愈、悬疑等主题追剧路线图', descGlossary: '财阀、史剧、狗血等韩剧核心文化词汇浅析', descMe: '流媒体订阅管理、观剧手帐、任务与Notion CSV导出',
+      secGlossaryPreview: '📖 韩剧核心文化词汇预览', kpiYoutube: '官方 YouTube 预告与 OST'
     }
   },
   ERAS: {

@@ -32,7 +32,35 @@ def load_data():
     dramas = []
     for p in sorted(DRAMAS_DIR.glob("*.json")):
         dramas.extend(json.loads(p.read_text(encoding="utf-8")))
-    return tax, courses, glossary, aliases, dramas
+    archive_path = DATA_DIR / "archive_all.json"
+    archive_raw = json.loads(archive_path.read_text(encoding="utf-8")) if archive_path.exists() else {}
+    archive_items = archive_raw.get("items", archive_raw if isinstance(archive_raw, list) else [])
+    rank_path = DATA_DIR / "rankings.json"
+    rankings = json.loads(rank_path.read_text(encoding="utf-8")) if rank_path.exists() else {}
+
+    creators_set = set()
+    yt_total = 0
+    for d in dramas:
+        for c in (d.get("writers") or []) + (d.get("directors") or []) + (d.get("studios") or []) + (d.get("cast") or []):
+            if c:
+                creators_set.add(c)
+        yt = d.get("youtube") or {}
+        if yt.get("primary", {}).get("id"):
+            yt_total += 1
+        if yt.get("ost", {}).get("id"):
+            yt_total += 1
+
+    stats = {
+        "archive_total": len(archive_items) or len(dramas),
+        "curated_total": len(dramas),
+        "yt_total": yt_total,
+        "creators_total": len(creators_set),
+        "courses_total": len(courses),
+        "glossary_total": len(glossary),
+        "countries_total": len(rankings.get("countries") or {}) or 10,
+        "rankings_week": rankings.get("week", ""),
+    }
+    return tax, courses, glossary, aliases, dramas, stats
 
 
 def idx_map(items):
@@ -102,6 +130,41 @@ def render_shell(title: str, desc: str, body: str, active: str = "", json_ld: st
     {body}
   </main>
   <footer class="site-footer">
+    <div class="footer-sitemap">
+      <div>
+        <div class="footer-col-title" data-i18n="pillar1Title">🌲 탐색 · 전수 아카이브</div>
+        <div class="footer-col-links">
+          <a href="/forest/" data-i18n="navForest">드라마 숲</a>
+          <a href="/catalog/" data-i18n="navCatalog">8축 백과</a>
+          <a href="/archive/" data-i18n="navArchive">전수 아카이브</a>
+          <a href="/eras/" data-i18n="navEras">연대기</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title" data-i18n="pillar2Title">🌍 트렌드 · 인물 · 영상</div>
+        <div class="footer-col-links">
+          <a href="/rankings/" data-i18n="navRankings">글로벌 순위</a>
+          <a href="/creators/" data-i18n="navCreators">작가·제작사</a>
+          <a href="/theater/" data-i18n="navTheater">유튜브 시어터</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title" data-i18n="pillar3Title">📚 큐레이션 · 문화 지식</div>
+        <div class="footer-col-links">
+          <a href="/courses/" data-i18n="navCourses">정주행 코스</a>
+          <a href="/glossary/" data-i18n="navGlossary">용어사전</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title" data-i18n="pillar4Title">📝 내 기록 · 커뮤니티</div>
+        <div class="footer-col-links">
+          <a href="/me/" data-i18n="navMe">내 노트</a>
+          <a href="/legal/" data-i18n="navLegal">저작권·라이선스</a>
+          <a href="/terms/" data-i18n="navTerms">이용약관·게시중단</a>
+          <a href="/privacy/" data-i18n="navPrivacy">개인정보처리방침</a>
+        </div>
+      </div>
+    </div>
     <p data-i18n="footerNote" style="margin:0 0 8px">K-DRAMA FOREST · 모든 영상은 유튜브 공식 임베드로 재생되며 저작권은 각 권리사에 있습니다.</p>
     <p id="siteVisitCounter" style="margin:0 0 10px;font-size:0.82rem;color:var(--muted);font-weight:700"></p>
     <nav aria-label="Legal links" style="display:flex;justify-content:center;gap:16px;flex-wrap:wrap;font-size:0.84rem">
@@ -175,7 +238,25 @@ def trending_chips_html(aliases: dict) -> str:
     )
 
 
-def build_home(tax, courses, dramas, maps, aliases) -> str:
+def hub_row_html(href: str, icon: str, title_i18n: str, title_ko: str, desc_i18n: str, desc_ko: str, badge: str) -> str:
+    return (
+        f'<a href="{href}" class="hub-link-row">'
+        f'  <div class="hub-link-main">'
+        f'    <span class="hub-link-ic">{icon}</span>'
+        f'    <div>'
+        f'      <div class="hub-link-name" data-i18n="{title_i18n}">{esc(title_ko)}</div>'
+        f'      <div class="hub-link-desc" data-i18n="{desc_i18n}">{esc(desc_ko)}</div>'
+        f'    </div>'
+        f'  </div>'
+        f'  <div class="hub-link-right">'
+        f'    <span class="hub-count-badge">{esc(badge)}</span>'
+        f'    <span class="hub-arrow">→</span>'
+        f'  </div>'
+        f'</a>'
+    )
+
+
+def build_home(tax, courses, glossary, dramas, maps, aliases, stats) -> str:
     featured = next((d for d in dramas if d["slug"] == "when-life-gives-you-tangerines-2025"), dramas[-1])
     mood_chips = "".join(
         f'<a href="/catalog/?mood={m["id"]}" class="chip"><span class="mood-dot" style="background:{m["color"]}"></span>'
@@ -203,6 +284,31 @@ def build_home(tax, courses, dramas, maps, aliases) -> str:
         f'</a>'
         for c in courses[:3]
     )
+    glossary_preview = "".join(
+        f'<a href="/glossary/" class="block-card" style="margin:0;display:block">'
+        f'<div style="font-weight:900;color:var(--carrot);margin-bottom:4px">{esc(g["term"])} <span style="color:var(--muted);font-size:0.82rem;font-weight:600">({esc(g["romanized"])})</span></div>'
+        f'<div style="font-weight:700;font-size:0.9rem;margin-bottom:4px">{esc(g["en"])}</div>'
+        f'<p style="margin:0;color:var(--muted);font-size:0.83rem" data-ko="{esc(g["desc_ko"])}" data-en="{esc(g["desc_en"])}">{esc(g["desc_ko"])}</p>'
+        f'</a>'
+        for g in glossary[:4]
+    )
+
+    p1_rows = "".join([
+        hub_row_html("/forest/", "🌲", "navForest", "드라마 숲", "descForest", "60년 시대 흐름·장르 생태계·거장 계보 한눈에", "60Y"),
+        hub_row_html("/catalog/", "📚", "navCatalog", "8축 백과", "descCatalog", "시대·장르·트로프·감정 톤 8축 교차 검색", f"{stats['curated_total']}"),
+        hub_row_html("/archive/", "🗄️", "navArchive", "전수 아카이브", "descArchive", "1960년대~최신작 전수 데이터 & 외부 위키·유튜브", f"{stats['archive_total']:,}"),
+        hub_row_html("/eras/", "🕰️", "navEras", "연대기", "descEras", "90년대부터 2020년대까지 연대별 대표작 흐름", f"{len(tax['eras'])}"),
+    ])
+    p2_rows = "".join([
+        hub_row_html("/rankings/", "🌍", "navRankings", "글로벌 순위", "descRankings", "이번 주 글로벌 10개국 넷플릭스 공식 TV 순위", f"{stats['countries_total']}개국"),
+        hub_row_html("/creators/", "🎬", "navCreators", "작가·제작사", "descCreators", "작가·감독·제작사·배우별 모든 참여작 모아보기", f"{stats['creators_total']}+"),
+        hub_row_html("/theater/", "📺", "navTheater", "유튜브 시어터", "descTheater", "공식 예고편 & 대표 OST 연속 감상 시어터", f"{stats['yt_total']}"),
+    ])
+    p3_rows = "".join([
+        hub_row_html("/courses/", "🧭", "navCourses", "정주행 코스", "descCourses", "입문자·힐링·스릴러·사극 테마별 정주행 로드맵", f"{stats['courses_total']}"),
+        hub_row_html("/glossary/", "📖", "navGlossary", "용어사전", "descGlossary", "재벌·사극·막장 등 K-드라마 핵심 문화 용어 해설", f"{stats['glossary_total']}"),
+    ])
+    p4_rows = hub_row_html("/me/", "📝", "navMe", "내 노트", "descMe", "OTT 구독 관리·감상 노트·미션·노션 CSV 내보내기", "5 Missions")
 
     body = f"""
 <section class="hero">
@@ -226,6 +332,52 @@ def build_home(tax, courses, dramas, maps, aliases) -> str:
     <div style="margin-top:10px;display:flex;justify-content:space-between;align-items:center;gap:10px">
       <strong><span data-i18n="featuredPrefix">★ 오늘의 추천:</span> <span {title_attrs(featured['titles'])}>{esc(featured['titles']['ko'])}</span> ({featured['year']})</strong>
       <a href="/drama/{featured['slug']}/" class="more-link" data-i18n="openDetail">상세 페이지 보기 →</a>
+    </div>
+  </div>
+</section>
+
+<div class="hub-kpi-bar">
+  <a href="/archive/" class="hub-kpi-card">
+    <span class="hub-kpi-num">{stats['archive_total']:,}</span>
+    <span class="hub-kpi-lbl" data-i18n="forestKpi1">한국 드라마 전수 아카이브 (1960s~현재)</span>
+  </a>
+  <a href="/catalog/" class="hub-kpi-card">
+    <span class="hub-kpi-num">{stats['curated_total']} · 8-Axis</span>
+    <span class="hub-kpi-lbl" data-i18n="forestKpi2">다차원 취향 분류 체계</span>
+  </a>
+  <a href="/theater/" class="hub-kpi-card">
+    <span class="hub-kpi-num">{stats['yt_total']}</span>
+    <span class="hub-kpi-lbl" data-i18n="kpiYoutube">공식 유튜브 대표 영상 · OST</span>
+  </a>
+  <a href="/rankings/" class="hub-kpi-card">
+    <span class="hub-kpi-num">10 · {stats['countries_total']}</span>
+    <span class="hub-kpi-lbl" data-i18n="forestKpi4">실시간 넷플릭스 공식 차트 연동</span>
+  </a>
+</div>
+
+<section class="section">
+  <div class="section-head">
+    <div>
+      <h2 data-i18n="hubTitle">🌲 K-DRAMA FOREST 전체 자료 총괄 지도</h2>
+      <p class="section-sub" data-i18n="hubSub">아카이브·순위·인물·영상·용어·내 기록까지 모든 자료를 4대 영역으로 한눈에 이동합니다.</p>
+    </div>
+  </div>
+  <div class="hub-pillars">
+    <div class="hub-pillar-card pillar-1">
+      <h3 class="hub-pillar-title" data-i18n="pillar1Title">🌲 탐색 · 전수 아카이브</h3>
+      <div class="hub-link-list">{p1_rows}</div>
+    </div>
+    <div class="hub-pillar-card pillar-2">
+      <h3 class="hub-pillar-title" data-i18n="pillar2Title">🌍 트렌드 · 인물 · 영상</h3>
+      <div class="hub-link-list">{p2_rows}</div>
+    </div>
+    <div class="hub-pillar-card pillar-3">
+      <h3 class="hub-pillar-title" data-i18n="pillar3Title">📚 큐레이션 · 문화 지식</h3>
+      <div class="hub-link-list">{p3_rows}</div>
+    </div>
+    <div class="hub-pillar-card pillar-4">
+      <h3 class="hub-pillar-title" data-i18n="pillar4Title">📝 내 기록 · 커뮤니티</h3>
+      <div class="hub-link-list">{p4_rows}</div>
     </div>
   </div>
 </section>
@@ -287,6 +439,14 @@ def build_home(tax, courses, dramas, maps, aliases) -> str:
     <a href="/courses/" class="more-link" data-i18n="viewAll">전체 보기 →</a>
   </div>
   <div class="card-grid">{course_cards}</div>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <h2 data-i18n="secGlossaryPreview">📖 K-드라마 핵심 문화 용어 미리보기</h2>
+    <a href="/glossary/" class="more-link" data-i18n="viewAll">전체 보기 →</a>
+  </div>
+  <div class="card-grid" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">{glossary_preview}</div>
 </section>
 """
     return render_shell("한국 드라마 전수 DB", "한국의 모든 드라마를 8축 분류와 공식 유튜브 대표 영상으로 탐색하는 10개국어 글로벌 아카이브", body, active="home")
@@ -986,7 +1146,7 @@ def write_page(rel_path: str, content: str):
 
 
 def main():
-    tax, courses, glossary, aliases, dramas = load_data()
+    tax, courses, glossary, aliases, dramas, stats = load_data()
     maps = {
         "eras": idx_map(tax["eras"]),
         "networks": idx_map(tax["networks"]),
@@ -1007,7 +1167,7 @@ def main():
     )
 
     # 2. Core Pages
-    write_page("index.html", build_home(tax, courses, dramas, maps, aliases))
+    write_page("index.html", build_home(tax, courses, glossary, dramas, maps, aliases, stats))
     write_page("forest/index.html", build_forest())
     write_page("catalog/index.html", build_catalog())
     write_page("archive/index.html", build_archive())
