@@ -111,6 +111,7 @@ def render_shell(title: str, desc: str, body: str, active: str = "", json_ld: st
   <script src="/assets/creators.js" defer></script>
   <script src="/assets/pwa.js" defer></script>
   <script src="/assets/ads-config.js" defer></script>
+  <script src="/assets/copy-guard.js" defer></script>
   <script src="/assets/counter.js" defer></script>
   <script src="/assets/roulette.js" defer></script>
 </head>
