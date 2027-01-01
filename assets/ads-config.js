@@ -2,7 +2,7 @@
 // 승인 후 enabled: true 및 publisherId("ca-pub-...")만 설정하면 안전 슬롯에만 자동 활성화됩니다.
 window.KDRAMA_ADS_CONFIG = {
   enabled: false,
-  publisherId: '', // 예: 'ca-pub-XXXXXXXXXXXXXXXX'
+  publisherId: 'ca-pub-4269780908409241',
   slots: {
     home_mid: '',
     catalog_infeed: '',
