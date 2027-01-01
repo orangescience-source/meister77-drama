@@ -92,6 +92,8 @@ def render_shell(title: str, desc: str, body: str, active: str = "", json_ld: st
   <meta name="apple-mobile-web-app-title" content="K-DRAMA FOREST">
   <meta name="theme-color" content="#19532b">
   <meta name="google-adsense-account" content="ca-pub-4269780908409241">
+  <meta name="msvalidate.01" content="80D90E425A28573FEE6250302565E088" />
+  <meta name="naver-site-verification" content="df500ea5c77d34e37aee72dfba20bba70f24d21d" />
   <title>{esc(title)} · K-DRAMA FOREST</title>
   <meta name="description" content="{esc(desc)}">
   <link rel="manifest" href="/manifest.webmanifest">
