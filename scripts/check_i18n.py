@@ -60,7 +60,12 @@ def main():
                     errors.append(f"[{group}.{item_id}.{lang}] 한글 잔재: {val}")
 
     # 3. 빌드된 HTML의 모든 data-i18n 키 참조 검증
-    html_files = list(ROOT.glob("index.html")) + list(ROOT.glob("*/index.html")) + list((ROOT / "drama").glob("*/index.html"))
+    html_files = (
+        list(ROOT.glob("index.html"))
+        + list(ROOT.glob("*/index.html"))
+        + list((ROOT / "drama").glob("*/index.html"))
+        + list((ROOT / "movie").glob("*/index.html"))
+    )
     missing_refs = set()
     used_keys = set()
     for hf in html_files:

@@ -2084,5 +2084,667 @@
       "highlight": null,
       "behind": null
     }
+  },
+  {
+    "slug": "sweet-home-2020",
+    "titles": {
+      "ko": "스위트홈",
+      "en": "Sweet Home",
+      "ja": "Sweet Home〜俺と世界の絶望〜",
+      "zh": "甜蜜家园",
+      "es": "Dulce hogar",
+      "ar": "منزل جميل",
+      "de": "Sweet Home",
+      "pt": "Sweet Home (série de televisão)",
+      "id": "Sweet Home",
+      "hi": "स्वीट होम (टीवी श्रृंखला)"
+    },
+    "era": "2020s",
+    "year": 2020,
+    "end_year": 2024,
+    "network": [
+      "netflix"
+    ],
+    "global_ott": [
+      "netflix"
+    ],
+    "format": "seasonal",
+    "episodes": 26,
+    "avg_runtime_min": 55,
+    "status": "completed",
+    "rating": "19+",
+    "genres": {
+      "primary": "horror",
+      "secondary": [
+        "revenge_action",
+        "fantasy"
+      ],
+      "subgenres": [
+        "zombie_creature",
+        "disaster_survival"
+      ]
+    },
+    "tropes": [
+      "survival_game",
+      "found_family",
+      "underdog_rise"
+    ],
+    "moods": [
+      "edge_of_seat",
+      "dark_intense"
+    ],
+    "ending_type": "open",
+    "starter_pick": true,
+    "creators": {
+      "writers": [
+        "홍소리",
+        "김형민"
+      ],
+      "directors": [
+        "이응복",
+        "장영우"
+      ],
+      "studios": [
+        "스튜디오드래곤",
+        "스튜디오N"
+      ],
+      "cast": [
+        "송강",
+        "이진욱",
+        "이시영",
+        "이도현",
+        "고민시"
+      ],
+      "source": "webtoon"
+    },
+    "prestige_tags": [
+      "netflix_top10"
+    ],
+    "peak_rating_pct": null,
+    "awards": [
+      "아시안 아카데미 크리에이티브 어워즈 최고 남우주연상/여우조연상 (2021)"
+    ],
+    "records": [
+      "한국 시리즈 최초 미국 넷플릭스 TOP 3 진입",
+      "글로벌 13개국 1위 달성 · 시즌 3까지 완결"
+    ],
+    "summary_ko": "은둔형 외톨이 고등학생 현수가 가족을 잃고 이사 간 아파트에서 인간의 욕망이 괴물로 변하는 재난을 맞아 주민들과 사투를 벌이는 크리처 호러.",
+    "summary_en": "As humans suddenly transform into savage monsters reflecting their inner desires, isolated residents of Green Home fight to survive.",
+    "famous_line": {
+      "ko": "괴물이 되지 않기 위해 싸운다.",
+      "romanized": "Goemuri doeji anki wihae ssaunda.",
+      "en": "We fight so we don't become monsters."
+    },
+    "related_slugs": [
+      "all-of-us-are-dead-2022",
+      "kingdom-2019",
+      "squid-game-2021"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "B5IQqZDSRjk",
+        "title": "스위트홈 | 메인예고편 | Netflix",
+        "channel": "Netflix Korea 넷플릭스 코리아",
+        "official": true
+      },
+      "ost": {
+        "id": "lnJ8-CHiQr8",
+        "title": "스위트홈 X 비와이 | 스페셜 OST - 나란히 | Netflix",
+        "channel": "Netflix Korea 넷플릭스 코리아",
+        "official": true
+      }
+    }
+  },
+  {
+    "slug": "dp-2021",
+    "titles": {
+      "ko": "D.P.",
+      "en": "D.P.",
+      "ja": "D.P. ―脱走兵追跡官―",
+      "zh": "D.P：逃兵追緝令",
+      "es": "D.P.",
+      "ar": "دي بي: أيام الكلب",
+      "de": "D.P.",
+      "pt": "D.P.",
+      "id": "D.P.",
+      "hi": "डीपी"
+    },
+    "era": "2020s",
+    "year": 2021,
+    "end_year": 2023,
+    "network": [
+      "netflix"
+    ],
+    "global_ott": [
+      "netflix"
+    ],
+    "format": "seasonal",
+    "episodes": 12,
+    "avg_runtime_min": 50,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "thriller",
+      "secondary": [
+        "human",
+        "revenge_action"
+      ],
+      "subgenres": [
+        "military_spy",
+        "slice_of_life"
+      ]
+    },
+    "tropes": [
+      "bromance",
+      "corruption_fight",
+      "social_satire"
+    ],
+    "moods": [
+      "deep_resonance",
+      "dark_intense"
+    ],
+    "ending_type": "bittersweet",
+    "starter_pick": true,
+    "creators": {
+      "writers": [
+        "김보통",
+        "한준희"
+      ],
+      "directors": [
+        "한준희"
+      ],
+      "studios": [
+        "클라이맥스 스튜디오"
+      ],
+      "cast": [
+        "정해인",
+        "구교환",
+        "김성균",
+        "손석구"
+      ],
+      "source": "webtoon"
+    },
+    "prestige_tags": [
+      "baeksang_winner",
+      "blue_dragon",
+      "netflix_top10"
+    ],
+    "peak_rating_pct": null,
+    "awards": [
+      "백상예술대상 TV부문 작품상 (2022)",
+      "청룡시리즈어워즈 최우수작품상 (2022)",
+      "뉴욕타임스 올해의 국제 TV쇼 선정"
+    ],
+    "records": [
+      "병영 부조리 공론화를 이끈 사회고발 걸작",
+      "시즌 1·2 모두 백상·청룡 석권"
+    ],
+    "summary_ko": "군무 이탈 체포조(D.P.) 안준호와 한호열이 탈영병들을 쫓으며 미처 알지 못했던 군 내 폭력과 현실을 마주하는 묵직한 사회파 드라마.",
+    "summary_en": "Two military police soldiers assigned to catch army deserters confront painful truths behind why young men flee their posts.",
+    "famous_line": {
+      "ko": "뭐라도 해야지.",
+      "romanized": "Mworado haeyaji.",
+      "en": "Someone has to do something."
+    },
+    "related_slugs": [
+      "signal-2016",
+      "stranger-2017",
+      "squid-game-2021"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "tngyy2UcWuI",
+        "title": "D.P. | 디피 메인 예고편 | 넷플릭스",
+        "channel": "Netflix Korea 넷플릭스 코리아",
+        "official": true
+      },
+      "ost": {
+        "id": "rlShiYDD5bg",
+        "title": "[#DP] D.P opening | Crazy - Kevin Oh (MV) | (가사/해석/번역/lyrics) | 디피 OST | NETFLIX",
+        "channel": "Charmant샤르망",
+        "official": false
+      }
+    }
+  },
+  {
+    "slug": "my-dearest-2023",
+    "titles": {
+      "ko": "연인",
+      "en": "My Dearest",
+      "ja": "恋人",
+      "zh": "恋人",
+      "es": "My Dearest",
+      "ar": "أعز ما لدي",
+      "de": "My Dearest",
+      "pt": "My Dearest",
+      "id": "My Dearest",
+      "hi": "My Dearest"
+    },
+    "era": "2020s",
+    "year": 2023,
+    "end_year": 2023,
+    "network": [
+      "mbc"
+    ],
+    "global_ott": [
+      "wavve",
+      "viki",
+      "kocowa"
+    ],
+    "format": "miniseries",
+    "episodes": 21,
+    "avg_runtime_min": 70,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "sageuk",
+      "secondary": [
+        "romance"
+      ],
+      "subgenres": [
+        "romance_sageuk",
+        "authentic_sageuk"
+      ]
+    },
+    "tropes": [
+      "forbidden_love",
+      "second_chance",
+      "enemies_to_lovers",
+      "cold_lead_warm_heart"
+    ],
+    "moods": [
+      "tearjerker",
+      "deep_resonance"
+    ],
+    "ending_type": "happy",
+    "starter_pick": true,
+    "creators": {
+      "writers": [
+        "황진영"
+      ],
+      "directors": [
+        "김성용",
+        "이한준",
+        "천수진"
+      ],
+      "studios": [
+        "MBC"
+      ],
+      "cast": [
+        "남궁민",
+        "안은진",
+        "이학주",
+        "이다인"
+      ],
+      "source": "original"
+    },
+    "prestige_tags": [
+      "baeksang_winner",
+      "hall_of_fame"
+    ],
+    "peak_rating_pct": 12.9,
+    "awards": [
+      "백상예술대상 TV부문 작품상·남자최우수연기상 (남궁민, 2024)",
+      "MBC 연기대상 대상 (남궁민, 2023)"
+    ],
+    "records": [
+      "전란(병자호란) 속 가장 애절한 정통 멜로 사극",
+      "백상 작품상 수상"
+    ],
+    "summary_ko": "병자호란이라는 참혹한 전란 속에서 엇갈리고 다시 만나는 사내 이장현과 여인 유길채의 목숨 건 사랑과 민초들의 생명력을 그린 명작 사극.",
+    "summary_en": "Amid the 1636 Qing invasion of Joseon, a mysterious man and a spirited noblewoman fight through war and captivity to reunite.",
+    "famous_line": {
+      "ko": "정말 밉군. 내 마음이.",
+      "romanized": "Jeongmal mipgun. Nae maeumi.",
+      "en": "I truly resent my own heart."
+    },
+    "related_slugs": [
+      "mr-sunshine-2018",
+      "chuno-2010",
+      "moon-lovers-2016"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "U38BIUbMyws",
+        "title": "[연인 하이라이트] 남궁민x안은진, 위태로워질수록 짙어지는 사랑 '연인', MBC 230804 방송",
+        "channel": "MBCdrama",
+        "official": true
+      },
+      "ost": {
+        "id": "3PYVhrEL_0E",
+        "title": "[Lyrics Video] 안은진 - 다만 마음으로만",
+        "channel": "SUPER SOUND Bugs!",
+        "official": true
+      }
+    }
+  },
+  {
+    "slug": "the-good-bad-mother-2023",
+    "titles": {
+      "ko": "나쁜엄마",
+      "en": "The Good Bad Mother",
+      "ja": "良くも、悪くも、だって母親",
+      "zh": "壞媽媽 (電視劇)",
+      "es": "La buena mala madre",
+      "ar": "الأم الطيبة السيئة",
+      "de": "The Good Bad Mother",
+      "pt": "The Good Bad Mother",
+      "id": "The Good Bad Mother",
+      "hi": "The Good Bad Mother"
+    },
+    "era": "2020s",
+    "year": 2023,
+    "end_year": 2023,
+    "network": [
+      "jtbc"
+    ],
+    "global_ott": [
+      "netflix",
+      "tving"
+    ],
+    "format": "miniseries",
+    "episodes": 14,
+    "avg_runtime_min": 70,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "human",
+      "secondary": [
+        "comedy",
+        "revenge_action"
+      ],
+      "subgenres": [
+        "family_human",
+        "rural_healing"
+      ]
+    },
+    "tropes": [
+      "amnesia",
+      "rural_village",
+      "mastermind_revenge",
+      "grief_healing"
+    ],
+    "moods": [
+      "warm_healing",
+      "tearjerker"
+    ],
+    "ending_type": "happy",
+    "starter_pick": true,
+    "creators": {
+      "writers": [
+        "배세영"
+      ],
+      "directors": [
+        "심나연"
+      ],
+      "studios": [
+        "드라마하우스스튜디오",
+        "SLL"
+      ],
+      "cast": [
+        "라미란",
+        "이도현",
+        "안은진",
+        "유인수"
+      ],
+      "source": "original"
+    },
+    "prestige_tags": [
+      "netflix_top10"
+    ],
+    "peak_rating_pct": 12.0,
+    "awards": [
+      "JTBC 수목드라마 역대 최고 시청률 12.0% 경신"
+    ],
+    "records": [
+      "넷플릭스 글로벌 비영어권 TV TOP 10 장기 흥행",
+      "라미란·이도현 모자 연기 극찬"
+    ],
+    "summary_ko": "자식을 위해 악착같이 나쁜 엄마가 될 수밖에 없었던 영순과, 사고로 일곱 살 어린아이가 되어버린 검사 아들 강호의 눈물겨운 화해와 복수.",
+    "summary_en": "After a tragic accident leaves an ambitious prosecutor with the mind of a seven-year-old, he returns home to rebuild life with his tough mother.",
+    "famous_line": {
+      "ko": "미안해, 엄마가 잘못했어.",
+      "romanized": "Mianhae, eommaga jalmothaesseo.",
+      "en": "I'm sorry, Mom was wrong."
+    },
+    "related_slugs": [
+      "when-life-gives-you-tangerines-2025",
+      "hometown-cha-cha-cha-2021",
+      "reply-1988-2015"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "GOTYT0DeLNs",
+        "title": "[1차 티저] 라미란x이도현 모자의 행복을 찾아 떠나는 이야기 | 〈나쁜엄마〉 4/26(수) 첫 방송",
+        "channel": "JTBC Drama",
+        "official": true
+      },
+      "ost": {
+        "id": "plILqXnEfsM",
+        "title": "[🎙노래방플리] 이문세 🎶 사랑을말해요 (나쁜엄마 OST) karaoke",
+        "channel": "ASSA KARAOKE MAGICSING",
+        "official": false
+      }
+    }
+  },
+  {
+    "slug": "marry-my-husband-2024",
+    "titles": {
+      "ko": "내 남편과 결혼해줘",
+      "en": "Marry My Husband",
+      "ja": "私の夫と結婚して",
+      "zh": "请和我的老公结婚",
+      "es": "Cásate con mi esposo",
+      "ar": "تزوجي زوجي",
+      "de": "Heirate meinen Mann",
+      "pt": "Marry My Husband",
+      "id": "Marry My Husband",
+      "hi": "Marry My Husband"
+    },
+    "era": "2020s",
+    "year": 2024,
+    "end_year": 2024,
+    "network": [
+      "tvn"
+    ],
+    "global_ott": [
+      "prime",
+      "tving"
+    ],
+    "format": "miniseries",
+    "episodes": 16,
+    "avg_runtime_min": 65,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "revenge_action",
+      "secondary": [
+        "romance",
+        "fantasy"
+      ],
+      "subgenres": [
+        "cider_revenge",
+        "time_slip"
+      ]
+    },
+    "tropes": [
+      "regression_rebirth",
+      "mastermind_revenge",
+      "corporate_office",
+      "cold_lead_warm_heart"
+    ],
+    "moods": [
+      "cider_thrill",
+      "heart_flutter"
+    ],
+    "ending_type": "happy",
+    "starter_pick": true,
+    "creators": {
+      "writers": [
+        "신유담"
+      ],
+      "directors": [
+        "박원국",
+        "한진선"
+      ],
+      "studios": [
+        "스튜디오드래곤",
+        "DK E&M"
+      ],
+      "cast": [
+        "박민영",
+        "나인우",
+        "이이경",
+        "송하윤"
+      ],
+      "source": "webnovel"
+    },
+    "prestige_tags": [
+      "rating_20plus"
+    ],
+    "peak_rating_pct": 12.0,
+    "awards": [
+      "아마존 프라임 비디오 글로벌 TV쇼 1위 (한국 드라마 최초)"
+    ],
+    "records": [
+      "Prime Video 글로벌 112개국 TOP 10 · 주간 1위",
+      "회귀 사이다 복수극 글로벌 흥행"
+    ],
+    "summary_ko": "절친과 남편의 배신으로 비참하게 살해당한 강지원이 10년 전으로 회귀해 자신의 끔찍한 운명을 절친에게 되돌려주는 통쾌한 인생 2회차 복수극.",
+    "summary_en": "Murdered after catching her husband and best friend together, a woman wakes up ten years in the past and plots to hand them her fate.",
+    "famous_line": {
+      "ko": "내가 버린 쓰레기는 네가 주워 가.",
+      "romanized": "Naega beorin sseuregineun nega juwo ga.",
+      "en": "Pick up the trash I threw away."
+    },
+    "related_slugs": [
+      "the-glory-2022",
+      "reborn-rich-2022",
+      "vincenzo-2021"
+    ],
+    "youtube": {
+      "ost": {
+        "id": "B_WbvHM039E",
+        "title": "[MV] 빈센트블루 - 오늘부터 [내 남편과 결혼해줘 OST Part.2 (Marry My Husband OST Part.2)]",
+        "channel": "VLENDING 블렌딩",
+        "official": true
+      },
+      "primary": {
+        "id": "gorwkR1awjw",
+        "title": "[13화 예고 FULL] 본격적으로 드러나는 나인우 약혼녀 보아의 악마 같은 면모! #내남편과결혼해줘 EP.13",
+        "channel": "tvN DRAMA",
+        "official": true
+      }
+    }
+  },
+  {
+    "slug": "the-trauma-code-2025",
+    "titles": {
+      "ko": "중증외상센터",
+      "en": "The Trauma Code: Heroes on Call",
+      "ja": "トラウマコード",
+      "zh": "外傷重症中心",
+      "es": "Héroes de guardia",
+      "ar": "كود الصدمات: أبطال وقت الحاجة",
+      "de": "The Trauma Code: Heroes on Call",
+      "pt": "The Trauma Code: Heroes on Call",
+      "id": "The Trauma Code: Heroes on Call",
+      "hi": "The Trauma Code: Heroes on Call"
+    },
+    "era": "2020s",
+    "year": 2025,
+    "end_year": 2025,
+    "network": [
+      "netflix"
+    ],
+    "global_ott": [
+      "netflix"
+    ],
+    "format": "short_series",
+    "episodes": 8,
+    "avg_runtime_min": 50,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "professional",
+      "secondary": [
+        "comedy",
+        "revenge_action"
+      ],
+      "subgenres": [
+        "medical",
+        "cider_revenge"
+      ]
+    },
+    "tropes": [
+      "hospital_er",
+      "mentor_mentee",
+      "underdog_rise",
+      "bromance"
+    ],
+    "moods": [
+      "cider_thrill",
+      "edge_of_seat"
+    ],
+    "ending_type": "happy",
+    "starter_pick": true,
+    "creators": {
+      "writers": [
+        "최태강"
+      ],
+      "directors": [
+        "이도윤"
+      ],
+      "studios": [
+        "스튜디오N",
+        "메이스엔터테인먼트"
+      ],
+      "cast": [
+        "주지훈",
+        "추영우",
+        "하영",
+        "윤경호"
+      ],
+      "source": "webnovel"
+    },
+    "prestige_tags": [
+      "netflix_top10",
+      "baeksang_winner"
+    ],
+    "peak_rating_pct": null,
+    "awards": [
+      "백상예술대상 방송부문 남자최우수연기상 (주지훈, 2025)",
+      "청룡시리즈어워즈 최우수작품상·남우주연상 (2025)"
+    ],
+    "records": [
+      "넷플릭스 글로벌 비영어권 TV 1위",
+      "2025년 상반기 최고 화제 메디컬 사이다 히트작"
+    ],
+    "summary_ko": "전장을 누비던 천재 외상외과 전문의 백강혁이 유명무실한 대학병원 중증외상팀에 부임해 팀원들과 환자를 살려내는 통쾌한 메디컬 히어로물.",
+    "summary_en": "A brilliant trauma surgeon honed in war zones takes over a struggling university trauma center, turning underdogs into life-saving heroes.",
+    "famous_line": {
+      "ko": "닥쳐! 환자부터 살리고 얘기해!",
+      "romanized": "Dakchyeo! Hwanjabuteo salligo yaegihae!",
+      "en": "Shut up and save the patient first!"
+    },
+    "related_slugs": [
+      "hospital-playlist-2020",
+      "kingdom-2019",
+      "extraordinary-attorney-woo-2022"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "SMJZzSwou5k",
+        "title": "주지훈, 추영우, 하영과 예고편 함께 보기📺 | 예고편 리액션 | 중증외상센터 | 넷플릭스",
+        "channel": "Netflix Korea 넷플릭스 코리아",
+        "official": true
+      },
+      "ost": {
+        "id": "OF1T3VpgP3Y",
+        "title": "The Trauma Code: Heroes on Call 《중증외상센터 外傷重症中心》 OST Trailer Music 【English Lyrics】 Netflix 넷플릭스 가사",
+        "channel": "Starlight Music",
+        "official": false
+      }
+    }
   }
 ]

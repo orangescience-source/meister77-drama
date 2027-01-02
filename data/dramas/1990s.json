@@ -564,5 +564,223 @@
       "역대 사극 최고 시청률 64.8%",
       "아시아·중동권 한류 사극 열풍"
     ]
+  },
+  {
+    "slug": "eyes-of-dawn-1991",
+    "titles": {
+      "ko": "여명의 눈동자",
+      "en": "Eyes of Dawn",
+      "ja": "黎明の瞳",
+      "zh": "黎明的眼睛",
+      "es": "Eyes of Dawn",
+      "ar": "Eyes of Dawn",
+      "de": "Eyes of Dawn",
+      "pt": "Eyes of Dawn",
+      "id": "Eyes of Dawn",
+      "hi": "भोर की आँखें"
+    },
+    "era": "1990s",
+    "year": 1991,
+    "end_year": 1992,
+    "network": [
+      "mbc"
+    ],
+    "global_ott": [
+      "wavve",
+      "youtube_free"
+    ],
+    "format": "mid_epic",
+    "episodes": 36,
+    "avg_runtime_min": 60,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "sageuk",
+      "secondary": [
+        "romance",
+        "revenge_action"
+      ],
+      "subgenres": [
+        "modern_history",
+        "melodrama"
+      ]
+    },
+    "tropes": [
+      "forbidden_love",
+      "love_triangle",
+      "north_south_korea",
+      "second_chance"
+    ],
+    "moods": [
+      "deep_resonance",
+      "tearjerker"
+    ],
+    "ending_type": "sad",
+    "starter_pick": false,
+    "creators": {
+      "writers": [
+        "송지나"
+      ],
+      "directors": [
+        "김종학"
+      ],
+      "studios": [
+        "MBC"
+      ],
+      "cast": [
+        "채시라",
+        "박상원",
+        "최재성"
+      ],
+      "source": "novel"
+    },
+    "prestige_tags": [
+      "baeksang_winner",
+      "rating_50plus",
+      "hall_of_fame"
+    ],
+    "peak_rating_pct": 58.4,
+    "awards": [
+      "백상예술대상 TV부문 대상 (1992)",
+      "백상예술대상 작품상·남녀최우수연기상 (1992)",
+      "한국방송대상 최우수작품상"
+    ],
+    "records": [
+      "최고 시청률 58.4% 국민드라마",
+      "한국 근현대사 대작 드라마의 시초"
+    ],
+    "summary_ko": "일제강점기부터 해방과 한국전쟁까지 격동의 근현대사를 온몸으로 관통한 세 청춘의 비극적 사랑과 생존을 그린 한국 드라마사의 기념비적 대작.",
+    "summary_en": "Spanning Japanese colonial rule through the Korean War, three intertwined lives endure tragedy, separation, and history in a landmark 1991 epic.",
+    "famous_line": {
+      "ko": "여옥아, 살아만 있어 다오.",
+      "romanized": "Yeook-a, saraman isseo dao.",
+      "en": "Yeo-ok, just stay alive."
+    },
+    "related_slugs": [
+      "sandglass-1995",
+      "mr-sunshine-2018",
+      "my-dearest-2023"
+    ],
+    "youtube": {
+      "ost": {
+        "id": "W7IV9jvrS2A",
+        "title": "여명의 눈동자 OST [1991]",
+        "channel": "후니뮤직창고",
+        "official": false
+      },
+      "primary": {
+        "id": "f9g6144iWQU",
+        "title": "해피타임 - Happy Time, Fresh Theater #04, 색다른 극장 20130922",
+        "channel": "MBCentertainment",
+        "official": true
+      }
+    }
+  },
+  {
+    "slug": "jealousy-1992",
+    "titles": {
+      "ko": "질투",
+      "en": "Jealousy",
+      "ja": "嫉妬",
+      "zh": "嫉妒",
+      "es": "Jealousy",
+      "ar": "الغيرة",
+      "de": "Jealousy",
+      "pt": "Jealousy",
+      "id": "Jealousy",
+      "hi": "जेलसी"
+    },
+    "era": "1990s",
+    "year": 1992,
+    "end_year": 1992,
+    "network": [
+      "mbc"
+    ],
+    "global_ott": [
+      "wavve",
+      "youtube_free"
+    ],
+    "format": "miniseries",
+    "episodes": 16,
+    "avg_runtime_min": 55,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "romance",
+      "secondary": [
+        "youth"
+      ],
+      "subgenres": [
+        "romcom",
+        "retro_first_love"
+      ]
+    },
+    "tropes": [
+      "childhood_friends",
+      "enemies_to_lovers",
+      "unrequited_love"
+    ],
+    "moods": [
+      "heart_flutter",
+      "laugh_out_loud"
+    ],
+    "ending_type": "happy",
+    "starter_pick": false,
+    "creators": {
+      "writers": [
+        "최연지"
+      ],
+      "directors": [
+        "이승렬"
+      ],
+      "studios": [
+        "MBC"
+      ],
+      "cast": [
+        "최수종",
+        "최진실",
+        "이응경"
+      ],
+      "source": "original"
+    },
+    "prestige_tags": [
+      "rating_50plus",
+      "hall_of_fame"
+    ],
+    "peak_rating_pct": 56.1,
+    "awards": [
+      "MBC 연기대상 최우수연기상 (최수종, 1992)"
+    ],
+    "records": [
+      "최고 시청률 56.1% 기록",
+      "한국 '트렌디 드라마' 시대를 연 첫 작품",
+      "중국 한류 드라마 초기 수출작"
+    ],
+    "summary_ko": "오랜 친구였던 영호와 하경이 일과 사랑 속에서 서로를 향한 질투를 계기로 사랑을 깨닫는 90년대 한국 트렌디 로맨스의 효시.",
+    "summary_en": "Longtime friends Young-ho and Ha-kyung discover romance through jealousy in the 1992 hit that pioneered Korea's modern trendy drama.",
+    "famous_line": {
+      "ko": "너, 나 좋아하지?",
+      "romanized": "Neo, na joahaji?",
+      "en": "You like me, don't you?"
+    },
+    "related_slugs": [
+      "star-in-my-heart-1997",
+      "first-love-1996",
+      "reply-1997-2012"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "I4DF0zYIyZM",
+        "title": "Happy Time, Masterpiece Theater #09, 명작극장 20070812",
+        "channel": "MBCentertainment",
+        "official": true
+      },
+      "ost": {
+        "id": "U5MMCMCcFbk",
+        "title": "[Official Audio] 유승범 - 질투",
+        "channel": "RIAK OFFICIAL",
+        "official": false
+      }
+    }
   }
 ]

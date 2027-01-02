@@ -85,8 +85,16 @@ def main():
         },
     )
     print("Wikidata 한국 드라마 전수 조회 중...", flush=True)
-    with urllib.request.urlopen(req, timeout=45) as resp:
-        raw = json.loads(resp.read().decode("utf-8"))
+    raw = None
+    for attempt in range(1, 4):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as resp:
+                raw = json.loads(resp.read().decode("utf-8"))
+            break
+        except Exception as exc:
+            print(f"  재시도 ({attempt}/3): {exc}", flush=True)
+            if attempt == 3:
+                raise
 
     curated_map = load_curated_titles()
     by_qid = {}

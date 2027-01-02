@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""등록된 모든 드라마의 유튜브 대표 영상 oEmbed 생존·임베드 가능 여부 정기 점검기."""
+"""등록된 모든 드라마·영화의 유튜브 대표 영상 oEmbed 생존·임베드 가능 여부 정기 점검기."""
 import json
 import sys
 import urllib.request
@@ -8,6 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DRAMAS_DIR = ROOT / "data" / "dramas"
+MOVIES_PATH = ROOT / "data" / "movies.json"
 
 
 def check_oembed(vid: str) -> bool:
@@ -29,7 +30,16 @@ def main():
             for slot in ("primary", "ost", "episode1_free", "highlight", "behind"):
                 val = yt.get(slot)
                 if val and val.get("id"):
-                    checks.append((slug, slot, val["id"]))
+                    checks.append((f"drama/{slug}", slot, val["id"]))
+
+    if MOVIES_PATH.exists():
+        for m in json.loads(MOVIES_PATH.read_text(encoding="utf-8")):
+            slug = m["slug"]
+            yt = m.get("youtube", {})
+            for slot in ("primary", "ost"):
+                val = yt.get(slot)
+                if val and val.get("id"):
+                    checks.append((f"movie/{slug}", slot, val["id"]))
 
     failed = []
     with ThreadPoolExecutor(max_workers=8) as ex:
@@ -44,7 +54,7 @@ def main():
         print(f"  [실패] {slug} ({slot}): {vid}")
     if failed:
         sys.exit(1)
-    print("PASS: 모든 유튜브 대표 영상 임베드 정상")
+    print("PASS: 모든 드라마·영화 유튜브 대표 영상 임베드 정상")
 
 
 if __name__ == "__main__":

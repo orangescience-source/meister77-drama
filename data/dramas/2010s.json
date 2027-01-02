@@ -1971,5 +1971,452 @@
       "highlight": null,
       "behind": null
     }
+  },
+  {
+    "slug": "chuno-2010",
+    "titles": {
+      "ko": "추노",
+      "en": "Chuno",
+      "ja": "推奴",
+      "zh": "推奴",
+      "es": "The Slave Hunters",
+      "ar": "صائد العبيد",
+      "de": "The Slave Hunters",
+      "pt": "Chuno",
+      "id": "The Slave Hunters",
+      "hi": "छुनो"
+    },
+    "era": "2010s",
+    "year": 2010,
+    "end_year": 2010,
+    "network": [
+      "kbs2"
+    ],
+    "global_ott": [
+      "wavve",
+      "viki",
+      "youtube_free"
+    ],
+    "format": "mid_epic",
+    "episodes": 24,
+    "avg_runtime_min": 65,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "sageuk",
+      "secondary": [
+        "revenge_action",
+        "romance"
+      ],
+      "subgenres": [
+        "fusion_sageuk",
+        "noir_crime"
+      ]
+    },
+    "tropes": [
+      "class_divide",
+      "second_chance",
+      "bromance",
+      "mastermind_revenge"
+    ],
+    "moods": [
+      "edge_of_seat",
+      "deep_resonance"
+    ],
+    "ending_type": "sad",
+    "starter_pick": true,
+    "creators": {
+      "writers": [
+        "천성일"
+      ],
+      "directors": [
+        "곽정환"
+      ],
+      "studios": [
+        "초록뱀미디어"
+      ],
+      "cast": [
+        "장혁",
+        "이다해",
+        "오지호",
+        "성동일"
+      ],
+      "source": "original"
+    },
+    "prestige_tags": [
+      "baeksang_winner",
+      "rating_30plus",
+      "hall_of_fame"
+    ],
+    "peak_rating_pct": 35.9,
+    "awards": [
+      "백상예술대상 TV부문 극본상 (2010)",
+      "KBS 연기대상 대상 (장혁, 2010)",
+      "서울드라마어워즈 한류드라마 대상"
+    ],
+    "records": [
+      "최고 시청률 35.9%",
+      "레드원 4K 카메라 도입으로 한국 사극 영상미 혁명"
+    ],
+    "summary_ko": "양반에서 추노꾼으로 전락한 대길이 도망 노비 송태하와 옛 연인 언년을 쫓으며 신분 사회의 비극을 정면으로 그린 퓨전 액션 사극.",
+    "summary_en": "A fallen nobleman turned slave hunter chases a fugitive general and his lost love across Joseon in a visually groundbreaking action sageuk.",
+    "famous_line": {
+      "ko": "언년아...",
+      "romanized": "Eonnyeon-a...",
+      "en": "Eon-nyeon..."
+    },
+    "related_slugs": [
+      "kingdom-2019",
+      "my-dearest-2023",
+      "mr-sunshine-2018"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "8ZB19UwxX_Q",
+        "title": "[꿀드] [추노 모음ZIp] 한 여자를 향한 두 남자의 치열한 대결 ♨장혁-오지호 모음집! 20200304 ㅣ KBS방송",
+        "channel": "KBS Drama Classic",
+        "official": true
+      },
+      "ost": {
+        "id": "XJZUVFIbEpY",
+        "title": "임재범 - 낙인 [추노 OST] [가사/Lyrics]",
+        "channel": "웅키",
+        "official": false
+      }
+    }
+  },
+  {
+    "slug": "moon-embracing-the-sun-2012",
+    "titles": {
+      "ko": "해를 품은 달",
+      "en": "Moon Embracing the Sun",
+      "ja": "太陽を抱いた月",
+      "zh": "拥抱太阳的月亮",
+      "es": "The Moon Embracing The Sun",
+      "ar": "القمر الذي يحتضن الشمس",
+      "de": "The Moon That Embraces the Sun",
+      "pt": "Moon Embracing the Sun",
+      "id": "The Moon That Embraces the Sun",
+      "hi": "मून एम्ब्रेसिंग द सन"
+    },
+    "era": "2010s",
+    "year": 2012,
+    "end_year": 2012,
+    "network": [
+      "mbc"
+    ],
+    "global_ott": [
+      "netflix",
+      "wavve",
+      "viki"
+    ],
+    "format": "miniseries",
+    "episodes": 20,
+    "avg_runtime_min": 65,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "sageuk",
+      "secondary": [
+        "romance",
+        "fantasy"
+      ],
+      "subgenres": [
+        "romance_sageuk",
+        "fantasy_sageuk"
+      ]
+    },
+    "tropes": [
+      "amnesia",
+      "forbidden_love",
+      "palace_intrigue",
+      "second_chance"
+    ],
+    "moods": [
+      "heart_flutter",
+      "tearjerker"
+    ],
+    "ending_type": "happy",
+    "starter_pick": true,
+    "creators": {
+      "writers": [
+        "진수완"
+      ],
+      "directors": [
+        "김도훈",
+        "이성준"
+      ],
+      "studios": [
+        "팬엔터테인먼트"
+      ],
+      "cast": [
+        "김수현",
+        "한가인",
+        "정일우",
+        "김유정"
+      ],
+      "source": "novel"
+    },
+    "prestige_tags": [
+      "baeksang_winner",
+      "rating_30plus",
+      "hall_of_fame"
+    ],
+    "peak_rating_pct": 42.2,
+    "awards": [
+      "백상예술대상 TV부문 작품상·남자최우수연기상 (김수현, 2012)",
+      "MBC 연기대상 올해의 드라마상"
+    ],
+    "records": [
+      "최고 시청률 42.2% 국민 로맨스 사극",
+      "아역(여진구·김유정) 신드롬"
+    ],
+    "summary_ko": "기억을 잃고 무녀가 된 세자빈 연우와 그녀를 잊지 못한 조선의 왕 이훤의 애절한 궁중 판타지 로맨스.",
+    "summary_en": "A Joseon king uncovers a dark palace conspiracy when he meets a shaman who looks exactly like his late first love.",
+    "famous_line": {
+      "ko": "잊어달라 하였느냐. 잊어주길 바라느냐.",
+      "romanized": "Ijeodalla hayeonneunya.",
+      "en": "Did you ask me to forget you?"
+    },
+    "related_slugs": [
+      "moon-lovers-2016",
+      "goblin-2016",
+      "my-love-from-the-star-2013"
+    ],
+    "youtube": {
+      "ost": {
+        "id": "E4asvdt9B5E",
+        "title": "린(LYn) - 시간을 거슬러 [해를 품은 달 OST] [가사/Lyrics]",
+        "channel": "웅키",
+        "official": false
+      },
+      "primary": {
+        "id": "k4-p7VMTu2w",
+        "title": "♡세젤잘 김수현이 밝히는 8년 전 세자빈 사망 사건의 전말...!ㅣ해를 품은 달 [중]ㅣ오드리:오늘의 드라마 리뷰",
+        "channel": "MBCdrama",
+        "official": true
+      }
+    }
+  },
+  {
+    "slug": "reply-1997-2012",
+    "titles": {
+      "ko": "응답하라 1997",
+      "en": "Reply 1997",
+      "ja": "応答せよ1997",
+      "zh": "请回答1997",
+      "es": "Reply 1997",
+      "ar": "أجبني 1997",
+      "de": "Reply 1997",
+      "pt": "Reply 1997",
+      "id": "Reply 1997",
+      "hi": "रिप्लाई १९९७"
+    },
+    "era": "2010s",
+    "year": 2012,
+    "end_year": 2012,
+    "network": [
+      "tvn"
+    ],
+    "global_ott": [
+      "netflix",
+      "tving"
+    ],
+    "format": "miniseries",
+    "episodes": 16,
+    "avg_runtime_min": 55,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "youth",
+      "secondary": [
+        "romance",
+        "comedy"
+      ],
+      "subgenres": [
+        "retro_first_love",
+        "high_school"
+      ]
+    },
+    "tropes": [
+      "childhood_friends",
+      "nostalgia_retro",
+      "unrequited_love",
+      "whodunit_mystery"
+    ],
+    "moods": [
+      "laugh_out_loud",
+      "heart_flutter"
+    ],
+    "ending_type": "happy",
+    "starter_pick": true,
+    "creators": {
+      "writers": [
+        "이우정"
+      ],
+      "directors": [
+        "신원호"
+      ],
+      "studios": [
+        "CJ ENM"
+      ],
+      "cast": [
+        "정은지",
+        "서인국",
+        "신소율",
+        "호야"
+      ],
+      "source": "original"
+    },
+    "prestige_tags": [
+      "baeksang_winner",
+      "hall_of_fame"
+    ],
+    "peak_rating_pct": 7.5,
+    "awards": [
+      "백상예술대상 TV부문 여자신인연기상 (정은지, 2013)",
+      "코리아드라마어워즈 베스트커플상"
+    ],
+    "records": [
+      "케이블 드라마 최초 지상파 동시간대 1위",
+      "'응답하라' 레트로 시리즈 및 신원호·이우정 콤비의 시작"
+    ],
+    "summary_ko": "1997년 부산을 배경으로 H.O.T.에 열광하던 여고생 시원와 소꿉친구들의 풋풋한 첫사랑과 '남편 찾기'를 그린 레트로 청춘 드라마.",
+    "summary_en": "Set in 1997 Busan at the height of first-gen K-pop fandom, six high school friends reunite in 2012 as one couple prepares to wed.",
+    "famous_line": {
+      "ko": "만나지 마까?",
+      "romanized": "Mannaji makka?",
+      "en": "Should we not meet?"
+    },
+    "related_slugs": [
+      "reply-1988-2015",
+      "hospital-playlist-2020",
+      "twenty-five-twenty-one-2022"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "1PtdPVIQWi8",
+        "title": "[#BestofReply] (ENG/SPA/IND) Seo In Guk&Jung Eun Ji Inbetween Friendship and Love ♥ | #Diggle",
+        "channel": "tvN D ENT",
+        "official": true
+      },
+      "ost": {
+        "id": "3Jb_K-8fDLA",
+        "title": "서인국, 정은지 - All For You [응답하라 1997 OST] [가사/Lyrics]",
+        "channel": "웅키",
+        "official": false
+      }
+    }
+  },
+  {
+    "slug": "its-okay-thats-love-2014",
+    "titles": {
+      "ko": "괜찮아, 사랑이야",
+      "en": "It's Okay, That's Love",
+      "ja": "大丈夫、愛だ",
+      "zh": "没关系，是爱情啊",
+      "es": "It's Okay, That's Love",
+      "ar": "لا بأس، هذا هو الحب",
+      "de": "It’s Okay, That’s Love",
+      "pt": "It's Okay, That's Love",
+      "id": "It's Okay, That's Love",
+      "hi": "It's Okay, That's Love"
+    },
+    "era": "2010s",
+    "year": 2014,
+    "end_year": 2014,
+    "network": [
+      "sbs"
+    ],
+    "global_ott": [
+      "netflix",
+      "wavve",
+      "viki"
+    ],
+    "format": "miniseries",
+    "episodes": 16,
+    "avg_runtime_min": 65,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "romance",
+      "secondary": [
+        "human"
+      ],
+      "subgenres": [
+        "melodrama",
+        "slice_of_life"
+      ]
+    },
+    "tropes": [
+      "cohabitation",
+      "grief_healing",
+      "enemies_to_lovers",
+      "twist_ending"
+    ],
+    "moods": [
+      "warm_healing",
+      "deep_resonance"
+    ],
+    "ending_type": "happy",
+    "starter_pick": true,
+    "creators": {
+      "writers": [
+        "노희경"
+      ],
+      "directors": [
+        "김규태"
+      ],
+      "studios": [
+        "지티엔터테인먼트",
+        "CJ ENM"
+      ],
+      "cast": [
+        "조인성",
+        "공효진",
+        "성동일",
+        "이광수",
+        "도경수"
+      ],
+      "source": "original"
+    },
+    "prestige_tags": [
+      "baeksang_winner",
+      "hall_of_fame"
+    ],
+    "peak_rating_pct": 12.9,
+    "awards": [
+      "백상예술대상 TV부문 남자신인상 노미네이트 · 에이판 스타 어워즈 대상 (조인성, 2014)"
+    ],
+    "records": [
+      "정신건강의학과와 마음의 상처를 따뜻하게 다룬 K-힐링 명작",
+      "오키나와 로케이션 화제"
+    ],
+    "summary_ko": "완벽해 보이지만 깊은 마음의 병을 숨긴 추리소설가 재열과 겉은 시크하지만 상처를 품은 정신과 의사 해수가 서로를 치유하는 힐링 로맨스.",
+    "summary_en": "A charismatic mystery novelist with hidden trauma and a sharp psychiatrist living in a shared house help each other heal.",
+    "famous_line": {
+      "ko": "굿나잇, 장재열.",
+      "romanized": "Goodnight, Jang Jae-yeol.",
+      "en": "Goodnight, Jang Jae-yeol."
+    },
+    "related_slugs": [
+      "my-mister-2018",
+      "my-liberation-notes-2022",
+      "hometown-cha-cha-cha-2021"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "m60YxpkeEHU",
+        "title": "조인성, 공효진 주연 '괜찮아 사랑이야' 《띵작테레비 / 드라마 다시보기 / 스브스캐치》",
+        "channel": "SBS Catch",
+        "official": true
+      },
+      "ost": {
+        "id": "3leaMouL7KI",
+        "title": "첸(CHEN) - 최고의 행운 [괜찮아 사랑이야 OST] [가사/Lyrics]",
+        "channel": "웅키",
+        "official": false
+      }
+    }
   }
 ]

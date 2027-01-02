@@ -94,7 +94,13 @@ window.KDRAMA_DICT = {
       descForest: '60년 시대 흐름·장르 생태계·거장 계보 한눈에', descCatalog: '시대·장르·트로프·감정 톤 8축 교차 검색', descArchive: '1960년대~최신작 전수 데이터 & 외부 위키·유튜브', descEras: '90년대부터 2020년대까지 연대별 대표작 흐름',
       descRankings: '이번 주 글로벌 10개국 넷플릭스 공식 TV 순위', descCreators: '작가·감독·제작사·배우별 모든 참여작 모아보기', descTheater: '공식 예고편 & 대표 OST 연속 감상 시어터',
       descCourses: '입문자·힐링·스릴러·사극 테마별 정주행 로드맵', descGlossary: '재벌·사극·막장 등 K-드라마 핵심 문화 용어 해설', descMe: 'OTT 구독 관리·감상 노트·미션·노션 CSV 내보내기',
-      secGlossaryPreview: '📖 K-드라마 핵심 문화 용어 미리보기', kpiYoutube: '공식 유튜브 대표 영상 · OST'
+      secGlossaryPreview: '📖 K-드라마 핵심 문화 용어 미리보기', kpiYoutube: '공식 유튜브 대표 영상 · OST',
+      navMovies: '한국 영화', descMovies: '천만 영화·칸/오스카 수상작·전수 영화 아카이브',
+      moviesTitle: '🎬 한국 영화 (K-FILM) 아카이브', moviesSub: '아카데미·칸 영화제 수상작부터 대한민국 역대 천만 영화까지, 공식 예고편과 전수 DB를 한곳에서.',
+      moviesSearchPh: '영화 제목·감독·배우·제작사 검색 (예: 기생충, 봉준호, 마동석)', moviesMillionOnly: '🔥 천만 영화만 보기', moviesAwardOnly: '🏆 국제영화제 수상작만',
+      moviesArchiveTitle: '🗄️ 한국 영화 전수 아카이브 (Wikidata)', moviesArchiveSub: '고전부터 최신작까지 한국 영화 전체 목록을 검색하고 유튜브·위키로 바로 이동하세요.',
+      secMoviesHome: '🎬 한국 영화 대표 명작 미리보기', secMoviesHomeSub: 'K-드라마와 함께 세계를 뒤흔든 한국 영화(K-FILM) 명작 4선을 먼저 만나보세요.',
+      kpiMovies: '한국 영화 정밀 · 전수 아카이브', lblRuntime: '상영 시간', lblAdmissions: '누적 관객', lblDirectorSingle: '감독'
     },
     en: {
       navHome: 'Home', navForest: 'Drama Forest', navCatalog: '8-Axis DB', navArchive: 'All 4,800+', navRankings: 'Rankings', navTheater: 'YT Theater', navCourses: 'Courses', navEras: 'Timeline', navGlossary: 'Glossary', navMe: 'My Notes',
@@ -183,7 +189,13 @@ window.KDRAMA_DICT = {
       descForest: '60-year skyline, genre ecosystem & creator lineages', descCatalog: '8-axis cross-filter by era, trope, mood & OTT', descArchive: 'Complete 1960s–present index with Wiki & YouTube', descEras: 'Chronological timeline of landmark Korean dramas',
       descRankings: 'Weekly official Netflix TV Top 10 across 10 countries', descCreators: 'Browse every drama by writer, director, studio & cast', descTheater: 'Continuous official trailers & iconic OST theater',
       descCourses: 'Themed binge roadmaps for starters, healing & thrillers', descGlossary: 'Essential K-Drama cultural terms explained clearly', descMe: 'OTT tracker, private journal, missions & Notion CSV',
-      secGlossaryPreview: '📖 Essential K-Drama Terms Preview', kpiYoutube: 'Official YouTube Trailers & OSTs'
+      secGlossaryPreview: '📖 Essential K-Drama Terms Preview', kpiYoutube: 'Official YouTube Trailers & OSTs',
+      navMovies: 'K-Movies', descMovies: '10M+ Box Office hits, Cannes/Oscar winners & full film archive',
+      moviesTitle: '🎬 Korean Cinema (K-FILM) Archive', moviesSub: 'From Oscar & Cannes winners to Korea\'s biggest box-office hits with official trailers and complete archive.',
+      moviesSearchPh: 'Search movie title, director, cast, studio (e.g. Parasite, Bong Joon-ho)', moviesMillionOnly: '🔥 10M+ Admissions Only', moviesAwardOnly: '🏆 Festival Winners Only',
+      moviesArchiveTitle: '🗄️ Complete Korean Film Archive (Wikidata)', moviesArchiveSub: 'Search Korean films from classics to latest releases with instant YouTube & Wiki links.',
+      secMoviesHome: '🎬 Featured Korean Cinema (K-FILM)', secMoviesHomeSub: 'Explore 4 landmark Korean films alongside our K-Drama collection.',
+      kpiMovies: 'K-Film Curated & Full Archive', lblRuntime: 'Runtime', lblAdmissions: 'Admissions', lblDirectorSingle: 'Director'
     },
     ja: {
       navHome: 'ホーム', navForest: 'ドラマの森', navCatalog: '8軸図鑑', navArchive: '全4,800作+', navRankings: '世界順位', navTheater: 'YTシアター', navCourses: 'おすすめコース', navEras: '年代史', navGlossary: '用語辞典', navMe: 'マイノート',
@@ -272,7 +284,13 @@ window.KDRAMA_DICT = {
       descForest: '60年の時代推移・ジャンル生態系・巨匠系譜を一望', descCatalog: '時代・ジャンル・感情トーンなど8軸クロス検索', descArchive: '1960年代〜最新作の網羅データと公式映像', descEras: '90年代から2020年代までの年代別名作ガイド',
       descRankings: '今週の世界10カ国Netflix公式テレビランキング', descCreators: '脚本家・監督・制作会社・俳優別の全参加作品', descTheater: '公式予告編と代表OSTを連続再生できるシアター',
       descCourses: '入門・ヒーリング・サスペンスなどテーマ別完走コース', descGlossary: '財閥・時代劇・マクチャンなど韓国ドラマ文化用語集', descMe: 'OTT管理・感想ノート・ミッション・Notion CSV出力',
-      secGlossaryPreview: '📖 韓国ドラマ必須文化用語プレビュー', kpiYoutube: '公式YouTube予告編・OST'
+      secGlossaryPreview: '📖 韓国ドラマ必須文化用語プレビュー', kpiYoutube: '公式YouTube予告編・OST',
+      navMovies: '韓国映画', descMovies: '1,000万人動員作・カンヌ/アカデミー賞受賞作・全映画アーカイブ',
+      moviesTitle: '🎬 韓国映画 (K-FILM) アーカイブ', moviesSub: 'アカデミー賞・カンヌ受賞作から韓国歴代大ヒット映画まで、公式予告編と全数DBを一挙収録。',
+      moviesSearchPh: '映画タイトル・監督・俳優・制作会社で検索', moviesMillionOnly: '🔥 1,000万人突破作のみ', moviesAwardOnly: '🏆 国際映画祭受賞作のみ',
+      moviesArchiveTitle: '🗄️ 韓国映画全数アーカイブ (Wikidata)', moviesArchiveSub: '古典から最新作まで韓国映画全体を検索し、YouTube・Wikiへすぐ移動できます。',
+      secMoviesHome: '🎬 韓国映画 代表名作プレビュー', secMoviesHomeSub: 'K-ドラマと共に世界を魅了した韓国映画4選をチェック。',
+      kpiMovies: '韓国映画 精密・全数アーカイブ', lblRuntime: '上映時間', lblAdmissions: '観客動員数', lblDirectorSingle: '監督'
     },
     es: {
       navHome: 'Inicio', navForest: 'Bosque K-Drama', navCatalog: 'Catálogo', navArchive: 'Archivo 4800+', navRankings: 'Rankings', navTheater: 'Cine YT', navCourses: 'Rutas', navEras: 'Historia', navGlossary: 'Glosario', navMe: 'Mis Notas',
@@ -357,7 +375,13 @@ window.KDRAMA_DICT = {
       descForest: 'Panorama de 60 años, géneros y linajes de autores', descCatalog: 'Filtro de 8 ejes por época, tropo, tono y plataforma', descArchive: 'Índice completo desde los años 60 hasta hoy', descEras: 'Cronología de obras clave por cada década',
       descRankings: 'Top 10 oficial semanal de Netflix en 10 países', descCreators: 'Obras agrupadas por guionista, director, estudio y reparto', descTheater: 'Cine continuo de tráileres oficiales y OST',
       descCourses: 'Rutas temáticas para principiantes, romance y suspenso', descGlossary: 'Términos culturales esenciales del K-Drama explicados', descMe: 'Control de OTT, diario personal, misiones y CSV Notion',
-      secGlossaryPreview: '📖 Vista previa de términos culturales K-Drama', kpiYoutube: 'Tráileres y OST Oficiales en YouTube'
+      secGlossaryPreview: '📖 Vista previa de términos culturales K-Drama', kpiYoutube: 'Tráileres y OST Oficiales en YouTube',
+      navMovies: 'Cine Coreano', descMovies: 'Éxitos de taquilla, premios Cannes/Oscar y archivo completo',
+      moviesTitle: '🎬 Archivo de Cine Coreano (K-FILM)', moviesSub: 'Desde ganadores del Oscar y Cannes hasta los mayores éxitos de taquilla con tráileres oficiales.',
+      moviesSearchPh: 'Buscar película, director, reparto o estudio', moviesMillionOnly: '🔥 Solo +10M espectadores', moviesAwardOnly: '🏆 Premios internacionales',
+      moviesArchiveTitle: '🗄️ Archivo Completo de Cine Coreano (Wikidata)', moviesArchiveSub: 'Busca películas coreanas desde clásicos hasta estrenos recientes.',
+      secMoviesHome: '🎬 Obras Maestras del Cine Coreano', secMoviesHomeSub: 'Descubre 4 películas coreanas emblemáticas junto a los K-Dramas.',
+      kpiMovies: 'Cine Coreano Curado y Archivo', lblRuntime: 'Duración', lblAdmissions: 'Espectadores', lblDirectorSingle: 'Director'
     },
     ar: {
       navHome: 'الرئيسية', navForest: 'غابة الدراما', navCatalog: 'الدليل', navArchive: 'الأرشيف 4800+', navRankings: 'التصنيف', navTheater: 'مسرح يوتيوب', navCourses: 'قوائم', navEras: 'التسلسل', navGlossary: 'المصطلحات', navMe: 'مذكراتي',
@@ -442,7 +466,13 @@ window.KDRAMA_DICT = {
       descForest: 'خريطة 60 عاماً من الدراما الكورية وتطور أنواعها', descCatalog: 'تصفية بـ 8 محاور حسب الحقبة والمزاج والمنصة', descArchive: 'سجل شامل منذ الستينيات حتى أحدث الإصدارات', descEras: 'الجدول الزمني لأبرز الأعمال عبر العقود',
       descRankings: 'أفضل 10 أعمال رسمياً على نتفليكس في 10 دول', descCreators: 'تصفح الأعمال حسب الكاتب والمخرج والشركة والممثلين', descTheater: 'مسرح مستمر للإعلانات الرسمية والموسيقى التصويرية',
       descCourses: 'مسارات مشاهدة منظمة للمبتدئين والرومانسية والإثارة', descGlossary: 'شرح مبسط لأهم المصطلحات الثقافية للدراما الكورية', descMe: 'إدارة اشتراكات OTT ومفكرتي والمهام وتصدير Notion',
-      secGlossaryPreview: '📖 معاينة مصطلحات الدراما الكورية', kpiYoutube: 'مقاطع يوتيوب وموسيقى رسمية'
+      secGlossaryPreview: '📖 معاينة مصطلحات الدراما الكورية', kpiYoutube: 'مقاطع يوتيوب وموسيقى رسمية',
+      navMovies: 'أفلام كورية', descMovies: 'أعمال الأوسكار وكان وشباك التذاكر والأرشيف الكامل',
+      moviesTitle: '🎬 أرشيف السينما الكورية (K-FILM)', moviesSub: 'من الفائزين بالأوسكار وكان إلى أنجح أفلام شباك التذاكر مع الإعلانات الرسمية.',
+      moviesSearchPh: 'ابحث عن عنوان الفيلم أو المخرج أو الممثل', moviesMillionOnly: '🔥 أكثر من 10 ملايين مشاهد', moviesAwardOnly: '🏆 جوائز المهرجانات فقط',
+      moviesArchiveTitle: '🗄️ الأرشيف الكامل للسينما الكورية (Wikidata)', moviesArchiveSub: 'ابحث في جميع الأفلام الكورية من الكلاسيكيات حتى أحدث الإصدارات.',
+      secMoviesHome: '🎬 روائع السينما الكورية (K-FILM)', secMoviesHomeSub: 'تعرّف على 4 أفلام كورية خالدة بجانب مكتبة الدراما.',
+      kpiMovies: 'أرشيف السينما الكورية الشامل', lblRuntime: 'المدة', lblAdmissions: 'الحضور', lblDirectorSingle: 'المخرج'
     },
     de: {
       navHome: 'Start', navForest: 'Drama-Wald', navCatalog: 'Katalog', navArchive: 'Archiv 4800+', navRankings: 'Charts', navTheater: 'YT-Kino', navCourses: 'Kurse', navEras: 'Epochen', navGlossary: 'Glossar', navMe: 'Notizen',
@@ -525,7 +555,13 @@ window.KDRAMA_DICT = {
       descForest: '60 Jahre K-Drama-Geschichte, Genres und Autorenlinien', descCatalog: '8-Achsen-Filter nach Ära, Trope, Stimmung & OTT', descArchive: 'Vollindex von den 1960ern bis zu aktuellen Hits', descEras: 'Chronik der wichtigsten Serien pro Jahrzehnt',
       descRankings: 'Wöchentliche offizielle Netflix-Top-10 aus 10 Ländern', descCreators: 'Alle Werke nach Autor, Regie, Studio & Cast sortiert', descTheater: 'Durchlaufendes Kino für offizielle Trailer & OSTs',
       descCourses: 'Themenrouten für Einsteiger, Heilung & Thriller', descGlossary: 'Wichtige K-Drama-Kulturbegriffe verständlich erklärt', descMe: 'OTT-Abos, Tagebuch, Missionen & Notion-CSV-Export',
-      secGlossaryPreview: '📖 Vorschau: Wichtige K-Drama-Begriffe', kpiYoutube: 'Offizielle YouTube-Trailer & OSTs'
+      secGlossaryPreview: '📖 Vorschau: Wichtige K-Drama-Begriffe', kpiYoutube: 'Offizielle YouTube-Trailer & OSTs',
+      navMovies: 'K-Filme', descMovies: '10-Mio.-Hits, Cannes/Oscar-Sieger & Filmarchiv',
+      moviesTitle: '🎬 Koreanisches Kino (K-FILM) Archiv', moviesSub: 'Von Oscar- und Cannes-Gewinnern bis zu Koreas größten Kinohits mit offiziellen Trailern.',
+      moviesSearchPh: 'Film, Regie, Cast oder Studio suchen', moviesMillionOnly: '🔥 Nur 10 Mio.+ Besucher', moviesAwardOnly: '🏆 Nur Festival-Preisträger',
+      moviesArchiveTitle: '🗄️ Vollständiges K-Film-Archiv (Wikidata)', moviesArchiveSub: 'Durchsuche koreanische Filme von Klassikern bis heute.',
+      secMoviesHome: '🎬 Highlights des Koreanischen Kinos', secMoviesHomeSub: 'Entdecke 4 Meisterwerke des K-Films neben unseren K-Dramas.',
+      kpiMovies: 'K-Film Kuratiert & Vollarchiv', lblRuntime: 'Laufzeit', lblAdmissions: 'Besucher', lblDirectorSingle: 'Regie'
     },
     pt: {
       navHome: 'Início', navForest: 'Floresta K-Drama', navCatalog: 'Catálogo', navArchive: 'Arquivo 4800+', navRankings: 'Rankings', navTheater: 'Cine YT', navCourses: 'Rotas', navEras: 'Eras', navGlossary: 'Glossário', navMe: 'Minhas Notas',
@@ -608,7 +644,13 @@ window.KDRAMA_DICT = {
       descForest: 'Panorama de 60 anos, ecossistema de gêneros e autores', descCatalog: 'Filtro de 8 eixos por era, tropo, clima e streaming', descArchive: 'Catálogo completo dos anos 1960 até os lançamentos', descEras: 'Linha do tempo das obras marcantes por década',
       descRankings: 'Top 10 oficial semanal da Netflix em 10 países', descCreators: 'Obras por roteirista, diretor, estúdio e elenco', descTheater: 'Cinema contínuo com trailers oficiais e OSTs',
       descCourses: 'Roteiros temáticos para iniciantes, cura e suspense', descGlossary: 'Termos culturais essenciais dos K-Dramas explicados', descMe: 'Gestor de OTT, diário, missões e CSV para Notion',
-      secGlossaryPreview: '📖 Prévia de Termos Culturais K-Drama', kpiYoutube: 'Trailers e OSTs Oficiais no YouTube'
+      secGlossaryPreview: '📖 Prévia de Termos Culturais K-Drama', kpiYoutube: 'Trailers e OSTs Oficiais no YouTube',
+      navMovies: 'Filmes Coreanos', descMovies: 'Sucessos de bilheteria, prêmios Cannes/Oscar e arquivo completo',
+      moviesTitle: '🎬 Arquivo de Cinema Coreano (K-FILM)', moviesSub: 'Dos vencedores do Oscar e Cannes aos maiores recordes de bilheteria com trailers oficiais.',
+      moviesSearchPh: 'Buscar filme, diretor, elenco ou estúdio', moviesMillionOnly: '🔥 Apenas +10M de público', moviesAwardOnly: '🏆 Premiados em festivais',
+      moviesArchiveTitle: '🗄️ Arquivo Completo de Cinema Coreano (Wikidata)', moviesArchiveSub: 'Pesquise filmes coreanos dos clássicos aos lançamentos recentes.',
+      secMoviesHome: '🎬 Clássicos do Cinema Coreano', secMoviesHomeSub: 'Conheça 4 filmes coreanos marcantes ao lado dos K-Dramas.',
+      kpiMovies: 'Cinema Coreano & Arquivo Completo', lblRuntime: 'Duração', lblAdmissions: 'Público', lblDirectorSingle: 'Direção'
     },
     id: {
       navHome: 'Beranda', navForest: 'Hutan Drakor', navCatalog: 'Katalog', navArchive: 'Arsip 4800+', navRankings: 'Peringkat', navTheater: 'Teater YT', navCourses: 'Rute', navEras: 'Linimasa', navGlossary: 'Glosarium', navMe: 'Catatanku',
@@ -691,7 +733,13 @@ window.KDRAMA_DICT = {
       descForest: 'Peta 60 tahun sejarah drakor, genre & silsilah kreator', descCatalog: 'Filter 8 sumbu berdasarkan era, trope, mood & OTT', descArchive: 'Indeks lengkap era 1960-an hingga rilisan terbaru', descEras: 'Kronologi drama legendaris dari dekade ke dekade',
       descRankings: 'Top 10 resmi mingguan Netflix di 10 negara', descCreators: 'Kumpulan karya per penulis, sutradara, studio & aktor', descTheater: 'Teater maraton trailer resmi dan OST ikonik',
       descCourses: 'Rute maraton bertema pemula, healing & thriller', descGlossary: 'Istilah budaya penting K-Drama dijelaskan ringkas', descMe: 'Manajer OTT, jurnal pribadi, misi & ekspor CSV Notion',
-      secGlossaryPreview: '📖 Pratinjau Istilah Budaya K-Drama', kpiYoutube: 'Trailer & OST Resmi YouTube'
+      secGlossaryPreview: '📖 Pratinjau Istilah Budaya K-Drama', kpiYoutube: 'Trailer & OST Resmi YouTube',
+      navMovies: 'Film Korea', descMovies: 'Film box office 10jt+, pemenang Cannes/Oscar & arsip lengkap',
+      moviesTitle: '🎬 Arsip Film Korea (K-FILM)', moviesSub: 'Dari pemenang Oscar & Cannes hingga film terlaris Korea lengkap dengan trailer resmi.',
+      moviesSearchPh: 'Cari judul film, sutradara, pemain, atau studio', moviesMillionOnly: '🔥 Khusus 10 Juta+ Penonton', moviesAwardOnly: '🏆 Pemenang Festival Internasional',
+      moviesArchiveTitle: '🗄️ Arsip Lengkap Film Korea (Wikidata)', moviesArchiveSub: 'Cari film Korea dari era klasik hingga rilisan terbaru.',
+      secMoviesHome: '🎬 Pilihan Film Terbaik Korea (K-FILM)', secMoviesHomeSub: 'Jelajahi 4 film Korea ikonik bersama koleksi K-Drama.',
+      kpiMovies: 'Kurasi & Arsip Lengkap K-Film', lblRuntime: 'Durasi', lblAdmissions: 'Penonton', lblDirectorSingle: 'Sutradara'
     },
     hi: {
       navHome: 'होम', navForest: 'ड्रामा फॉरेस्ट', navCatalog: 'कैटलॉग', navArchive: 'सभी 4800+', navRankings: 'रैंकिंग', navTheater: 'YT थिएटर', navCourses: 'कोर्स', navEras: 'समयरेखा', navGlossary: 'शब्दकोश', navMe: 'मेरे नोट्स',
@@ -774,7 +822,13 @@ window.KDRAMA_DICT = {
       descForest: '60 वर्षों का इतिहास, शैलियाँ और निर्देशक वंश एक साथ', descCatalog: 'युग, ट्रोप, मूड और प्लेटफॉर्म के 8-अक्ष फ़िल्टर', descArchive: '1960 के दशक से नवीनतम शो तक संपूर्ण सूची', descEras: 'दशक के अनुसार प्रमुख क्लासिक और आधुनिक ड्रामा',
       descRankings: '10 देशों में साप्ताहिक आधिकारिक Netflix TV Top 10', descCreators: 'लेखक, निर्देशक, स्टूडियो और कलाकारों के अनुसार संग्रह', descTheater: 'आधिकारिक ट्रेलर और OST का निरंतर वीडियो थिएटर',
       descCourses: 'शुरुआती, हीलिंग और थ्रिलर दर्शकों के लिए रोडमैप', descGlossary: 'K-Drama के प्रमुख सांस्कृतिक शब्दों की सरल व्याख्या', descMe: 'OTT ट्रैकर, निजी डायरी, मिशन और Notion CSV निर्यात',
-      secGlossaryPreview: '📖 K-Drama सांस्कृतिक शब्दावली झलक', kpiYoutube: 'आधिकारिक YouTube ट्रेलर व OST'
+      secGlossaryPreview: '📖 K-Drama सांस्कृतिक शब्दावली झलक', kpiYoutube: 'आधिकारिक YouTube ट्रेलर व OST',
+      navMovies: 'कोरियाई फ़िल्में', descMovies: '10M+ ब्लॉकबस्टर, कान्स/ऑस्कर विजेता और पूर्ण फ़िल्म आर्काइव',
+      moviesTitle: '🎬 कोरियाई सिनेमा (K-FILM) आर्काइव', moviesSub: 'ऑस्कर और कान्स विजेता फ़िल्मों से लेकर सबसे बड़ी ब्लॉकबस्टर तक आधिकारिक ट्रेलर के साथ।',
+      moviesSearchPh: 'फ़िल्म, निर्देशक, कलाकार या स्टूडियो खोजें', moviesMillionOnly: '🔥 केवल 10M+ दर्शक', moviesAwardOnly: '🏆 अंतरराष्ट्रीय पुरस्कार विजेता',
+      moviesArchiveTitle: '🗄️ संपूर्ण कोरियाई फ़िल्म आर्काइव (Wikidata)', moviesArchiveSub: 'क्लासिक से लेकर नवीनतम कोरियाई फ़िल्मों तक तुरंत खोजें।',
+      secMoviesHome: '🎬 प्रमुख कोरियाई फ़िल्में (K-FILM)', secMoviesHomeSub: 'K-Drama के साथ विश्व प्रसिद्ध 4 कोरियाई फ़िल्में देखें।',
+      kpiMovies: 'K-Film क्यूरेटेड व पूर्ण आर्काइव', lblRuntime: 'अवधि', lblAdmissions: 'दर्शक', lblDirectorSingle: 'निर्देशक'
     },
     zh: {
       navHome: '首页', navForest: '韩剧全景森林', navCatalog: '8维百科', navArchive: '全剧4800+', navRankings: '全球榜单', navTheater: '视频剧场', navCourses: '追剧路线', navEras: '年代史', navGlossary: '韩剧词典', navMe: '我的笔记',
@@ -857,7 +911,13 @@ window.KDRAMA_DICT = {
       descForest: '纵览韩剧60年时代脉络、类型生态与名导谱系', descCatalog: '按年代、桥段、情绪氛围与平台进行8维交叉筛选', descArchive: '收录1960年代至今全量剧集与维基/油管入口', descEras: '从90年代到2020年代的分年代代表作时间线',
       descRankings: '本周全球10国 Netflix 官方电视排行榜', descCreators: '按编剧、导演、制作公司与演员聚合全部作品', descTheater: '连续播放官方预告片与经典OST的视频剧场',
       descCourses: '入门必看、治愈、悬疑等主题追剧路线图', descGlossary: '财阀、史剧、狗血等韩剧核心文化词汇浅析', descMe: '流媒体订阅管理、观剧手帐、任务与Notion CSV导出',
-      secGlossaryPreview: '📖 韩剧核心文化词汇预览', kpiYoutube: '官方 YouTube 预告与 OST'
+      secGlossaryPreview: '📖 韩剧核心文化词汇预览', kpiYoutube: '官方 YouTube 预告与 OST',
+      navMovies: '韩国电影', descMovies: '千万观影大片、戛纳/奥斯卡获奖作与全量电影档案',
+      moviesTitle: '🎬 韩国电影 (K-FILM) 档案库', moviesSub: '汇集奥斯卡与戛纳获奖佳作及韩国千万观影票房大片，附带官方预告与全量检索。',
+      moviesSearchPh: '搜索电影片名、导演、演员或制片公司', moviesMillionOnly: '🔥 仅看千万观影大片', moviesAwardOnly: '🏆 仅看国际电影节获奖作',
+      moviesArchiveTitle: '🗄️ 韩国电影全量档案库 (Wikidata)', moviesArchiveSub: '检索从经典老片到最新上映的全部韩国电影，直达油管与维基。',
+      secMoviesHome: '🎬 韩国电影代表佳作预览', secMoviesHomeSub: '在探索韩剧之余，精选4部震撼全球的韩国电影代表作。',
+      kpiMovies: '韩国电影精选与全量档案', lblRuntime: '片长', lblAdmissions: '观影人次', lblDirectorSingle: '导演'
     }
   },
   ERAS: {

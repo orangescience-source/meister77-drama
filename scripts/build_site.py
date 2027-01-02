@@ -32,6 +32,12 @@ def load_data():
     dramas = []
     for p in sorted(DRAMAS_DIR.glob("*.json")):
         dramas.extend(json.loads(p.read_text(encoding="utf-8")))
+    movies_path = DATA_DIR / "movies.json"
+    movies = json.loads(movies_path.read_text(encoding="utf-8")) if movies_path.exists() else []
+    movies_arch_path = DATA_DIR / "movies_archive.json"
+    movies_arch_raw = json.loads(movies_arch_path.read_text(encoding="utf-8")) if movies_arch_path.exists() else {}
+    movies_arch_items = movies_arch_raw.get("items", movies_arch_raw if isinstance(movies_arch_raw, list) else [])
+
     archive_path = DATA_DIR / "archive_all.json"
     archive_raw = json.loads(archive_path.read_text(encoding="utf-8")) if archive_path.exists() else {}
     archive_items = archive_raw.get("items", archive_raw if isinstance(archive_raw, list) else [])
@@ -41,7 +47,8 @@ def load_data():
     creators_set = set()
     yt_total = 0
     for d in dramas:
-        for c in (d.get("writers") or []) + (d.get("directors") or []) + (d.get("studios") or []) + (d.get("cast") or []):
+        cr = d.get("creators") or {}
+        for c in (cr.get("writers") or []) + (cr.get("directors") or []) + (cr.get("studios") or []) + (cr.get("cast") or []):
             if c:
                 creators_set.add(c)
         yt = d.get("youtube") or {}
@@ -49,10 +56,19 @@ def load_data():
             yt_total += 1
         if yt.get("ost", {}).get("id"):
             yt_total += 1
+    for m in movies:
+        for c in (m.get("writers") or []) + (m.get("directors") or []) + (m.get("studios") or []) + (m.get("cast") or []):
+            if c:
+                creators_set.add(c)
+        yt = m.get("youtube") or {}
+        if yt.get("primary", {}).get("id"):
+            yt_total += 1
 
     stats = {
         "archive_total": len(archive_items) or len(dramas),
         "curated_total": len(dramas),
+        "movies_curated": len(movies),
+        "movies_archive_total": len(movies_arch_items) or len(movies),
         "yt_total": yt_total,
         "creators_total": len(creators_set),
         "courses_total": len(courses),
@@ -60,7 +76,7 @@ def load_data():
         "countries_total": len(rankings.get("countries") or {}) or 10,
         "rankings_week": rankings.get("week", ""),
     }
-    return tax, courses, glossary, aliases, dramas, stats
+    return tax, courses, glossary, aliases, dramas, movies, stats
 
 
 def idx_map(items):
@@ -73,6 +89,7 @@ def render_shell(title: str, desc: str, body: str, active: str = "", json_ld: st
         ("forest", "/forest/", "navForest", "드라마 숲"),
         ("catalog", "/catalog/", "navCatalog", "8축 백과"),
         ("archive", "/archive/", "navArchive", "전수 아카이브"),
+        ("movies", "/movies/", "navMovies", "한국 영화"),
         ("rankings", "/rankings/", "navRankings", "글로벌 순위"),
         ("creators", "/creators/", "navCreators", "작가·제작사"),
         ("me", "/me/", "navMe", "내 노트"),
@@ -106,6 +123,7 @@ def render_shell(title: str, desc: str, body: str, active: str = "", json_ld: st
   <script src="/assets/app.js" defer></script>
   <script src="/assets/journal.js" defer></script>
   <script src="/assets/archive_rankings.js" defer></script>
+  <script src="/assets/movies.js" defer></script>
   <script src="/assets/forest.js" defer></script>
   <script src="/assets/personalize.js" defer></script>
   <script src="/assets/creators.js" defer></script>
@@ -141,6 +159,7 @@ def render_shell(title: str, desc: str, body: str, active: str = "", json_ld: st
           <a href="/forest/" data-i18n="navForest">드라마 숲</a>
           <a href="/catalog/" data-i18n="navCatalog">8축 백과</a>
           <a href="/archive/" data-i18n="navArchive">전수 아카이브</a>
+          <a href="/movies/" data-i18n="navMovies">한국 영화</a>
           <a href="/eras/" data-i18n="navEras">연대기</a>
         </div>
       </div>
@@ -260,7 +279,33 @@ def hub_row_html(href: str, icon: str, title_i18n: str, title_ko: str, desc_i18n
     )
 
 
-def build_home(tax, courses, glossary, dramas, maps, aliases, stats) -> str:
+def movie_card_html(m, maps) -> str:
+    vid = m["youtube"]["primary"]["id"]
+    thumb = f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg"
+    genres = "".join(
+        f'<span class="mini-tag" data-ko="#{esc(maps["genres"][g]["ko"])}" data-en="#{esc(maps["genres"][g]["en"])}">#{esc(maps["genres"][g]["ko"])}</span>'
+        for g in (m.get("genres") or [])[:3] if g in maps["genres"]
+    )
+    mil = '<span class="badge badge-starter">10M+</span>' if m.get("million_club") else ""
+    awd = '<span class="badge">🏆</span>' if m.get("festival_award") else ""
+    return f"""<article class="drama-card">
+  <a href="/movie/{m['slug']}/" class="card-media">
+    <img src="{thumb}" alt="{esc(m['titles']['ko'])}" loading="lazy">
+    <div class="card-badges">
+      <span class="badge">{m['year']}</span>
+      {mil}{awd}
+    </div>
+    <span class="card-play-tag" data-i18n="playTrailer">▶ 대표 영상</span>
+  </a>
+  <div class="card-body">
+    <a href="/movie/{m['slug']}/"><h3 class="card-title" {title_attrs(m['titles'])}>{esc(m['titles']['ko'])}</h3></a>
+    <div class="card-sub">{esc(', '.join(m.get('directors') or []))} · {m['runtime_min']}m · {m['admissions_m']}M</div>
+    <div class="card-tags">{genres}</div>
+  </div>
+</article>"""
+
+
+def build_home(tax, courses, glossary, dramas, movies, maps, aliases, stats) -> str:
     featured = next((d for d in dramas if d["slug"] == "when-life-gives-you-tangerines-2025"), dramas[-1])
     mood_chips = "".join(
         f'<a href="/catalog/?mood={m["id"]}" class="chip"><span class="mood-dot" style="background:{m["color"]}"></span>'
@@ -301,6 +346,7 @@ def build_home(tax, courses, glossary, dramas, maps, aliases, stats) -> str:
         hub_row_html("/forest/", "🌲", "navForest", "드라마 숲", "descForest", "60년 시대 흐름·장르 생태계·거장 계보 한눈에", "60Y"),
         hub_row_html("/catalog/", "📚", "navCatalog", "8축 백과", "descCatalog", "시대·장르·트로프·감정 톤 8축 교차 검색", f"{stats['curated_total']}"),
         hub_row_html("/archive/", "🗄️", "navArchive", "전수 아카이브", "descArchive", "1960년대~최신작 전수 데이터 & 외부 위키·유튜브", f"{stats['archive_total']:,}"),
+        hub_row_html("/movies/", "🎬", "navMovies", "한국 영화", "descMovies", "천만 영화·칸/오스카 수상작·전수 영화 아카이브", f"{stats['movies_archive_total']:,}"),
         hub_row_html("/eras/", "🕰️", "navEras", "연대기", "descEras", "90년대부터 2020년대까지 연대별 대표작 흐름", f"{len(tax['eras'])}"),
     ])
     p2_rows = "".join([
@@ -353,9 +399,9 @@ def build_home(tax, courses, glossary, dramas, maps, aliases, stats) -> str:
     <span class="hub-kpi-num">{stats['yt_total']}</span>
     <span class="hub-kpi-lbl" data-i18n="kpiYoutube">공식 유튜브 대표 영상 · OST</span>
   </a>
-  <a href="/rankings/" class="hub-kpi-card">
-    <span class="hub-kpi-num">10 · {stats['countries_total']}</span>
-    <span class="hub-kpi-lbl" data-i18n="forestKpi4">실시간 넷플릭스 공식 차트 연동</span>
+  <a href="/movies/" class="hub-kpi-card">
+    <span class="hub-kpi-num">{stats['movies_archive_total']:,}</span>
+    <span class="hub-kpi-lbl" data-i18n="kpiMovies">한국 영화 정밀 · 전수 아카이브</span>
   </a>
 </div>
 
@@ -443,6 +489,17 @@ def build_home(tax, courses, glossary, dramas, maps, aliases, stats) -> str:
     <a href="/courses/" class="more-link" data-i18n="viewAll">전체 보기 →</a>
   </div>
   <div class="card-grid">{course_cards}</div>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <div>
+      <h2 data-i18n="secMoviesHome">🎬 한국 영화 대표 명작 미리보기</h2>
+      <p class="section-sub" data-i18n="secMoviesHomeSub">K-드라마와 함께 세계를 뒤흔든 한국 영화(K-FILM) 명작 4선을 먼저 만나보세요.</p>
+    </div>
+    <a href="/movies/" class="more-link" data-i18n="viewAll">전체 보기 →</a>
+  </div>
+  <div class="card-grid">{"".join(movie_card_html(m, maps) for m in [next((x for x in movies if x["slug"] == s), None) for s in ["parasite-2019", "oldboy-2003", "train-to-busan-2016", "exhuma-2024"]] if m)}</div>
 </section>
 
 <section class="section">
@@ -1143,6 +1200,187 @@ def build_detail(d, all_dramas, maps) -> str:
     return render_shell(f"{d['titles']['ko']} ({d['year']})", d["summary_ko"], body, active="catalog", json_ld=ld)
 
 
+def build_movies(stats) -> str:
+    body = f"""
+<section class="block-card" style="background:linear-gradient(135deg,#fffdf7 0%,#f3e8cc 70%,#eef5d3 100%);border:2px solid var(--forest)">
+  <span class="hero-pill">🎬 K-FILM ARCHIVE · {stats['movies_curated']} Curated · {stats['movies_archive_total']:,} All</span>
+  <h1 style="margin:12px 0 8px;font-size:clamp(1.6rem,3vw,2.2rem)" data-i18n="moviesTitle">🎬 한국 영화 (K-FILM) 아카이브</h1>
+  <p style="margin:0;color:var(--muted)" data-i18n="moviesSub">아카데미·칸 영화제 수상작부터 대한민국 역대 천만 영화까지, 공식 예고편과 전수 DB를 한곳에서.</p>
+</section>
+
+<section class="block-card" style="margin-top:18px">
+  <div class="form-row">
+    <input id="movQuery" class="filter-select" type="text" data-i18n-placeholder="moviesSearchPh" placeholder="영화 제목·감독·배우·제작사 검색">
+    <select id="movEra" class="filter-select"></select>
+    <select id="movGenre" class="filter-select"></select>
+    <select id="movMood" class="filter-select"></select>
+  </div>
+  <div style="display:flex;gap:16px;flex-wrap:wrap;align-items:center;justify-content:space-between">
+    <div style="display:flex;gap:16px;flex-wrap:wrap">
+      <label style="display:flex;align-items:center;gap:6px;font-size:0.88rem;cursor:pointer"><input id="movMillion" type="checkbox"> <span data-i18n="moviesMillionOnly">🔥 천만 영화만 보기</span></label>
+      <label style="display:flex;align-items:center;gap:6px;font-size:0.88rem;cursor:pointer"><input id="movAward" type="checkbox"> <span data-i18n="moviesAwardOnly">🏆 국제영화제 수상작만</span></label>
+    </div>
+    <span id="movCount" class="badge"></span>
+  </div>
+</section>
+
+<section class="section" style="margin-top:20px">
+  <div id="moviesGrid" class="card-grid"></div>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <div>
+      <h2 data-i18n="moviesArchiveTitle">🗄️ 한국 영화 전수 아카이브 (Wikidata)</h2>
+      <p class="section-sub" data-i18n="moviesArchiveSub">고전부터 최신작까지 한국 영화 전체 목록을 검색하고 유튜브·위키로 바로 이동하세요.</p>
+    </div>
+    <span id="movArchCount" class="badge"></span>
+  </div>
+  <div style="margin-bottom:14px">
+    <input id="movArchQuery" class="filter-select" type="search" data-i18n-placeholder="moviesSearchPh" placeholder="영화 제목·감독·배우·제작사 검색">
+  </div>
+  <div id="movArchiveGrid" class="card-grid"></div>
+  <div style="text-align:center;margin-top:20px">
+    <button id="movArchMore" type="button" class="btn btn-primary" style="display:none"></button>
+  </div>
+</section>
+"""
+    return render_shell("한국 영화 (K-FILM) 아카이브", "아카데미·칸 수상작과 역대 천만 영화를 포함한 한국 영화 전수 아카이브.", body, active="movies")
+
+
+def build_movie_detail(m, movies, maps) -> str:
+    vid = m["youtube"]["primary"]["id"]
+    genres_html = "".join(
+        f'<span class="mini-tag" data-ko="#{esc(maps["genres"][g]["ko"])}" data-en="#{esc(maps["genres"][g]["en"])}">#{esc(maps["genres"][g]["ko"])}</span>'
+        for g in (m.get("genres") or []) if g in maps["genres"]
+    )
+    moods_html = "".join(
+        f'<span class="mini-tag" data-ko="{esc(maps["moods"][md]["ko"])}" data-en="{esc(maps["moods"][md]["en"])}">{esc(maps["moods"][md]["ko"])}</span>'
+        for md in (m.get("moods") or []) if md in maps["moods"]
+    )
+    awards_html = "".join(f"<li>{esc(a)}</li>" for a in (m.get("awards") or []))
+    records_html = "".join(f"<li>{esc(r)}</li>" for r in (m.get("records") or []))
+    otts_html = "".join(
+        f'<span class="badge">{esc(maps["global_otts"].get(o, {}).get("ko", o))}</span>'
+        for o in (m.get("global_ott") or [])
+    )
+    q_ko = urllib.parse.quote(m["titles"]["ko"]) if "urllib" in globals() else m["titles"]["ko"]
+    yt_links = [
+        ("ytRev1", "🎬 전체 줄거리 요약 · 리뷰", f"https://www.youtube.com/results?search_query={m['titles']['ko']} 영화 리뷰 결말"),
+        ("ytRev2", "🎭 해외 팬 리액션 · 명장면 분석", f"https://www.youtube.com/results?search_query={m['titles']['en']} movie reaction"),
+        ("ytRev3", "🎵 대표 OST · 비하인드 스토리", f"https://www.youtube.com/results?search_query={m['titles']['ko']} OST 비하인드"),
+        ("ytRev4", "🔍 결말 해석 · 숨은 의미", f"https://www.youtube.com/results?search_query={m['titles']['ko']} 해석"),
+    ]
+    yt_btns = "".join(
+        f'<a class="btn btn-ghost btn-sm" href="{esc(u)}" target="_blank" rel="noopener noreferrer" data-i18n="{k}">{lbl}</a>'
+        for k, lbl, u in yt_links
+    )
+    related = [x for x in movies if x["slug"] != m["slug"]][:4]
+    rel_cards = "".join(movie_card_html(x, maps) for x in related)
+    ld = json.dumps({
+        "@context": "https://schema.org",
+        "@type": "Movie",
+        "name": m["titles"]["ko"],
+        "alternateName": m["titles"]["en"],
+        "dateCreated": str(m["year"]),
+        "director": [{"@type": "Person", "name": d} for d in (m.get("directors") or [])],
+    }, ensure_ascii=False)
+
+    body = f"""
+<div id="detailPage" data-slug="movie-{m['slug']}">
+  <section class="block-card">
+    <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:12px">
+      <div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px">
+          <span class="badge">{m['year']}</span>
+          <span class="badge">{m['runtime_min']}m</span>
+          {'<span class="badge badge-starter">10M+ 천만영화</span>' if m.get('million_club') else ''}
+          {'<span class="badge">🏆 국제영화제</span>' if m.get('festival_award') else ''}
+        </div>
+        <h1 style="margin:0;font-size:clamp(1.6rem,3vw,2.3rem)" {title_attrs(m['titles'])}>{esc(m['titles']['ko'])}</h1>
+        <div style="color:var(--muted);margin-top:4px">{esc(m['titles']['en'])} · {esc(m['titles'].get('ja', ''))}</div>
+      </div>
+      <div id="dramaVisitBadge" class="badge"></div>
+    </div>
+  </section>
+
+  <section class="block-card">
+    <h2 style="margin:0 0 12px" data-i18n="blkVideo">유튜브 공식 대표 영상</h2>
+    <div class="yt-lite" data-yt-id="{vid}" data-yt-title="{esc(m['titles']['ko'])}"></div>
+  </section>
+
+  <section class="block-card">
+    <h2 style="margin:0 0 10px" data-i18n="blkSummary">30초 한눈에 보기</h2>
+    <p style="margin:0 0 12px;font-size:1.02rem" data-ko="{esc(m['summary_ko'])}" data-en="{esc(m['summary_en'])}">{esc(m['summary_ko'])}</p>
+    <div class="pill-row">{genres_html}{moods_html}</div>
+  </section>
+
+  <div class="detail-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px">
+    <section class="block-card" style="margin:0">
+      <h3 style="margin:0 0 10px" data-i18n="blkCreators">제작진 & 주요 출연진</h3>
+      <p style="margin:4px 0"><strong data-i18n="lblDirectorSingle">감독</strong>: {esc(', '.join(m.get('directors') or []))}</p>
+      <p style="margin:4px 0"><strong data-i18n="lblWriter">작가</strong>: {esc(', '.join(m.get('writers') or []))}</p>
+      <p style="margin:4px 0"><strong data-i18n="lblStudio">제작사</strong>: {esc(', '.join(m.get('studios') or []))}</p>
+      <p style="margin:4px 0"><strong data-i18n="lblCast">주요 출연진</strong>: {esc(', '.join(m.get('cast') or []))}</p>
+    </section>
+
+    <section class="block-card" style="margin:0">
+      <h3 style="margin:0 0 10px" data-i18n="blkAwards">🏆 한국 · 글로벌 어워드 & 레코드</h3>
+      <ul style="margin:0 0 8px;padding-left:18px;font-size:0.9rem">{awards_html}{records_html}</ul>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;font-size:0.88rem;color:var(--muted)">
+        <span><strong data-i18n="lblRuntime">상영 시간</strong>: {m['runtime_min']}분</span>
+        <span><strong data-i18n="lblAdmissions">누적 관객</strong>: {m['admissions_m']}M</span>
+      </div>
+      <div class="pill-row" style="margin-top:10px">{otts_html}</div>
+    </section>
+  </div>
+
+  <section class="block-card" style="margin-top:16px">
+    <h3 style="margin:0 0 8px" data-i18n="blkYoutuber">🌍 해외에서 시청이 어렵나요? 유튜버 리뷰 · 요약 · 리액션 모아보기</h3>
+    <p style="margin:0 0 10px;color:var(--muted);font-size:0.86rem" data-i18n="youtuberNote">현지 OTT 미제공 지역에서도 유튜버 리뷰로 즐겨보세요.</p>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">{yt_btns}</div>
+  </section>
+
+  <section id="communitySection" class="block-card" style="margin-top:18px">
+    <h3 data-i18n="cTitle">💬 시청자 클린 감상평 커뮤니티 (개인정보 미수집 · 봇/욕설 차단)</h3>
+    <div class="policy-banner" data-i18n="cPolicy">🛡️ 클린 커뮤니티 원칙</div>
+    <form id="reviewForm" style="margin-bottom:20px">
+      <input id="revHp" class="hp-field" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="form-row">
+        <div style="display:flex;gap:6px">
+          <input id="revNick" class="filter-select" type="text" maxlength="14" data-i18n-placeholder="cNickPh" placeholder="익명 닉네임">
+          <button id="btnRandNick" type="button" class="btn btn-ghost btn-sm">🎲</button>
+        </div>
+        <select id="revRating" class="filter-select">
+          <option value="5">★★★★★ (5)</option>
+          <option value="4">★★★★ (4)</option>
+          <option value="3">★★★ (3)</option>
+          <option value="2">★★ (2)</option>
+          <option value="1">★ (1)</option>
+        </select>
+        <label style="display:flex;align-items:center;gap:8px;font-size:0.88rem;cursor:pointer">
+          <input id="revSpoiler" type="checkbox"> <span data-i18n="cSpoiler">🔒 스포일러 포함</span>
+        </label>
+      </div>
+      <textarea id="revText" class="text-area" maxlength="300" data-i18n-placeholder="cTextPh" placeholder="감상평을 남겨주세요."></textarea>
+      <div id="turnstileSlot" data-turnstile-ready="true" style="margin-top:8px;font-size:0.78rem;color:var(--muted)" data-i18n="cBotNote">🤖 봇 방지 보호 활성화</div>
+      <div style="margin-top:10px;display:flex;align-items:center;gap:12px;flex-wrap:wrap">
+        <button type="submit" class="btn btn-primary btn-sm" data-i18n="cSubmit">감상평 등록하기</button>
+        <span id="revMsg" style="font-size:0.85rem"></span>
+      </div>
+    </form>
+    <div id="reviewList"></div>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><h2 data-i18n="secMoviesHome">🎬 한국 영화 대표 명작 미리보기</h2></div>
+    <div class="card-grid">{rel_cards}</div>
+  </section>
+</div>
+"""
+    return render_shell(f"{m['titles']['ko']} ({m['year']})", m["summary_ko"], body, active="movies", json_ld=ld)
+
+
 def write_page(rel_path: str, content: str):
     target = ROOT / rel_path
     target.parent.mkdir(parents=True, exist_ok=True)
@@ -1150,7 +1388,7 @@ def write_page(rel_path: str, content: str):
 
 
 def main():
-    tax, courses, glossary, aliases, dramas, stats = load_data()
+    tax, courses, glossary, aliases, dramas, movies, stats = load_data()
     maps = {
         "eras": idx_map(tax["eras"]),
         "networks": idx_map(tax["networks"]),
@@ -1166,15 +1404,16 @@ def main():
 
     # 1. search_index.json
     (DATA_DIR / "search_index.json").write_text(
-        json.dumps({"taxonomy": tax, "actor_aliases": aliases, "dramas": dramas}, ensure_ascii=False, separators=(",", ":")),
+        json.dumps({"taxonomy": tax, "actor_aliases": aliases, "dramas": dramas, "movies": movies}, ensure_ascii=False, separators=(",", ":")),
         encoding="utf-8",
     )
 
     # 2. Core Pages
-    write_page("index.html", build_home(tax, courses, glossary, dramas, maps, aliases, stats))
+    write_page("index.html", build_home(tax, courses, glossary, dramas, movies, maps, aliases, stats))
     write_page("forest/index.html", build_forest())
     write_page("catalog/index.html", build_catalog())
     write_page("archive/index.html", build_archive())
+    write_page("movies/index.html", build_movies(stats))
     write_page("rankings/index.html", build_rankings())
     write_page("creators/index.html", build_creators(aliases))
     write_page("theater/index.html", build_theater())
@@ -1187,10 +1426,13 @@ def main():
     write_page("privacy/index.html", build_privacy())
 
     # 3. Detail pages
-    urls = ["/", "/forest/", "/catalog/", "/archive/", "/rankings/", "/creators/", "/theater/", "/courses/", "/eras/", "/glossary/", "/me/", "/legal/", "/terms/", "/privacy/"]
+    urls = ["/", "/forest/", "/catalog/", "/archive/", "/movies/", "/rankings/", "/creators/", "/theater/", "/courses/", "/eras/", "/glossary/", "/me/", "/legal/", "/terms/", "/privacy/"]
     for d in dramas:
         write_page(f"drama/{d['slug']}/index.html", build_detail(d, dramas, maps))
         urls.append(f"/drama/{d['slug']}/")
+    for m in movies:
+        write_page(f"movie/{m['slug']}/index.html", build_movie_detail(m, movies, maps))
+        urls.append(f"/movie/{m['slug']}/")
 
     # 4. sitemap.xml
     today = date.today().isoformat()
@@ -1200,7 +1442,7 @@ def main():
     sm.append("</urlset>")
     write_page("sitemap.xml", "\n".join(sm) + "\n")
 
-    print(f"[BUILD OK] 총 {len(dramas)}편 상세 페이지 + 핵심 7페이지 + search_index.json + sitemap.xml 생성 완료")
+    print(f"[BUILD OK] 드라마 {len(dramas)}편 + 영화 {len(movies)}편 상세 페이지 + 핵심 페이지 + search_index.json + sitemap.xml 생성 완료")
 
 
 if __name__ == "__main__":

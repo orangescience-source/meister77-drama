@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 01:44",
+  "updated_at": "2027-01-02 13:27",
   "week": "2026-12-27",
   "source": "Netflix Official Top 10 (Tudum)",
   "countries": [
@@ -55,366 +55,6 @@
     }
   ],
   "netflix": {
-    "ID": [
-      {
-        "rank": 1,
-        "title": "Agaskar",
-        "season": "Agaskar: Season 1",
-        "weeks": 2,
-        "slug": null
-      },
-      {
-        "rank": 2,
-        "title": "Tantara",
-        "season": "Tantara: Limited Series",
-        "weeks": 3,
-        "slug": null
-      },
-      {
-        "rank": 3,
-        "title": "Emily in Paris",
-        "season": "Emily in Paris: Season 6",
-        "weeks": 1,
-        "slug": null
-      },
-      {
-        "rank": 4,
-        "title": "Gift",
-        "season": "Gift: Limited Series",
-        "weeks": 3,
-        "slug": null
-      },
-      {
-        "rank": 5,
-        "title": "Sugar Baby",
-        "season": "Sugar Baby: Season 1",
-        "weeks": 4,
-        "slug": null
-      },
-      {
-        "rank": 6,
-        "title": "Si Doel the Series",
-        "season": "Si Doel the Series: Season 1",
-        "weeks": 1,
-        "slug": null
-      },
-      {
-        "rank": 7,
-        "title": "Doctor X: Mafia in White",
-        "season": "Doctor X: Mafia in White: Limited Series",
-        "weeks": 12,
-        "slug": null
-      },
-      {
-        "rank": 8,
-        "title": "Dendam Terindah",
-        "season": "Dendam Terindah: Season 1",
-        "weeks": 7,
-        "slug": null
-      },
-      {
-        "rank": 9,
-        "title": "Pay Later",
-        "season": "Pay Later: Season 2",
-        "weeks": 8,
-        "slug": null
-      },
-      {
-        "rank": 10,
-        "title": "100 Days of Deception",
-        "season": "100 Days of Deception: Limited Series",
-        "weeks": 12,
-        "slug": null
-      }
-    ],
-    "US": [
-      {
-        "rank": 1,
-        "title": "Raising The Cannons",
-        "season": "Raising The Cannons: Season 1",
-        "weeks": 2,
-        "slug": null
-      },
-      {
-        "rank": 2,
-        "title": "Emily in Paris",
-        "season": "Emily in Paris: Season 6",
-        "weeks": 1,
-        "slug": null
-      },
-      {
-        "rank": 3,
-        "title": "The Murder of JonBenét Ramsey",
-        "season": "The Murder of JonBenét Ramsey: Limited Series",
-        "weeks": 3,
-        "slug": null
-      },
-      {
-        "rank": 4,
-        "title": "Goliath",
-        "season": "Goliath: Season 1",
-        "weeks": 1,
-        "slug": null
-      },
-      {
-        "rank": 5,
-        "title": "Raw",
-        "season": "Raw: December 21, 2026",
-        "weeks": 1,
-        "slug": null
-      },
-      {
-        "rank": 6,
-        "title": "Gabriel Iglesias: Lone Star Fluffy",
-        "season": "N/A",
-        "weeks": 1,
-        "slug": null
-      },
-      {
-        "rank": 7,
-        "title": "Danny Go!",
-        "season": "Danny Go!: Season 3",
-        "weeks": 5,
-        "slug": null
-      },
-      {
-        "rank": 8,
-        "title": "Oz Pearlman: Magic of the Mind",
-        "season": "N/A",
-        "weeks": 1,
-        "slug": null
-      },
-      {
-        "rank": 9,
-        "title": "The Hunting Wives",
-        "season": "The Hunting Wives: Season 2",
-        "weeks": 5,
-        "slug": null
-      },
-      {
-        "rank": 10,
-        "title": "Goliath",
-        "season": "Goliath: Season 2",
-        "weeks": 1,
-        "slug": null
-      }
-    ],
-    "ES": [
-      {
-        "rank": 1,
-        "title": "Emily in Paris",
-        "season": "Emily in Paris: Season 6",
-        "weeks": 1,
-        "slug": null
-      },
-      {
-        "rank": 2,
-        "title": "Between Lands",
-        "season": "Between Lands: Season 2",
-        "weeks": 1,
-        "slug": null
-      },
-      {
-        "rank": 3,
-        "title": "Hide and See!",
-        "season": "Hide and See!: Limited Series",
-        "weeks": 2,
-        "slug": null
-      },
-      {
-        "rank": 4,
-        "title": "The Murder of JonBenét Ramsey",
-        "season": "The Murder of JonBenét Ramsey: Limited Series",
-        "weeks": 3,
-        "slug": null
-      },
-      {
-        "rank": 5,
-        "title": "Beyond Society",
-        "season": "Beyond Society: Limited Series",
-        "weeks": 2,
-        "slug": null
-      },
-      {
-        "rank": 6,
-        "title": "The Cage",
-        "season": "The Cage: Season 2",
-        "weeks": 1,
-        "slug": null
-      },
-      {
-        "rank": 7,
-        "title": "Between Lands",
-        "season": "Between Lands: Season 1",
-        "weeks": 7,
-        "slug": null
-      },
-      {
-        "rank": 8,
-        "title": "Lawmen: Bass Reeves",
-        "season": "Lawmen: Bass Reeves: Season 1",
-        "weeks": 1,
-        "slug": null
-      },
-      {
-        "rank": 9,
-        "title": "Murder in Galicia",
-        "season": "Murder in Galicia: Limited Series",
-        "weeks": 7,
-        "slug": null
-      },
-      {
-        "rank": 10,
-        "title": "The Embassy",
-        "season": "The Embassy: Season 1",
-        "weeks": 2,
-        "slug": null
-      }
-    ],
-    "IN": [
-      {
-        "rank": 1,
-        "title": "Chiranjeevi’s Megaverse",
-        "season": "Chiranjeevi’s Megaverse: Season 1",
-        "weeks": 2,
-        "slug": null
-      },
-      {
-        "rank": 2,
-        "title": "Emily in Paris",
-        "season": "Emily in Paris: Season 6",
-        "weeks": 1,
-        "slug": null
-      },
-      {
-        "rank": 3,
-        "title": "Unaccustomed Earth",
-        "season": "Unaccustomed Earth: Season 1",
-        "weeks": 2,
-        "slug": null
-      },
-      {
-        "rank": 4,
-        "title": "O Saathi Re: The Shape of Desire",
-        "season": "O Saathi Re: The Shape of Desire: Season 1",
-        "weeks": 4,
-        "slug": null
-      },
-      {
-        "rank": 5,
-        "title": "The Great Indian Kapil Show",
-        "season": "The Great Indian Kapil Show: Season 5",
-        "weeks": 14,
-        "slug": null
-      },
-      {
-        "rank": 6,
-        "title": "Akka: The Protectors",
-        "season": "Akka: The Protectors: Season 1",
-        "weeks": 9,
-        "slug": null
-      },
-      {
-        "rank": 7,
-        "title": "Raw",
-        "season": "Raw: December 21, 2026",
-        "weeks": 1,
-        "slug": null
-      },
-      {
-        "rank": 8,
-        "title": "Roadies Rebirth",
-        "season": "Roadies Rebirth: Season 21",
-        "weeks": 11,
-        "slug": null
-      },
-      {
-        "rank": 9,
-        "title": "From",
-        "season": "From: Season 1",
-        "weeks": 5,
-        "slug": null
-      },
-      {
-        "rank": 10,
-        "title": "WWE SmackDown",
-        "season": "WWE SmackDown: December 25, 2026",
-        "weeks": 1,
-        "slug": null
-      }
-    ],
-    "JP": [
-      {
-        "rank": 1,
-        "title": "Quiztopia",
-        "season": "Quiztopia: Season 1",
-        "weeks": 2,
-        "slug": null
-      },
-      {
-        "rank": 2,
-        "title": "HONEY TRAP",
-        "season": "HONEY TRAP: Season 1",
-        "weeks": 4,
-        "slug": null
-      },
-      {
-        "rank": 3,
-        "title": "Extraordinary Attorney Minami",
-        "season": "Extraordinary Attorney Minami: Season 1",
-        "weeks": 10,
-        "slug": null
-      },
-      {
-        "rank": 4,
-        "title": "The Locked Room Murders",
-        "season": "The Locked Room Murders: Season 1",
-        "weeks": 1,
-        "slug": null
-      },
-      {
-        "rank": 5,
-        "title": "The Apothecary Diaries",
-        "season": "The Apothecary Diaries: Season 3",
-        "weeks": 12,
-        "slug": null
-      },
-      {
-        "rank": 6,
-        "title": "LOST10",
-        "season": "LOST10: Season 1",
-        "weeks": 11,
-        "slug": null
-      },
-      {
-        "rank": 7,
-        "title": "Vivant",
-        "season": "Vivant: (2023)",
-        "weeks": 24,
-        "slug": null
-      },
-      {
-        "rank": 8,
-        "title": "PoliticaLupin",
-        "season": "PoliticaLupin: Season 1",
-        "weeks": 11,
-        "slug": null
-      },
-      {
-        "rank": 9,
-        "title": "Emily in Paris",
-        "season": "Emily in Paris: Season 6",
-        "weeks": 1,
-        "slug": null
-      },
-      {
-        "rank": 10,
-        "title": "Scream",
-        "season": "Scream: Season 1",
-        "weeks": 2,
-        "slug": null
-      }
-    ],
     "KR": [
       {
         "rank": 1,
@@ -631,11 +271,11 @@
         "slug": null
       }
     ],
-    "SA": [
+    "US": [
       {
         "rank": 1,
-        "title": "Chasing Shadows",
-        "season": "Chasing Shadows: Season 1",
+        "title": "Raising The Cannons",
+        "season": "Raising The Cannons: Season 1",
         "weeks": 2,
         "slug": null
       },
@@ -648,58 +288,202 @@
       },
       {
         "rank": 3,
-        "title": "Special Ops: Lioness",
-        "season": "Special Ops: Lioness: Season 1",
+        "title": "The Murder of JonBenét Ramsey",
+        "season": "The Murder of JonBenét Ramsey: Limited Series",
         "weeks": 3,
         "slug": null
       },
       {
         "rank": 4,
-        "title": "Special Ops: Lioness",
-        "season": "Special Ops: Lioness: Season 2",
+        "title": "Goliath",
+        "season": "Goliath: Season 1",
+        "weeks": 1,
+        "slug": null
+      },
+      {
+        "rank": 5,
+        "title": "Raw",
+        "season": "Raw: December 21, 2026",
+        "weeks": 1,
+        "slug": null
+      },
+      {
+        "rank": 6,
+        "title": "Gabriel Iglesias: Lone Star Fluffy",
+        "season": "N/A",
+        "weeks": 1,
+        "slug": null
+      },
+      {
+        "rank": 7,
+        "title": "Danny Go!",
+        "season": "Danny Go!: Season 3",
+        "weeks": 5,
+        "slug": null
+      },
+      {
+        "rank": 8,
+        "title": "Oz Pearlman: Magic of the Mind",
+        "season": "N/A",
+        "weeks": 1,
+        "slug": null
+      },
+      {
+        "rank": 9,
+        "title": "The Hunting Wives",
+        "season": "The Hunting Wives: Season 2",
+        "weeks": 5,
+        "slug": null
+      },
+      {
+        "rank": 10,
+        "title": "Goliath",
+        "season": "Goliath: Season 2",
+        "weeks": 1,
+        "slug": null
+      }
+    ],
+    "ES": [
+      {
+        "rank": 1,
+        "title": "Emily in Paris",
+        "season": "Emily in Paris: Season 6",
+        "weeks": 1,
+        "slug": null
+      },
+      {
+        "rank": 2,
+        "title": "Between Lands",
+        "season": "Between Lands: Season 2",
+        "weeks": 1,
+        "slug": null
+      },
+      {
+        "rank": 3,
+        "title": "Hide and See!",
+        "season": "Hide and See!: Limited Series",
+        "weeks": 2,
+        "slug": null
+      },
+      {
+        "rank": 4,
+        "title": "The Murder of JonBenét Ramsey",
+        "season": "The Murder of JonBenét Ramsey: Limited Series",
         "weeks": 3,
         "slug": null
       },
       {
         "rank": 5,
-        "title": "Banat Al Bomb",
-        "season": "Banat Al Bomb: Season 1",
-        "weeks": 3,
-        "slug": null
-      },
-      {
-        "rank": 6,
-        "title": "The Murder of JonBenét Ramsey",
-        "season": "The Murder of JonBenét Ramsey: Limited Series",
+        "title": "Beyond Society",
+        "season": "Beyond Society: Limited Series",
         "weeks": 2,
         "slug": null
       },
       {
+        "rank": 6,
+        "title": "The Cage",
+        "season": "The Cage: Season 2",
+        "weeks": 1,
+        "slug": null
+      },
+      {
         "rank": 7,
-        "title": "Jinn Wedding",
-        "season": "Jinn Wedding: Season 1",
+        "title": "Between Lands",
+        "season": "Between Lands: Season 1",
         "weeks": 7,
         "slug": null
       },
       {
         "rank": 8,
-        "title": "Tantara",
-        "season": "Tantara: Limited Series",
-        "weeks": 2,
+        "title": "Lawmen: Bass Reeves",
+        "season": "Lawmen: Bass Reeves: Season 1",
+        "weeks": 1,
         "slug": null
       },
       {
         "rank": 9,
-        "title": "Trinity",
-        "season": "Trinity: Season 1",
+        "title": "Murder in Galicia",
+        "season": "Murder in Galicia: Limited Series",
+        "weeks": 7,
+        "slug": null
+      },
+      {
+        "rank": 10,
+        "title": "The Embassy",
+        "season": "The Embassy: Season 1",
+        "weeks": 2,
+        "slug": null
+      }
+    ],
+    "ID": [
+      {
+        "rank": 1,
+        "title": "Agaskar",
+        "season": "Agaskar: Season 1",
+        "weeks": 2,
+        "slug": null
+      },
+      {
+        "rank": 2,
+        "title": "Tantara",
+        "season": "Tantara: Limited Series",
+        "weeks": 3,
+        "slug": null
+      },
+      {
+        "rank": 3,
+        "title": "Emily in Paris",
+        "season": "Emily in Paris: Season 6",
+        "weeks": 1,
+        "slug": null
+      },
+      {
+        "rank": 4,
+        "title": "Gift",
+        "season": "Gift: Limited Series",
+        "weeks": 3,
+        "slug": null
+      },
+      {
+        "rank": 5,
+        "title": "Sugar Baby",
+        "season": "Sugar Baby: Season 1",
         "weeks": 4,
+        "slug": null
+      },
+      {
+        "rank": 6,
+        "title": "Si Doel the Series",
+        "season": "Si Doel the Series: Season 1",
+        "weeks": 1,
+        "slug": null
+      },
+      {
+        "rank": 7,
+        "title": "Doctor X: Mafia in White",
+        "season": "Doctor X: Mafia in White: Limited Series",
+        "weeks": 12,
+        "slug": null
+      },
+      {
+        "rank": 8,
+        "title": "Dendam Terindah",
+        "season": "Dendam Terindah: Season 1",
+        "weeks": 7,
+        "slug": null
+      },
+      {
+        "rank": 9,
+        "title": "Pay Later",
+        "season": "Pay Later: Season 2",
+        "weeks": 8,
         "slug": null
       },
       {
         "rank": 10,
         "title": "100 Days of Deception",
         "season": "100 Days of Deception: Limited Series",
-        "weeks": 11,
+        "weeks": 12,
         "slug": null
       }
     ],
@@ -772,6 +556,222 @@
         "title": "From",
         "season": "From: Season 3",
         "weeks": 4,
+        "slug": null
+      }
+    ],
+    "IN": [
+      {
+        "rank": 1,
+        "title": "Chiranjeevi’s Megaverse",
+        "season": "Chiranjeevi’s Megaverse: Season 1",
+        "weeks": 2,
+        "slug": null
+      },
+      {
+        "rank": 2,
+        "title": "Emily in Paris",
+        "season": "Emily in Paris: Season 6",
+        "weeks": 1,
+        "slug": null
+      },
+      {
+        "rank": 3,
+        "title": "Unaccustomed Earth",
+        "season": "Unaccustomed Earth: Season 1",
+        "weeks": 2,
+        "slug": null
+      },
+      {
+        "rank": 4,
+        "title": "O Saathi Re: The Shape of Desire",
+        "season": "O Saathi Re: The Shape of Desire: Season 1",
+        "weeks": 4,
+        "slug": null
+      },
+      {
+        "rank": 5,
+        "title": "The Great Indian Kapil Show",
+        "season": "The Great Indian Kapil Show: Season 5",
+        "weeks": 14,
+        "slug": null
+      },
+      {
+        "rank": 6,
+        "title": "Akka: The Protectors",
+        "season": "Akka: The Protectors: Season 1",
+        "weeks": 9,
+        "slug": null
+      },
+      {
+        "rank": 7,
+        "title": "Raw",
+        "season": "Raw: December 21, 2026",
+        "weeks": 1,
+        "slug": null
+      },
+      {
+        "rank": 8,
+        "title": "Roadies Rebirth",
+        "season": "Roadies Rebirth: Season 21",
+        "weeks": 11,
+        "slug": null
+      },
+      {
+        "rank": 9,
+        "title": "From",
+        "season": "From: Season 1",
+        "weeks": 5,
+        "slug": null
+      },
+      {
+        "rank": 10,
+        "title": "WWE SmackDown",
+        "season": "WWE SmackDown: December 25, 2026",
+        "weeks": 1,
+        "slug": null
+      }
+    ],
+    "JP": [
+      {
+        "rank": 1,
+        "title": "Quiztopia",
+        "season": "Quiztopia: Season 1",
+        "weeks": 2,
+        "slug": null
+      },
+      {
+        "rank": 2,
+        "title": "HONEY TRAP",
+        "season": "HONEY TRAP: Season 1",
+        "weeks": 4,
+        "slug": null
+      },
+      {
+        "rank": 3,
+        "title": "Extraordinary Attorney Minami",
+        "season": "Extraordinary Attorney Minami: Season 1",
+        "weeks": 10,
+        "slug": null
+      },
+      {
+        "rank": 4,
+        "title": "The Locked Room Murders",
+        "season": "The Locked Room Murders: Season 1",
+        "weeks": 1,
+        "slug": null
+      },
+      {
+        "rank": 5,
+        "title": "The Apothecary Diaries",
+        "season": "The Apothecary Diaries: Season 3",
+        "weeks": 12,
+        "slug": null
+      },
+      {
+        "rank": 6,
+        "title": "LOST10",
+        "season": "LOST10: Season 1",
+        "weeks": 11,
+        "slug": null
+      },
+      {
+        "rank": 7,
+        "title": "Vivant",
+        "season": "Vivant: (2023)",
+        "weeks": 24,
+        "slug": null
+      },
+      {
+        "rank": 8,
+        "title": "PoliticaLupin",
+        "season": "PoliticaLupin: Season 1",
+        "weeks": 11,
+        "slug": null
+      },
+      {
+        "rank": 9,
+        "title": "Emily in Paris",
+        "season": "Emily in Paris: Season 6",
+        "weeks": 1,
+        "slug": null
+      },
+      {
+        "rank": 10,
+        "title": "Scream",
+        "season": "Scream: Season 1",
+        "weeks": 2,
+        "slug": null
+      }
+    ],
+    "SA": [
+      {
+        "rank": 1,
+        "title": "Chasing Shadows",
+        "season": "Chasing Shadows: Season 1",
+        "weeks": 2,
+        "slug": null
+      },
+      {
+        "rank": 2,
+        "title": "Emily in Paris",
+        "season": "Emily in Paris: Season 6",
+        "weeks": 1,
+        "slug": null
+      },
+      {
+        "rank": 3,
+        "title": "Special Ops: Lioness",
+        "season": "Special Ops: Lioness: Season 1",
+        "weeks": 3,
+        "slug": null
+      },
+      {
+        "rank": 4,
+        "title": "Special Ops: Lioness",
+        "season": "Special Ops: Lioness: Season 2",
+        "weeks": 3,
+        "slug": null
+      },
+      {
+        "rank": 5,
+        "title": "Banat Al Bomb",
+        "season": "Banat Al Bomb: Season 1",
+        "weeks": 3,
+        "slug": null
+      },
+      {
+        "rank": 6,
+        "title": "The Murder of JonBenét Ramsey",
+        "season": "The Murder of JonBenét Ramsey: Limited Series",
+        "weeks": 2,
+        "slug": null
+      },
+      {
+        "rank": 7,
+        "title": "Jinn Wedding",
+        "season": "Jinn Wedding: Season 1",
+        "weeks": 7,
+        "slug": null
+      },
+      {
+        "rank": 8,
+        "title": "Tantara",
+        "season": "Tantara: Limited Series",
+        "weeks": 2,
+        "slug": null
+      },
+      {
+        "rank": 9,
+        "title": "Trinity",
+        "season": "Trinity: Season 1",
+        "weeks": 4,
+        "slug": null
+      },
+      {
+        "rank": 10,
+        "title": "100 Days of Deception",
+        "season": "100 Days of Deception: Limited Series",
+        "weeks": 11,
         "slug": null
       }
     ]

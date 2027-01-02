@@ -232,7 +232,7 @@
       "ko": "대장금",
       "en": "Dae Jang Geum",
       "ja": "宮廷女官チャングムの誓い",
-      "zh": "大長今",
+      "zh": "大长今",
       "es": "Una joya en el palacio",
       "ar": "جوهرة القصر",
       "de": "Jewel in the Palace",
@@ -1153,6 +1153,342 @@
       "episode1_free": null,
       "highlight": null,
       "behind": null
+    }
+  },
+  {
+    "slug": "lovers-in-paris-2004",
+    "titles": {
+      "ko": "파리의 연인",
+      "en": "Lovers in Paris",
+      "ja": "パリの恋人",
+      "zh": "巴黎恋人",
+      "es": "Lovers in Paris",
+      "ar": "عشاق في باريس",
+      "de": "Lovers in Paris",
+      "pt": "Lovers in Paris",
+      "id": "Lovers in Paris",
+      "hi": "लवर्स इन पेरिस"
+    },
+    "era": "2000s",
+    "year": 2004,
+    "end_year": 2004,
+    "network": [
+      "sbs"
+    ],
+    "global_ott": [
+      "wavve",
+      "youtube_free"
+    ],
+    "format": "miniseries",
+    "episodes": 20,
+    "avg_runtime_min": 65,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "romance",
+      "secondary": [
+        "comedy"
+      ],
+      "subgenres": [
+        "romcom"
+      ]
+    },
+    "tropes": [
+      "chaebol",
+      "cinderella",
+      "contract_romance",
+      "love_triangle"
+    ],
+    "moods": [
+      "heart_flutter",
+      "laugh_out_loud"
+    ],
+    "ending_type": "open",
+    "starter_pick": true,
+    "creators": {
+      "writers": [
+        "김은숙",
+        "강은정"
+      ],
+      "directors": [
+        "신우철",
+        "손정현"
+      ],
+      "studios": [
+        "SBS",
+        "삼화네트웍스"
+      ],
+      "cast": [
+        "박신양",
+        "김정은",
+        "이동건"
+      ],
+      "source": "original"
+    },
+    "prestige_tags": [
+      "baeksang_winner",
+      "rating_50plus",
+      "hall_of_fame"
+    ],
+    "peak_rating_pct": 57.6,
+    "awards": [
+      "백상예술대상 TV부문 대상 (김정은·박신양, 2005)",
+      "SBS 연기대상 공동 대상 (2004)"
+    ],
+    "records": [
+      "최고 시청률 57.6% 기록",
+      "'애기야 가자' 전 국민 유행어 신드롬",
+      "김은숙 작가 로맨스 신화의 출발점"
+    ],
+    "summary_ko": "파리 유학 중 가난한 한국인 여학생 태영이 재벌 2세 기주와 얽히며 펼쳐지는 신데렐라 로맨스 신드롬의 정점.",
+    "summary_en": "In Paris, a struggling Korean student becomes tangled with a cold chaebol executive, sparking one of Korea's biggest romantic phenomena.",
+    "famous_line": {
+      "ko": "애기야, 가자.",
+      "romanized": "Aegiya, gaja.",
+      "en": "Baby, let's go."
+    },
+    "related_slugs": [
+      "secret-garden-2010",
+      "goblin-2016",
+      "my-lovely-sam-soon-2005"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "8rw-jWYP0E4",
+        "title": "🔥시청률 57.6%🔥파리의 연인 결말까지! '애기야 가자' '이 안에 너 있다' 박신양-김정은 주연 전설의 로코 #명작리뷰",
+        "channel": "SBS 옛날 드라마 - 빽드",
+        "official": true
+      },
+      "ost": {
+        "id": "Bu-EaPkS6W0",
+        "title": "조성모 - 너의 곁으로 [파리의 연인 OST] [가사/Lyrics]",
+        "channel": "웅키",
+        "official": false
+      }
+    }
+  },
+  {
+    "slug": "im-sorry-i-love-you-2004",
+    "titles": {
+      "ko": "미안하다, 사랑한다",
+      "en": "I'm Sorry, I Love You",
+      "ja": "ごめん、愛してる",
+      "zh": "对不起，我爱你",
+      "es": "I'm Sorry, I Love You",
+      "ar": "أنا آسف، أنا أحبك",
+      "de": "I’m Sorry, I Love You",
+      "pt": "I'm Sorry",
+      "id": "I'm Sorry",
+      "hi": "आई एम सॉरी, आई लव यू"
+    },
+    "era": "2000s",
+    "year": 2004,
+    "end_year": 2004,
+    "network": [
+      "kbs2"
+    ],
+    "global_ott": [
+      "wavve",
+      "viki",
+      "youtube_free"
+    ],
+    "format": "miniseries",
+    "episodes": 16,
+    "avg_runtime_min": 65,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "romance",
+      "secondary": [
+        "human"
+      ],
+      "subgenres": [
+        "melodrama"
+      ]
+    },
+    "tropes": [
+      "terminal_illness",
+      "birth_secret",
+      "grief_healing",
+      "forbidden_love"
+    ],
+    "moods": [
+      "tearjerker",
+      "deep_resonance"
+    ],
+    "ending_type": "sad",
+    "starter_pick": false,
+    "creators": {
+      "writers": [
+        "이경희"
+      ],
+      "directors": [
+        "이형민"
+      ],
+      "studios": [
+        "KBS",
+        "이김프로덕션"
+      ],
+      "cast": [
+        "소지섭",
+        "임수정",
+        "정경호",
+        "서지영"
+      ],
+      "source": "original"
+    },
+    "prestige_tags": [
+      "baeksang_winner",
+      "rating_20plus",
+      "hall_of_fame"
+    ],
+    "peak_rating_pct": 29.2,
+    "awards": [
+      "백상예술대상 TV부문 남자최우수연기상 (소지섭, 2005)",
+      "KBS 연기대상 네티즌상·인기상 (2004)"
+    ],
+    "records": [
+      "'미사 폐인' 신드롬 탄생",
+      "박효신 '눈의 꽃' OST 전설",
+      "일본·중국·태국 공식 리메이크"
+    ],
+    "summary_ko": "호주에서 버려져 시한부 선고를 받은 무혁이 한국으로 돌아와 복수와 마지막 사랑 사이에서 흔들리는 한국 멜로드라마의 전설.",
+    "summary_en": "Abandoned as a child and given months to live, a hardened man returns to Korea for revenge—only to fall deeply for an innocent woman.",
+    "famous_line": {
+      "ko": "밥 먹을래, 나랑 뽀뽀할래!",
+      "romanized": "Bap meogeullae, narang ppoppohallae!",
+      "en": "Will you eat with me, or kiss me!"
+    },
+    "related_slugs": [
+      "autumn-in-my-heart-2000",
+      "winter-sonata-2002",
+      "my-mister-2018"
+    ],
+    "youtube": {
+      "ost": {
+        "id": "isUdfdszLXs",
+        "title": "박효신 - 눈의 꽃 [미안하다 사랑한다 OST] [가사/Lyrics]",
+        "channel": "웅키",
+        "official": false
+      },
+      "primary": {
+        "id": "Swvb8FXnBhI",
+        "title": "[#N년전인물모음] (2시간) 애절아련눈물뚝뚝💦💦 소지섭x임수정 2시간 모음ㅣ미안하다 사랑한다 서사 2시간 l KBS방송",
+        "channel": "KBS Drama Classic",
+        "official": true
+      }
+    }
+  },
+  {
+    "slug": "jumong-2006",
+    "titles": {
+      "ko": "주몽",
+      "en": "Jumong",
+      "ja": "朱蒙",
+      "zh": "朱蒙",
+      "es": "Jumong",
+      "ar": "جومونغ",
+      "de": "Jumong",
+      "pt": "Jumong",
+      "id": "Jumong",
+      "hi": "जुमोंग"
+    },
+    "era": "2000s",
+    "year": 2006,
+    "end_year": 2007,
+    "network": [
+      "mbc"
+    ],
+    "global_ott": [
+      "wavve",
+      "youtube_free"
+    ],
+    "format": "long_daily",
+    "episodes": 81,
+    "avg_runtime_min": 65,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "sageuk",
+      "secondary": [
+        "revenge_action"
+      ],
+      "subgenres": [
+        "authentic_sageuk"
+      ]
+    },
+    "tropes": [
+      "underdog_rise",
+      "birth_secret",
+      "palace_intrigue",
+      "bromance"
+    ],
+    "moods": [
+      "cider_thrill",
+      "deep_resonance"
+    ],
+    "ending_type": "happy",
+    "starter_pick": false,
+    "creators": {
+      "writers": [
+        "최완규",
+        "정형수"
+      ],
+      "directors": [
+        "이주환",
+        "김근홍"
+      ],
+      "studios": [
+        "초록뱀미디어",
+        "올리브나인"
+      ],
+      "cast": [
+        "송일국",
+        "한혜진",
+        "김승수",
+        "전광렬"
+      ],
+      "source": "original"
+    },
+    "prestige_tags": [
+      "baeksang_winner",
+      "rating_50plus",
+      "hall_of_fame"
+    ],
+    "peak_rating_pct": 51.9,
+    "awards": [
+      "백상예술대상 TV부문 대상 (2007)",
+      "MBC 연기대상 대상 (송일국, 2006)"
+    ],
+    "records": [
+      "최고 시청률 51.9% (35주 연속 1위)",
+      "이란·중동·동남아 시청률 80%대 한류 사극 돌풍"
+    ],
+    "summary_ko": "나약했던 왕자 주몽이 시련을 딛고 고구려를 건국하는 영웅적 성장과 소서노와의 운명적 연대를 그린 국민 사극.",
+    "summary_en": "From timid prince to legendary founder of Goguryeo, Jumong's epic journey became a massive hit from Korea to the Middle East.",
+    "famous_line": {
+      "ko": "다물군의 활시위를 당겨라!",
+      "romanized": "Damulgunui hwalsiwirul danggyeora!",
+      "en": "Draw the bows of the Damul Army!"
+    },
+    "related_slugs": [
+      "queen-seondeok-2009",
+      "jewel-in-the-palace-2003",
+      "hur-jun-1999"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "MI_3cLSkRBI",
+        "title": "[주몽] 금와왕에게 큰 뜻을 밝힌 주몽...떠나거라! (MBC061017)",
+        "channel": "옛드",
+        "official": false
+      },
+      "ost": {
+        "id": "W0QJK11-sWM",
+        "title": "하늘이여... 제발 (주몽 OST 중)",
+        "channel": "In Sooni - Topic",
+        "official": false
+      }
     }
   }
 ]
