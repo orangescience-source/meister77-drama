@@ -493,3 +493,58 @@ html[dir="rtl"] .card-play-tag { right: auto; left: 10px; }
 @media (max-width: 520px) {
   .footer-sitemap { grid-template-columns: 1fr; }
 }
+
+/* Breadcrumb · Quick Start Grid · NEW Badge */
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--muted);
+  margin: 0 0 18px;
+  padding: 9px 14px;
+  border-radius: 12px;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+}
+.breadcrumb a { color: var(--forest); }
+.breadcrumb a:hover { color: var(--carrot); text-decoration: underline; }
+.breadcrumb .bc-sep { color: var(--carrot); font-weight: 900; }
+
+.quick-start-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 22px;
+}
+.quick-start-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 13px 16px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #fffdf7 0%, #fff4d2 100%);
+  border: 1.5px solid var(--sunshine);
+  font-weight: 800;
+  font-size: 0.9rem;
+  color: var(--forest);
+  box-shadow: var(--shadow-sm);
+  transition: transform .15s, border-color .15s;
+}
+.quick-start-card:hover { transform: translateY(-2px); border-color: var(--carrot); color: var(--carrot); }
+
+.badge-new {
+  background: var(--tomato) !important;
+  color: #fff !important;
+  border-color: var(--tomato) !important;
+}
+
+@media (max-width: 900px) {
+  .quick-start-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 520px) {
+  .quick-start-grid { grid-template-columns: 1fr; }
+}

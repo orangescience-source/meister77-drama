@@ -20,6 +20,7 @@
     var moodEl = document.getElementById('movMood');
     var milEl = document.getElementById('movMillion');
     var awdEl = document.getElementById('movAward');
+    var newEl = document.getElementById('movNew');
     var cntEl = document.getElementById('movCount');
 
     var archGrid = document.getElementById('movArchiveGrid');
@@ -48,6 +49,7 @@
       var mood = moodEl ? moodEl.value : '';
       var onlyMil = milEl && milEl.checked;
       var onlyAwd = awdEl && awdEl.checked;
+      var onlyNew = newEl && newEl.checked;
 
       var list = curated.filter(function (m) {
         if (era && m.era !== era) return false;
@@ -55,6 +57,7 @@
         if (mood && (m.moods || []).indexOf(mood) < 0) return false;
         if (onlyMil && !m.million_club) return false;
         if (onlyAwd && !m.festival_award) return false;
+        if (onlyNew && Number(m.year) < 2025) return false;
         if (q) {
           var hay = [
             m.titles.ko, m.titles.en, m.titles.ja, m.titles.zh,
@@ -82,6 +85,7 @@
           (thumb ? '<img src="' + thumb + '" alt="' + esc(title) + '" loading="lazy">' : '') +
           '    <div class="card-badges">' +
           '      <span class="badge">' + m.year + '</span>' +
+          (Number(m.year) >= 2025 ? '<span class="badge badge-new">' + esc(t('badgeNew')) + '</span>' : '') +
           (m.million_club ? '<span class="badge badge-starter">10M+</span>' : '') +
           (m.festival_award ? '<span class="badge">🏆</span>' : '') +
           '    </div>' +
@@ -141,7 +145,9 @@
     }
 
     fillSelects();
-    [qEl, eraEl, genreEl, moodEl, milEl, awdEl].forEach(function (el) {
+    var sp = new URLSearchParams(window.location.search);
+    if (newEl && sp.get('new') === '1') newEl.checked = true;
+    [qEl, eraEl, genreEl, moodEl, milEl, awdEl, newEl].forEach(function (el) {
       if (el) el.addEventListener(el.tagName === 'INPUT' && el.type === 'text' ? 'input' : 'change', renderCurated);
     });
     if (archQ) archQ.addEventListener('input', function () { archShown = 24; renderArchive(); });

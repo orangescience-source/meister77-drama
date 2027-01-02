@@ -63,6 +63,7 @@
       (thumb ? '<img src="' + thumb + '" alt="' + title.replace(/"/g, '&quot;') + '" loading="lazy">' : '') +
       '    <div class="card-badges">' +
       '      <span class="badge">' + d.year + '</span>' +
+      (Number(d.year) >= 2025 ? '<span class="badge badge-new">' + window.KDramaI18n.t('badgeNew') + '</span>' : '') +
       '      <span class="badge">' + netLbl + '</span>' +
       (d.starter_pick ? '<span class="badge badge-starter">★ STARTER</span>' : '') +
       '    </div>' +
@@ -103,6 +104,7 @@
     var sourceEl = document.getElementById('fSource');
     var endingEl = document.getElementById('fEnding');
     var starterEl = document.getElementById('fStarter');
+    var newEl = document.getElementById('fNewOnly');
     var sortEl = document.getElementById('fSort');
     var resetBtn = document.getElementById('fReset');
 
@@ -113,6 +115,7 @@
     if (params.get('genre') && genreEl) genreEl.value = params.get('genre');
     if (params.get('trope') && tropeEl) tropeEl.value = params.get('trope');
     if (params.get('mood') && moodEl) moodEl.value = params.get('mood');
+    if (params.get('new') === '1' && newEl) newEl.checked = true;
 
     function populateOptions() {
       var lang = window.KDramaI18n.getLang();
@@ -144,6 +147,7 @@
       var source = sourceEl ? sourceEl.value : '';
       var ending = endingEl ? endingEl.value : '';
       var starter = starterEl ? starterEl.checked : false;
+      var onlyNew = newEl ? newEl.checked : false;
       var sort = sortEl ? sortEl.value : 'popular';
 
       var aliasMap = (data.actor_aliases && data.actor_aliases.aliases) || {};
@@ -166,6 +170,7 @@
         if (source && d.creators.source !== source) return false;
         if (ending && d.ending_type !== ending) return false;
         if (starter && !d.starter_pick) return false;
+        if (onlyNew && Number(d.year) < 2025) return false;
         if (q) {
           var hay = [
             d.titles.ko, d.titles.en, d.titles.ja, d.titles.zh,
@@ -195,7 +200,7 @@
     populateOptions();
     apply();
 
-    [qEl, eraEl, netEl, genreEl, tropeEl, moodEl, sourceEl, endingEl, starterEl, sortEl].forEach(function (el) {
+    [qEl, eraEl, netEl, genreEl, tropeEl, moodEl, sourceEl, endingEl, starterEl, newEl, sortEl].forEach(function (el) {
       if (!el) return;
       el.addEventListener(el.tagName === 'INPUT' && el.type === 'text' ? 'input' : 'change', apply);
     });
@@ -203,6 +208,7 @@
       resetBtn.addEventListener('click', function () {
         [qEl, eraEl, netEl, genreEl, tropeEl, moodEl, sourceEl, endingEl].forEach(function (el) { if (el) el.value = ''; });
         if (starterEl) starterEl.checked = false;
+        if (newEl) newEl.checked = false;
         apply();
       });
     }

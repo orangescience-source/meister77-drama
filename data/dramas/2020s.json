@@ -110,7 +110,8 @@
     "records": [
       "넷플릭스 최초의 한국 오리지널 시리즈",
       "전 세계 'K-좀비' 및 조선 갓 문화 열풍"
-    ]
+    ],
+    "official_url": "https://www.netflix.com/kr/"
   },
   {
     "slug": "hospital-playlist-2020",
@@ -226,7 +227,8 @@
     ],
     "records": [
       "시즌 1·2 연속 넷플릭스 글로벌 비영어 TV TOP 10 진입"
-    ]
+    ],
+    "official_url": "https://tvn.cjenm.com/"
   },
   {
     "slug": "squid-game-2021",
@@ -343,7 +345,8 @@
     "records": [
       "넷플릭스 역대 전 세계 시청 시간·시청 수 사상 1위 (94개국 1위)",
       "글로벌 K-콘텐츠 역사를 바꾼 신드롬"
-    ]
+    ],
+    "official_url": "https://www.netflix.com/kr/"
   },
   {
     "slug": "extraordinary-attorney-woo-2022",
@@ -457,7 +460,8 @@
     "records": [
       "0.9%에서 17.5%로 19배 상승(ENA 역대 최고)",
       "넷플릭스 글로벌 비영어 TV 7주 1위"
-    ]
+    ],
+    "official_url": "https://ena.skylifetv.co.kr/"
   },
   {
     "slug": "the-glory-2022",
@@ -573,7 +577,8 @@
     ],
     "records": [
       "넷플릭스 글로벌 비영어 TV 부문 1위 (공개 3일 만에 1억 2,400만 시간 시청)"
-    ]
+    ],
+    "official_url": "https://www.netflix.com/kr/"
   },
   {
     "slug": "moving-2023",
@@ -690,7 +695,8 @@
     ],
     "records": [
       "디즈니+ · 훌루(Hulu) 전 세계 한국 오리지널 역대 최다 시청 1위"
-    ]
+    ],
+    "official_url": "https://www.disneyplus.com/ko-kr"
   },
   {
     "slug": "lovely-runner-2024",
@@ -807,7 +813,8 @@
     "records": [
       "라쿠텐 비키(Viki) 130여 개국 1위",
       "극중 밴드 이클립스 '소나기' 미국 빌보드 글로벌 200 차트 진입"
-    ]
+    ],
+    "official_url": "https://tvn.cjenm.com/"
   },
   {
     "slug": "queen-of-tears-2024",
@@ -925,7 +932,8 @@
     "records": [
       "tvN 역대 최고 시청률 24.9% 경신",
       "넷플릭스 글로벌 비영어 TV 15주 연속 TOP 10 · 누적 6억 8천만 시간+"
-    ]
+    ],
+    "official_url": "https://tvn.cjenm.com/"
   },
   {
     "slug": "when-life-gives-you-tangerines-2025",
@@ -1041,7 +1049,8 @@
     "records": [
       "넷플릭스 글로벌 비영어 TV 1위 달성",
       "IMDb 평점 9.2+ 글로벌 극찬"
-    ]
+    ],
+    "official_url": "https://www.netflix.com/kr/"
   },
   {
     "slug": "itaewon-class-2020",
@@ -1157,7 +1166,8 @@
       "episode1_free": null,
       "highlight": null,
       "behind": null
-    }
+    },
+    "official_url": "https://tv.jtbc.co.kr/"
   },
   {
     "slug": "vincenzo-2021",
@@ -1272,7 +1282,8 @@
       "episode1_free": null,
       "highlight": null,
       "behind": null
-    }
+    },
+    "official_url": "https://tvn.cjenm.com/"
   },
   {
     "slug": "hometown-cha-cha-cha-2021",
@@ -1386,7 +1397,8 @@
       "episode1_free": null,
       "highlight": null,
       "behind": null
-    }
+    },
+    "official_url": "https://tvn.cjenm.com/"
   },
   {
     "slug": "all-of-us-are-dead-2022",
@@ -1503,7 +1515,8 @@
       "episode1_free": null,
       "highlight": null,
       "behind": null
-    }
+    },
+    "official_url": "https://www.netflix.com/kr/"
   },
   {
     "slug": "twenty-five-twenty-one-2022",
@@ -1620,7 +1633,8 @@
       "episode1_free": null,
       "highlight": null,
       "behind": null
-    }
+    },
+    "official_url": "https://tvn.cjenm.com/"
   },
   {
     "slug": "business-proposal-2022",
@@ -1733,7 +1747,8 @@
       "episode1_free": null,
       "highlight": null,
       "behind": null
-    }
+    },
+    "official_url": "https://programs.sbs.co.kr/"
   },
   {
     "slug": "my-liberation-notes-2022",
@@ -1849,7 +1864,8 @@
       "episode1_free": null,
       "highlight": null,
       "behind": null
-    }
+    },
+    "official_url": "https://tv.jtbc.co.kr/"
   },
   {
     "slug": "alchemy-of-souls-2022",
@@ -1965,7 +1981,8 @@
       "episode1_free": null,
       "highlight": null,
       "behind": null
-    }
+    },
+    "official_url": "https://tvn.cjenm.com/"
   },
   {
     "slug": "reborn-rich-2022",
@@ -2083,7 +2100,8 @@
       "episode1_free": null,
       "highlight": null,
       "behind": null
-    }
+    },
+    "official_url": "https://tv.jtbc.co.kr/"
   },
   {
     "slug": "sweet-home-2020",
@@ -2193,7 +2211,8 @@
         "channel": "Netflix Korea 넷플릭스 코리아",
         "official": true
       }
-    }
+    },
+    "official_url": "https://www.netflix.com/kr/"
   },
   {
     "slug": "dp-2021",
@@ -2304,7 +2323,8 @@
         "channel": "Charmant샤르망",
         "official": false
       }
-    }
+    },
+    "official_url": "https://www.netflix.com/kr/"
   },
   {
     "slug": "my-dearest-2023",
@@ -2416,7 +2436,8 @@
         "channel": "SUPER SOUND Bugs!",
         "official": true
       }
-    }
+    },
+    "official_url": "https://www.imbc.com/"
   },
   {
     "slug": "the-good-bad-mother-2023",
@@ -2525,7 +2546,8 @@
         "channel": "ASSA KARAOKE MAGICSING",
         "official": false
       }
-    }
+    },
+    "official_url": "https://tv.jtbc.co.kr/"
   },
   {
     "slug": "marry-my-husband-2024",
@@ -2635,7 +2657,8 @@
         "channel": "tvN DRAMA",
         "official": true
       }
-    }
+    },
+    "official_url": "https://tvn.cjenm.com/"
   },
   {
     "slug": "the-trauma-code-2025",
@@ -2745,6 +2768,537 @@
         "channel": "Starlight Music",
         "official": false
       }
-    }
+    },
+    "official_url": "https://www.netflix.com/kr/"
+  },
+  {
+    "slug": "can-this-love-be-translated-2026",
+    "titles": {
+      "ko": "이 사랑 통역 되나요?",
+      "en": "Can This Love Be Translated?",
+      "ja": "恋の通訳、できますか？",
+      "zh": "这爱情可以翻译吗？",
+      "es": "¿Cómo se traduce este amor?",
+      "ar": "هل يمكن ترجمة هذا الحب؟",
+      "de": "Kann man diese Liebe übersetzen?",
+      "pt": "O Amor Pode Ser Traduzido?",
+      "id": "Can This Love Be Translated?",
+      "hi": "कैन दिस लव बी ट्रांसलेटेड?"
+    },
+    "era": "2020s",
+    "year": 2026,
+    "end_year": 2026,
+    "network": [
+      "netflix"
+    ],
+    "global_ott": [
+      "netflix"
+    ],
+    "format": "miniseries",
+    "episodes": 12,
+    "avg_runtime_min": 60,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "romance",
+      "secondary": [
+        "comedy"
+      ],
+      "subgenres": [
+        "romcom",
+        "office_romance"
+      ]
+    },
+    "tropes": [
+      "enemies_to_lovers",
+      "fish_out_of_water",
+      "cold_lead_warm_heart"
+    ],
+    "moods": [
+      "heart_flutter",
+      "laugh_out_loud"
+    ],
+    "ending_type": "happy",
+    "starter_pick": true,
+    "creators": {
+      "writers": [
+        "홍정은",
+        "홍미란"
+      ],
+      "directors": [
+        "유영은"
+      ],
+      "studios": [
+        "이매지너스",
+        "트리스튜디오"
+      ],
+      "cast": [
+        "김선호",
+        "고윤정",
+        "후쿠시 소타"
+      ],
+      "source": "original"
+    },
+    "prestige_tags": [
+      "netflix_top10"
+    ],
+    "peak_rating_pct": null,
+    "awards": [
+      "2026 넷플릭스 글로벌 비영어권 TV TOP 10 상위권 흥행"
+    ],
+    "records": [
+      "홍자매 작가 × 김선호 × 고윤정 글로벌 로맨틱 코미디"
+    ],
+    "summary_ko": "다중언어 통역사 주호진이 글로벌 톱스타 차무희의 전담 통역을 맡게 되면서 언어와 감정의 장벽을 넘어 펼쳐지는 예측 불허 로맨틱 코미디.",
+    "summary_en": "A multilingual interpreter becomes the personal translator for a global top star, sparking an unpredictable romance across cultures.",
+    "famous_line": {
+      "ko": "당신의 마음은 어떤 언어로 번역해야 하나요?",
+      "romanized": "Dangsinui maeumeun eotteon eoneoro beonyeokhaeya hanayo?",
+      "en": "What language translates your heart?"
+    },
+    "related_slugs": [
+      "hotel-del-luna-2019",
+      "alchemy-of-souls-2022",
+      "hometown-cha-cha-cha-2021"
+    ],
+    "youtube": {
+      "ost": {
+        "id": "hIS22P9SUQY",
+        "title": "𝗣𝗹𝗮𝘆𝗹𝗶𝘀𝘁ㅣ'이 사랑 통역 되나요?' OST (Can This Love Be Translated?, 2026)",
+        "channel": "드플리 Drama Playlist",
+        "official": false
+      },
+      "primary": {
+        "id": "IIHQ1Z2yu80",
+        "title": "이 사랑 통역 되나요? | 공식 예고편 | 넷플릭스",
+        "channel": "Netflix Korea 넷플릭스 코리아",
+        "official": true
+      }
+    },
+    "official_url": "https://www.netflix.com/kr/"
+  },
+  {
+    "slug": "the-wonderfools-2026",
+    "titles": {
+      "ko": "원더풀스",
+      "en": "The Wonderfools",
+      "ja": "ワンダフルズ",
+      "zh": "超能傻瓜们",
+      "es": "Los Maravillosos",
+      "ar": "المذهلون",
+      "de": "The Wonderfools",
+      "pt": "The Wonderfools",
+      "id": "The Wonderfools",
+      "hi": "द वंडरफूल्स"
+    },
+    "era": "2020s",
+    "year": 2026,
+    "end_year": 2026,
+    "network": [
+      "netflix"
+    ],
+    "global_ott": [
+      "netflix"
+    ],
+    "format": "miniseries",
+    "episodes": 12,
+    "avg_runtime_min": 60,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "fantasy",
+      "secondary": [
+        "comedy",
+        "revenge_action"
+      ],
+      "subgenres": [
+        "superpower",
+        "buddy_comedy"
+      ]
+    },
+    "tropes": [
+      "found_family",
+      "nostalgia_retro",
+      "underdog_rise"
+    ],
+    "moods": [
+      "laugh_out_loud",
+      "cider_thrill"
+    ],
+    "ending_type": "happy",
+    "starter_pick": true,
+    "creators": {
+      "writers": [
+        "허다중"
+      ],
+      "directors": [
+        "유인식"
+      ],
+      "studios": [
+        "낭만크루",
+        "카카오엔터테인먼트"
+      ],
+      "cast": [
+        "박은빈",
+        "차은우",
+        "김해숙",
+        "손현주"
+      ],
+      "source": "original"
+    },
+    "prestige_tags": [
+      "netflix_top10"
+    ],
+    "peak_rating_pct": null,
+    "awards": [
+      "2026 넷플릭스 글로벌 화제작"
+    ],
+    "records": [
+      "유인식 감독 × 박은빈('이상한 변호사 우영우') 재회작"
+    ],
+    "summary_ko": "종말론이 득세하던 1999년, 뜻밖의 사고로 초능력을 얻게 된 허당 동네 이웃들이 해성시의 평화를 위협하는 빌런에 맞서는 코믹 액션 어드벤처.",
+    "summary_en": "In 1999, quirky small-town neighbors unexpectedly gain flawed superpowers and band together to protect their city from villains.",
+    "famous_line": {
+      "ko": "초능력이 완벽할 필요는 없잖아!",
+      "romanized": "Choneungnyeogi wanbyeokhal piryoneun eopjana!",
+      "en": "Superpowers don't have to be perfect!"
+    },
+    "related_slugs": [
+      "extraordinary-attorney-woo-2022",
+      "moving-2023",
+      "strong-woman-do-bong-soon-2017"
+    ],
+    "youtube": {
+      "ost": {
+        "id": "_tZ7jDSI8a4",
+        "title": "원더풀스 | 공식 예고편 | 넷플릭스",
+        "channel": "Netflix Korea 넷플릭스 코리아",
+        "official": true
+      },
+      "primary": {
+        "id": "_tZ7jDSI8a4",
+        "title": "원더풀스 | 공식 예고편 | 넷플릭스",
+        "channel": "Netflix Korea 넷플릭스 코리아",
+        "official": true
+      }
+    },
+    "official_url": "https://www.netflix.com/kr/"
+  },
+  {
+    "slug": "get-schooled-2026",
+    "titles": {
+      "ko": "참교육",
+      "en": "Get Schooled",
+      "ja": "真の教育",
+      "zh": "真教育",
+      "es": "Educación real",
+      "ar": "التعليم الحقيقي",
+      "de": "Get Schooled",
+      "pt": "Lição Real",
+      "id": "Get Schooled",
+      "hi": "गेट स्कूल्ड"
+    },
+    "era": "2020s",
+    "year": 2026,
+    "end_year": 2026,
+    "network": [
+      "netflix"
+    ],
+    "global_ott": [
+      "netflix"
+    ],
+    "format": "short_series",
+    "episodes": 8,
+    "avg_runtime_min": 55,
+    "status": "completed",
+    "rating": "19+",
+    "genres": {
+      "primary": "revenge_action",
+      "secondary": [
+        "youth",
+        "thriller"
+      ],
+      "subgenres": [
+        "cider_revenge",
+        "school_revenge"
+      ]
+    },
+    "tropes": [
+      "school_bullying",
+      "corruption_fight",
+      "mastermind_revenge"
+    ],
+    "moods": [
+      "cider_thrill",
+      "edge_of_seat"
+    ],
+    "ending_type": "happy",
+    "starter_pick": true,
+    "creators": {
+      "writers": [
+        "이남규"
+      ],
+      "directors": [
+        "홍종찬"
+      ],
+      "studios": [
+        "스튜디오드래곤",
+        "지티스트"
+      ],
+      "cast": [
+        "김무열",
+        "이성민",
+        "진기주",
+        "표지훈"
+      ],
+      "source": "webtoon"
+    },
+    "prestige_tags": [
+      "netflix_top10"
+    ],
+    "peak_rating_pct": null,
+    "awards": [
+      "2026 넷플릭스 글로벌 비영어권 TV 차트 상위권"
+    ],
+    "records": [
+      "인기 네이버 웹툰 실사화 · 사이다 학원 액션 화제작"
+    ],
+    "summary_ko": "교권 추락과 학교 폭력으로 무너진 교실을 바로잡기 위해 신설된 교권보호국 감독관들이 현장에 직접 투입되어 응징에 나서는 통쾌한 액션 스릴러.",
+    "summary_en": "Special inspectors from a newly created education authority step into lawless classrooms to deliver uncompromising justice.",
+    "famous_line": {
+      "ko": "오늘부터 참교육 시작합니다.",
+      "romanized": "Oneulbuteo chamgyoyuk sijakhamnida.",
+      "en": "Class is officially in session."
+    },
+    "related_slugs": [
+      "the-glory-2022",
+      "vincenzo-2021",
+      "dp-2021"
+    ],
+    "youtube": {
+      "ost": {
+        "id": "GOKCsWvb2ec",
+        "title": "의대가 그렇게 좋으면 직접 가세요 | 참교육 | 넷플릭스",
+        "channel": "Netflix Korea 넷플릭스 코리아",
+        "official": true
+      },
+      "primary": {
+        "id": "08C7wXGMM-Q",
+        "title": "참교육 | 공식 예고편 | 넷플릭스",
+        "channel": "Netflix Korea 넷플릭스 코리아",
+        "official": true
+      }
+    },
+    "official_url": "https://www.netflix.com/kr/"
+  },
+  {
+    "slug": "east-palace-2026",
+    "titles": {
+      "ko": "동궁",
+      "en": "East Palace",
+      "ja": "東宮",
+      "zh": "东宫",
+      "es": "El Palacio del Este",
+      "ar": "القصر الشرقي",
+      "de": "East Palace",
+      "pt": "Palácio do Leste",
+      "id": "East Palace",
+      "hi": "ईस्ट पैलेस"
+    },
+    "era": "2020s",
+    "year": 2026,
+    "end_year": 2026,
+    "network": [
+      "netflix"
+    ],
+    "global_ott": [
+      "netflix"
+    ],
+    "format": "short_series",
+    "episodes": 8,
+    "avg_runtime_min": 55,
+    "status": "completed",
+    "rating": "15+",
+    "genres": {
+      "primary": "sageuk",
+      "secondary": [
+        "horror",
+        "fantasy"
+      ],
+      "subgenres": [
+        "fantasy_sageuk",
+        "exorcism_shaman"
+      ]
+    },
+    "tropes": [
+      "palace_intrigue",
+      "hidden_identity",
+      "whodunit_mystery"
+    ],
+    "moods": [
+      "edge_of_seat",
+      "dark_intense"
+    ],
+    "ending_type": "open",
+    "starter_pick": true,
+    "creators": {
+      "writers": [
+        "권소라",
+        "서재원"
+      ],
+      "directors": [
+        "최정규"
+      ],
+      "studios": [
+        "쇼러너스",
+        "이매지너스"
+      ],
+      "cast": [
+        "남주혁",
+        "노윤서",
+        "조승우"
+      ],
+      "source": "original"
+    },
+    "prestige_tags": [
+      "netflix_top10"
+    ],
+    "peak_rating_pct": null,
+    "awards": [
+      "2026 넷플릭스 K-오컬트 사극 화제작"
+    ],
+    "records": [
+      "남주혁·노윤서·조승우 조합의 미스터리 궁중 오컬트"
+    ],
+    "summary_ko": "귀(鬼)의 세계를 넘나드는 능력을 지닌 구천과 비밀을 품은 궁녀 생강이 왕의 부름을 받아 동궁에 깃든 기괴한 저주를 파헤치는 미스터리 사극.",
+    "summary_en": "A ghost-slayer who crosses into the spirit realm and a secretive court lady are summoned to uncover the dark curse haunting the Crown Prince's palace.",
+    "famous_line": {
+      "ko": "저주받은 궁궐의 문이 열렸다.",
+      "romanized": "Jeojubadeun gunggwolui muni yeollyeotda.",
+      "en": "The gates of the cursed palace have opened."
+    },
+    "related_slugs": [
+      "kingdom-2019",
+      "alchemy-of-souls-2022",
+      "stranger-2017"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "kF9fNYN00WQ",
+        "title": "동궁 | 공식 예고편 | 넷플릭스",
+        "channel": "Netflix Korea 넷플릭스 코리아",
+        "official": true
+      },
+      "ost": {
+        "id": "kF9fNYN00WQ",
+        "title": "동궁 | 공식 예고편 | 넷플릭스",
+        "channel": "Netflix Korea 넷플릭스 코리아",
+        "official": true
+      }
+    },
+    "official_url": "https://www.netflix.com/kr/"
+  },
+  {
+    "slug": "the-art-of-sarah-2026",
+    "titles": {
+      "ko": "레이디 두아",
+      "en": "The Art of Sarah",
+      "ja": "レディ・ドゥア",
+      "zh": "莎拉的真伪人生",
+      "es": "El arte de Sarah",
+      "ar": "فن سارة",
+      "de": "Die Kunst der Sarah",
+      "pt": "A Arte de Sarah",
+      "id": "The Art of Sarah",
+      "hi": "द आर्ट ऑफ़ सारा"
+    },
+    "era": "2020s",
+    "year": 2026,
+    "end_year": 2026,
+    "network": [
+      "netflix"
+    ],
+    "global_ott": [
+      "netflix"
+    ],
+    "format": "short_series",
+    "episodes": 8,
+    "avg_runtime_min": 55,
+    "status": "completed",
+    "rating": "19+",
+    "genres": {
+      "primary": "thriller",
+      "secondary": [
+        "human"
+      ],
+      "subgenres": [
+        "psychological",
+        "legal_crime"
+      ]
+    },
+    "tropes": [
+      "hidden_identity",
+      "whodunit_mystery",
+      "twist_ending"
+    ],
+    "moods": [
+      "edge_of_seat",
+      "dark_intense"
+    ],
+    "ending_type": "bittersweet",
+    "starter_pick": true,
+    "creators": {
+      "writers": [
+        "추송연"
+      ],
+      "directors": [
+        "김진민"
+      ],
+      "studios": [
+        "SLL"
+      ],
+      "cast": [
+        "신혜선",
+        "이준혁"
+      ],
+      "source": "original"
+    },
+    "prestige_tags": [
+      "netflix_top10"
+    ],
+    "peak_rating_pct": null,
+    "awards": [
+      "2026 넷플릭스 미스터리 스릴러 글로벌 TOP 10"
+    ],
+    "records": [
+      "신혜선 × 이준혁('비밀의 숲' 이후 재회) 심리 추적극"
+    ],
+    "summary_ko": "가짜일지라도 명품이 되고 싶었던 여자 사라 킴과, 그녀의 진짜 정체와 욕망을 끝까지 파헤치는 형사 무경의 치밀한 심리 추적 스릴러.",
+    "summary_en": "A relentless detective investigates the mysterious identity of a woman who built a luxury empire on lies.",
+    "famous_line": {
+      "ko": "진짜와 구별할 수 없다면, 그것도 진짜 아닐까요?",
+      "romanized": "Jinjjawa gubyeolhal su eopdamyeon, geugeotdo jinjja anilkkayo?",
+      "en": "If you cannot tell it apart from the real thing, isn't it real too?"
+    },
+    "related_slugs": [
+      "stranger-2017",
+      "the-glory-2022",
+      "sky-castle-2018"
+    ],
+    "youtube": {
+      "primary": {
+        "id": "aPNZNcBIWNw",
+        "title": "레이디 두아 | 공식 예고편 | 넷플릭스",
+        "channel": "Netflix Korea 넷플릭스 코리아",
+        "official": true
+      },
+      "ost": {
+        "id": "aPNZNcBIWNw",
+        "title": "레이디 두아 | 공식 예고편 | 넷플릭스",
+        "channel": "Netflix Korea 넷플릭스 코리아",
+        "official": true
+      }
+    },
+    "official_url": "https://www.netflix.com/kr/"
   }
 ]

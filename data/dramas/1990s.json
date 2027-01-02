@@ -113,7 +113,8 @@
     "records": [
       "최고 시청률 64.5% (역대 한국 드라마 Top 3)",
       "'귀가시계' 신드롬 탄생"
-    ]
+    ],
+    "official_url": "https://programs.sbs.co.kr/"
   },
   {
     "slug": "first-love-1996",
@@ -224,7 +225,8 @@
     ],
     "records": [
       "역대 한국 드라마 사상 최고 시청률 65.8% (불멸의 1위 기록)"
-    ]
+    ],
+    "official_url": "https://program.kbs.co.kr/"
   },
   {
     "slug": "star-in-my-heart-1997",
@@ -337,7 +339,8 @@
     "records": [
       "최고 시청률 49.3%",
       "중화권 1세대 한류 폭발의 기폭제"
-    ]
+    ],
+    "official_url": "https://www.imbc.com/"
   },
   {
     "slug": "soonpoong-clinic-1998",
@@ -449,7 +452,8 @@
     "records": [
       "총 682부작 최장수 레전드 시트콤",
       "유튜브 누적 수억 뷰 역주행 클래식"
-    ]
+    ],
+    "official_url": "https://programs.sbs.co.kr/"
   },
   {
     "slug": "hur-jun-1999",
@@ -563,7 +567,8 @@
     "records": [
       "역대 사극 최고 시청률 64.8%",
       "아시아·중동권 한류 사극 열풍"
-    ]
+    ],
+    "official_url": "https://www.imbc.com/"
   },
   {
     "slug": "eyes-of-dawn-1991",
@@ -674,7 +679,8 @@
         "channel": "MBCentertainment",
         "official": true
       }
-    }
+    },
+    "official_url": "https://www.imbc.com/"
   },
   {
     "slug": "jealousy-1992",
@@ -781,6 +787,7 @@
         "channel": "RIAK OFFICIAL",
         "official": false
       }
-    }
+    },
+    "official_url": "https://www.imbc.com/"
   }
 ]

@@ -28,7 +28,7 @@ window.KDRAMA_DICT = {
       prevVideo: '← 이전 드라마', nextVideo: '다음 드라마 →', openDetail: '상세 페이지 보기 →',
       footerNote: 'K-DRAMA FOREST · 모든 영상은 유튜브 공식 임베드로 재생되며 저작권은 각 권리사에 있습니다.',
       // Forest
-      forestTitle: '한눈에 보는 한국 드라마의 숲', forestSub: '개별 작품(나무)을 넘어 한국 드라마 60년 4,857편의 시대 흐름·장르 생태계·거장 계보·전 세계 확산 지도를 한 화면에서 조망합니다.',
+      forestTitle: '한눈에 보는 한국 드라마의 숲', forestSub: '개별 작품(나무)을 넘어 한국 드라마 60년 전수 아카이브의 시대 흐름·장르 생태계·거장 계보·전 세계 확산 지도를 한 화면에서 조망합니다.',
       forestKpi1: '한국 드라마 전수 아카이브 (1960s~현재)', forestKpi2: '다차원 취향 분류 체계', forestKpi3: '글로벌 언어 + 아랍어 RTL 지원', forestKpi4: '실시간 넷플릭스 공식 차트 연동',
       forestSec1: '1. ⛰️ 한국 드라마 60년 시대별 스카이라인 (클릭해 시대별 명작 보기)', forestSec1Sub: '각 시대 막대를 누르면 그 시대를 대표하는 명작과 유튜브 링크가 바로 펼쳐집니다.',
       forestSec2: '2. 🎨 12대장르 · 8감정 톤 취향 생태계', forestSec2Mood: '감정 톤 숲 (클릭 시 해당 분위기 작품만 필터링):',
@@ -42,7 +42,7 @@ window.KDRAMA_DICT = {
       prefIdleMsg: '💡 위에서 좋아하는 감정 톤이나 장르를 클릭하면 내 취향에 딱 맞게 바뀝니다!',
       matchBadge: '✨ {pct}% 일치', reasonSuffix: '취향', reasonDefault: '입문 인기 추천',
       // Archive
-      archTitle: '한국 드라마 전수 아카이브 (1960s ~ 최신작)', archSearchPh: '드라마 제목(한/영/일/중) · 연도 · 키워드 검색 (4,800편+)',
+      archTitle: '한국 드라마 전수 아카이브 (1960s ~ 최신작)', archSearchPh: '드라마 제목(한/영/일/중) · 연도 · 키워드 검색',
       archUpdated: '최근 자동 동기화: {date} · 총 {total}편 (1960s~최신작)', archCount: '검색 결과 {n}편 / 전체 {total}편',
       archLoadMore: '더 보기 ({shown} / {total}편)', archCuratedBadge: '★ 정밀 9블록', archLangs: '🌍 {n}개국 등재',
       archBtnDetail: '상세·예고편 →', archBtnYt: '▶ 유튜브 영상', archBtnOst: '🎵 OST', archBtnWiki: '📖 전체설명', archYearUnknown: '연도미상',
@@ -100,10 +100,12 @@ window.KDRAMA_DICT = {
       moviesSearchPh: '영화 제목·감독·배우·제작사 검색 (예: 기생충, 봉준호, 마동석)', moviesMillionOnly: '🔥 천만 영화만 보기', moviesAwardOnly: '🏆 국제영화제 수상작만',
       moviesArchiveTitle: '🗄️ 한국 영화 전수 아카이브 (Wikidata)', moviesArchiveSub: '고전부터 최신작까지 한국 영화 전체 목록을 검색하고 유튜브·위키로 바로 이동하세요.',
       secMoviesHome: '🎬 한국 영화 대표 명작 미리보기', secMoviesHomeSub: 'K-드라마와 함께 세계를 뒤흔든 한국 영화(K-FILM) 명작 4선을 먼저 만나보세요.',
-      kpiMovies: '한국 영화 정밀 · 전수 아카이브', lblRuntime: '상영 시간', lblAdmissions: '누적 관객', lblDirectorSingle: '감독'
+      kpiMovies: '한국 영화 정밀 · 전수 아카이브', lblRuntime: '상영 시간', lblAdmissions: '누적 관객', lblDirectorSingle: '감독',
+      fNewOnly: '🆕 2025~2026 최신 신작만', moviesNewOnly: '🆕 2025~2026 최신 영화만', badgeNew: '🆕 NEW', lblOfficialSource: '공식 출처',
+      qsTitle: '⚡ 목적별 빠른 시작', qsNewDrama: '🆕 2025~2026 신작 드라마', qsNewMovie: '🎬 2025~2026 최신 한국 영화', qsRoulette: '🎲 3초 취향 룰렛 돌리기', qsMyNote: '📝 내 OTT 구독·감상 노트', bcHome: '총괄 홈'
     },
     en: {
-      navHome: 'Home', navForest: 'Drama Forest', navCatalog: '8-Axis DB', navArchive: 'All 4,800+', navRankings: 'Rankings', navTheater: 'YT Theater', navCourses: 'Courses', navEras: 'Timeline', navGlossary: 'Glossary', navMe: 'My Notes',
+      navHome: 'Home', navForest: 'Drama Forest', navCatalog: '8-Axis DB', navArchive: 'Full Archive', navRankings: 'Rankings', navTheater: 'YT Theater', navCourses: 'Courses', navEras: 'Timeline', navGlossary: 'Glossary', navMe: 'My Notes',
       navLegal: 'Copyright & Licenses', navTerms: 'Terms & Takedown', navPrivacy: 'Privacy Policy',
       heroPill: '🎬 Free · No Login · 10 Languages · 8-Axis Taxonomy · Official YouTube',
       heroTitle: 'Every Korean Drama,<br>Explored by <em>8 Axes & Video</em>',
@@ -128,7 +130,7 @@ window.KDRAMA_DICT = {
       theaterTitle: 'Official YouTube Theater', theaterSub: 'Flip through official trailers and iconic OSTs to discover your next K-Drama.',
       prevVideo: '← Previous', nextVideo: 'Next →', openDetail: 'Open Full Page →',
       footerNote: 'K-DRAMA FOREST · All videos stream via official YouTube embeds.',
-      forestTitle: 'The Complete Forest of Korean Drama', forestSub: 'Zoom out from single titles to see the entire 60-year forest of 4,857 Korean dramas—eras, genres, master creators, and global reach.',
+      forestTitle: 'The Complete Forest of Korean Drama', forestSub: 'Zoom out from single titles to see the entire 60-year Korean drama archive—eras, genres, master creators, and global reach.',
       forestKpi1: 'Complete K-Drama Archive (1960s–Now)', forestKpi2: 'Multi-Faceted Taxonomy', forestKpi3: 'Global Languages + Arabic RTL', forestKpi4: 'Official Netflix Country Charts',
       forestSec1: '1. ⛰️ 60-Year K-Drama Era Skyline (Click to Explore)', forestSec1Sub: 'Click any era bar to inspect its landmark titles and official YouTube links.',
       forestSec2: '2. 🎨 12 Genres & 8 Moods Ecosystem', forestSec2Mood: 'Mood Forest (Click to filter matching titles):',
@@ -140,7 +142,7 @@ window.KDRAMA_DICT = {
       prefActiveMsg: '🎯 Personalized using your selected interests and local watch history.',
       prefIdleMsg: '💡 Click moods or genres above to tailor recommendations instantly!',
       matchBadge: '✨ {pct}% Match', reasonSuffix: 'Taste', reasonDefault: 'Popular Starter Pick',
-      archTitle: 'Complete Korean Drama Archive (1960s – Present)', archSearchPh: 'Search title, year, or keyword across 4,800+ dramas',
+      archTitle: 'Complete Korean Drama Archive (1960s – Present)', archSearchPh: 'Search title, year, or keyword across the full archive',
       archUpdated: 'Last auto-sync: {date} · Total {total} titles (1960s–Now)', archCount: '{n} results / {total} total',
       archLoadMore: 'Load More ({shown} / {total})', archCuratedBadge: '★ Curated 9-Block', archLangs: '🌍 {n} Wikis',
       archBtnDetail: 'Details & Trailer →', archBtnYt: '▶ YouTube', archBtnOst: '🎵 OST', archBtnWiki: '📖 Full Info', archYearUnknown: 'Year N/A',
@@ -195,10 +197,12 @@ window.KDRAMA_DICT = {
       moviesSearchPh: 'Search movie title, director, cast, studio (e.g. Parasite, Bong Joon-ho)', moviesMillionOnly: '🔥 10M+ Admissions Only', moviesAwardOnly: '🏆 Festival Winners Only',
       moviesArchiveTitle: '🗄️ Complete Korean Film Archive (Wikidata)', moviesArchiveSub: 'Search Korean films from classics to latest releases with instant YouTube & Wiki links.',
       secMoviesHome: '🎬 Featured Korean Cinema (K-FILM)', secMoviesHomeSub: 'Explore 4 landmark Korean films alongside our K-Drama collection.',
-      kpiMovies: 'K-Film Curated & Full Archive', lblRuntime: 'Runtime', lblAdmissions: 'Admissions', lblDirectorSingle: 'Director'
+      kpiMovies: 'K-Film Curated & Full Archive', lblRuntime: 'Runtime', lblAdmissions: 'Admissions', lblDirectorSingle: 'Director',
+      fNewOnly: '🆕 2025–2026 New Releases Only', moviesNewOnly: '🆕 2025–2026 New Films Only', badgeNew: '🆕 NEW', lblOfficialSource: 'Official Source',
+      qsTitle: '⚡ Quick Start by Goal', qsNewDrama: '🆕 2025–2026 New Dramas', qsNewMovie: '🎬 2025–2026 New K-Films', qsRoulette: '🎲 Spin 3s Roulette', qsMyNote: '📝 My OTT & Drama Notes', bcHome: 'Home'
     },
     ja: {
-      navHome: 'ホーム', navForest: 'ドラマの森', navCatalog: '8軸図鑑', navArchive: '全4,800作+', navRankings: '世界順位', navTheater: 'YTシアター', navCourses: 'おすすめコース', navEras: '年代史', navGlossary: '用語辞典', navMe: 'マイノート',
+      navHome: 'ホーム', navForest: 'ドラマの森', navCatalog: '8軸図鑑', navArchive: '全作品アーカイブ', navRankings: '世界順位', navTheater: 'YTシアター', navCourses: 'おすすめコース', navEras: '年代史', navGlossary: '用語辞典', navMe: 'マイノート',
       navLegal: '著作権・ライセンス', navTerms: '利用規約・削除要請', navPrivacy: 'プライバシーポリシー',
       heroPill: '🎬 無料 · ログイン不要 · 10言語 · 8軸分類 · 公式YouTube動画',
       heroTitle: '韓国ドラマのすべてを、<br><em>8軸分類と公式動画</em>で探す',
@@ -223,7 +227,7 @@ window.KDRAMA_DICT = {
       theaterTitle: '公式YouTubeシアター', theaterSub: '公式予告編と名曲OSTを連続再生して次の推しドラマを発見。',
       prevVideo: '← 前の作品', nextVideo: '次の作品 →', openDetail: '作品詳細へ →',
       footerNote: 'K-DRAMA FOREST · 動画はすべてYouTube公式埋め込みで再生されます。',
-      forestTitle: 'ひと目で見渡す韓国ドラマの森', forestSub: '個別作品を超えて韓国ドラマ60年・4,857作品の時代史、ジャンル生態系、名脚本家系譜、世界順位を一画面で俯瞰します。',
+      forestTitle: 'ひと目で見渡す韓国ドラマの森', forestSub: '個別作品を超えて韓国ドラマ60年の時代史、ジャンル生態系、名脚本家系譜、世界順位を一画面で俯瞰します。',
       forestKpi1: '韓国ドラマ全作品アーカイブ', forestKpi2: '多次元分類システム', forestKpi3: '10言語＋アラビア語RTL対応', forestKpi4: 'Netflix公式10カ国チャート',
       forestSec1: '1. ⛰️ 韓国ドラマ60年・時代別スカイライン（クリックで名作表示）', forestSec1Sub: '各時代のバーをクリックすると代表作とYouTubeリンクが表示されます。',
       forestSec2: '2. 🎨 12大ジャンル・8つの気分エコシステム', forestSec2Mood: '気分の森（クリックして絞り込み）:',
@@ -235,7 +239,7 @@ window.KDRAMA_DICT = {
       prefActiveMsg: '🎯 選んだ好みと視聴履歴をもとにパーソナライズされました。',
       prefIdleMsg: '💡 上の気分やジャンルをクリックするとあなた専用に変化します！',
       matchBadge: '✨ 一致度 {pct}%', reasonSuffix: '好み', reasonDefault: '入門おすすめ',
-      archTitle: '韓国ドラマ全作品アーカイブ (1960s〜最新作)', archSearchPh: 'タイトル・年・キーワード検索 (4,800作以上)',
+      archTitle: '韓国ドラマ全作品アーカイブ (1960s〜最新作)', archSearchPh: 'タイトル・年・キーワード検索',
       archUpdated: '最終自動同期: {date} · 全 {total} 作品', archCount: '{n} 件 / 全 {total} 作品',
       archLoadMore: 'もっと見る ({shown} / {total})', archCuratedBadge: '★ 詳細解説あり', archLangs: '🌍 {n}言語登録',
       archBtnDetail: '詳細・予告 →', archBtnYt: '▶ YouTube', archBtnOst: '🎵 OST', archBtnWiki: '📖 詳細解説', archYearUnknown: '年不明',
@@ -290,7 +294,9 @@ window.KDRAMA_DICT = {
       moviesSearchPh: '映画タイトル・監督・俳優・制作会社で検索', moviesMillionOnly: '🔥 1,000万人突破作のみ', moviesAwardOnly: '🏆 国際映画祭受賞作のみ',
       moviesArchiveTitle: '🗄️ 韓国映画全数アーカイブ (Wikidata)', moviesArchiveSub: '古典から最新作まで韓国映画全体を検索し、YouTube・Wikiへすぐ移動できます。',
       secMoviesHome: '🎬 韓国映画 代表名作プレビュー', secMoviesHomeSub: 'K-ドラマと共に世界を魅了した韓国映画4選をチェック。',
-      kpiMovies: '韓国映画 精密・全数アーカイブ', lblRuntime: '上映時間', lblAdmissions: '観客動員数', lblDirectorSingle: '監督'
+      kpiMovies: '韓国映画 精密・全数アーカイブ', lblRuntime: '上映時間', lblAdmissions: '観客動員数', lblDirectorSingle: '監督',
+      fNewOnly: '🆕 2025〜2026最新作のみ', moviesNewOnly: '🆕 2025〜2026最新映画のみ', badgeNew: '🆕 NEW', lblOfficialSource: '公式出典',
+      qsTitle: '⚡ 目的別クイックスタート', qsNewDrama: '🆕 2025〜2026新作ドラマ', qsNewMovie: '🎬 2025〜2026最新韓国映画', qsRoulette: '🎲 3秒ルーレットを回す', qsMyNote: '📝 OTT管理・感想ノート', bcHome: 'ホーム'
     },
     es: {
       navHome: 'Inicio', navForest: 'Bosque K-Drama', navCatalog: 'Catálogo', navArchive: 'Archivo 4800+', navRankings: 'Rankings', navTheater: 'Cine YT', navCourses: 'Rutas', navEras: 'Historia', navGlossary: 'Glosario', navMe: 'Mis Notas',
@@ -318,7 +324,7 @@ window.KDRAMA_DICT = {
       theaterTitle: 'Cine YouTube Oficial', theaterSub: 'Explora tráilers y OST oficiales sin parar.',
       prevVideo: '← Anterior', nextVideo: 'Siguiente →', openDetail: 'Ver ficha →',
       footerNote: 'K-DRAMA FOREST · Videos integrados desde canales oficiales de YouTube.',
-      forestTitle: 'El Gran Bosque del K-Drama', forestSub: 'Panorama de 60 años y 4,857 dramas coreanos: épocas, géneros, creadores y alcance global.',
+      forestTitle: 'El Gran Bosque del K-Drama', forestSub: 'Panorama de 60 años del archivo completo de dramas coreanos: épocas, géneros, creadores y alcance global.',
       forestKpi1: 'Archivo completo K-Drama', forestKpi2: 'Taxonomía de 8 ejes', forestKpi3: '10 idiomas + Árabe RTL', forestKpi4: 'Rankings oficiales Netflix',
       forestSec1: '1. ⛰️ Horizonte de 60 años por época (clic para explorar)', forestSec1Sub: 'Haz clic en cualquier década para ver sus obras clave y enlaces de YouTube.',
       forestSec2: '2. 🎨 Ecosistema de 12 Géneros y 8 Ánimos', forestSec2Mood: 'Bosque de Ánimo (clic para filtrar):',
@@ -329,7 +335,7 @@ window.KDRAMA_DICT = {
       prefTitle: '✨ Elige tus intereses (Recomendación y Bosque en vivo)', prefMoodLbl: 'Ánimos favoritos:', prefGenreLbl: 'Géneros favoritos:',
       prefActiveMsg: '🎯 Personalizado según tus gustos e historial local.', prefIdleMsg: '💡 ¡Toca tus géneros o ánimos favoritos arriba!',
       matchBadge: '✨ {pct}% afín', reasonSuffix: 'Gusto', reasonDefault: 'Recomendado',
-      archTitle: 'Archivo Completo de K-Dramas (1960s – Hoy)', archSearchPh: 'Buscar entre 4,800+ dramas...',
+      archTitle: 'Archivo Completo de K-Dramas (1960s – Hoy)', archSearchPh: 'Buscar título, año o palabra clave...',
       archUpdated: 'Última sincronización: {date} · Total {total} títulos', archCount: '{n} resultados / {total} total',
       archLoadMore: 'Cargar más ({shown} / {total})', archCuratedBadge: '★ Ficha 9 Bloques', archLangs: '🌍 {n} Wikis',
       archBtnDetail: 'Detalles →', archBtnYt: '▶ YouTube', archBtnOst: '🎵 OST', archBtnWiki: '📖 Info', archYearUnknown: 'Sin año',
@@ -381,7 +387,9 @@ window.KDRAMA_DICT = {
       moviesSearchPh: 'Buscar película, director, reparto o estudio', moviesMillionOnly: '🔥 Solo +10M espectadores', moviesAwardOnly: '🏆 Premios internacionales',
       moviesArchiveTitle: '🗄️ Archivo Completo de Cine Coreano (Wikidata)', moviesArchiveSub: 'Busca películas coreanas desde clásicos hasta estrenos recientes.',
       secMoviesHome: '🎬 Obras Maestras del Cine Coreano', secMoviesHomeSub: 'Descubre 4 películas coreanas emblemáticas junto a los K-Dramas.',
-      kpiMovies: 'Cine Coreano Curado y Archivo', lblRuntime: 'Duración', lblAdmissions: 'Espectadores', lblDirectorSingle: 'Director'
+      kpiMovies: 'Cine Coreano Curado y Archivo', lblRuntime: 'Duración', lblAdmissions: 'Espectadores', lblDirectorSingle: 'Director',
+      fNewOnly: '🆕 Solo estrenos 2025–2026', moviesNewOnly: '🆕 Solo cine 2025–2026', badgeNew: '🆕 NEW', lblOfficialSource: 'Fuente Oficial',
+      qsTitle: '⚡ Inicio rápido por objetivo', qsNewDrama: '🆕 Nuevos K-Dramas 2025–2026', qsNewMovie: '🎬 Cine Coreano 2025–2026', qsRoulette: '🎲 Ruleta de 3 segundos', qsMyNote: '📝 Mis OTT y Notas', bcHome: 'Inicio'
     },
     ar: {
       navHome: 'الرئيسية', navForest: 'غابة الدراما', navCatalog: 'الدليل', navArchive: 'الأرشيف 4800+', navRankings: 'التصنيف', navTheater: 'مسرح يوتيوب', navCourses: 'قوائم', navEras: 'التسلسل', navGlossary: 'المصطلحات', navMe: 'مذكراتي',
@@ -409,7 +417,7 @@ window.KDRAMA_DICT = {
       theaterTitle: 'مسرح يوتيوب الرسمي', theaterSub: 'استعرض الإعلانات والأغاني الرسمية لاكتشاف عملك القادم.',
       prevVideo: 'السابق →', nextVideo: '← التالي', openDetail: 'التفاصيل ←',
       footerNote: 'K-DRAMA FOREST · جميع الفيديوهات مدمجة من قنوات يوتيوب الرسمية.',
-      forestTitle: 'غابة الدراما الكورية الشاملة', forestSub: 'نظرة بانورامية على 60 عاماً و4,857 عملاً كورياً: الحقب، الأنواع، كبار الكتاب والانتشار العالمي.',
+      forestTitle: 'غابة الدراما الكورية الشاملة', forestSub: 'نظرة بانورامية على 60 عاماً من أرشيف الدراما الكورية: الحقب، الأنواع، كبار الكتاب والانتشار العالمي.',
       forestKpi1: 'الأرشيف الشامل للدراما الكورية', forestKpi2: 'تصنيف متعدد المحاور', forestKpi3: '10 لغات + دعم العربية RTL', forestKpi4: 'قوائم نتفليكس الرسمية لـ 10 دول',
       forestSec1: '1. ⛰️ خط أفق 60 عاماً من الدراما الكورية (اضغط للاستكشاف)', forestSec1Sub: 'اضغط على أي حقبة لعرض أبرز أعمالها وروابط يوتيوب الرسمية.',
       forestSec2: '2. 🎨 منظومة 12 نوعاً و8 أمزجة', forestSec2Mood: 'غابة المزاج (اضغط للتصفية):',
@@ -420,7 +428,7 @@ window.KDRAMA_DICT = {
       prefTitle: '✨ اختر اهتماماتك (تخصيص فوري وإبراز في الغابة)', prefMoodLbl: 'الأمزجة المفضلة:', prefGenreLbl: 'الأنواع المفضلة:',
       prefActiveMsg: '🎯 تم التخصيص حسب اهتماماتك وسجل مشاهدتك المحلي.', prefIdleMsg: '💡 اضغط على الأنواع أو الأمزجة أعلاه لتخصيص التوصيات فوراً!',
       matchBadge: '✨ تطابق {pct}%', reasonSuffix: 'ذوقك', reasonDefault: 'مقترح للمبتدئين',
-      archTitle: 'الأرشيف الشامل للدراما الكورية (1960–الآن)', archSearchPh: 'ابحث بين أكثر من 4,800 عمل...',
+      archTitle: 'الأرشيف الشامل للدراما الكورية (1960–الآن)', archSearchPh: 'ابحث بالعنوان أو السنة أو الكلمة المفتاحية...',
       archUpdated: 'آخر تحديث تلقائي: {date} · الإجمالي {total} عمل', archCount: '{n} نتيجة / {total} إجمالي',
       archLoadMore: 'عرض المزيد ({shown} / {total})', archCuratedBadge: '★ بطاقة مفصلة', archLangs: '🌍 {n} لغة',
       archBtnDetail: 'التفاصيل ←', archBtnYt: '▶ يوتيوب', archBtnOst: '🎵 OST', archBtnWiki: '📖 شرح كامل', archYearUnknown: 'غير محدد',
@@ -472,7 +480,9 @@ window.KDRAMA_DICT = {
       moviesSearchPh: 'ابحث عن عنوان الفيلم أو المخرج أو الممثل', moviesMillionOnly: '🔥 أكثر من 10 ملايين مشاهد', moviesAwardOnly: '🏆 جوائز المهرجانات فقط',
       moviesArchiveTitle: '🗄️ الأرشيف الكامل للسينما الكورية (Wikidata)', moviesArchiveSub: 'ابحث في جميع الأفلام الكورية من الكلاسيكيات حتى أحدث الإصدارات.',
       secMoviesHome: '🎬 روائع السينما الكورية (K-FILM)', secMoviesHomeSub: 'تعرّف على 4 أفلام كورية خالدة بجانب مكتبة الدراما.',
-      kpiMovies: 'أرشيف السينما الكورية الشامل', lblRuntime: 'المدة', lblAdmissions: 'الحضور', lblDirectorSingle: 'المخرج'
+      kpiMovies: 'أرشيف السينما الكورية الشامل', lblRuntime: 'المدة', lblAdmissions: 'الحضور', lblDirectorSingle: 'المخرج',
+      fNewOnly: '🆕 إصدارات 2025–2026 فقط', moviesNewOnly: '🆕 أفلام 2025–2026 فقط', badgeNew: '🆕 NEW', lblOfficialSource: 'المصدر الرسمي',
+      qsTitle: '⚡ بدء سريع حسب الهدف', qsNewDrama: '🆕 أحدث مسلسلات 2025–2026', qsNewMovie: '🎬 أحدث أفلام 2025–2026', qsRoulette: '🎲 تدوير عجلة الـ 3 ثوانٍ', qsMyNote: '📝 اشتراكاتي وملاحظاتي', bcHome: 'الرئيسية'
     },
     de: {
       navHome: 'Start', navForest: 'Drama-Wald', navCatalog: 'Katalog', navArchive: 'Archiv 4800+', navRankings: 'Charts', navTheater: 'YT-Kino', navCourses: 'Kurse', navEras: 'Epochen', navGlossary: 'Glossar', navMe: 'Notizen',
@@ -561,7 +571,9 @@ window.KDRAMA_DICT = {
       moviesSearchPh: 'Film, Regie, Cast oder Studio suchen', moviesMillionOnly: '🔥 Nur 10 Mio.+ Besucher', moviesAwardOnly: '🏆 Nur Festival-Preisträger',
       moviesArchiveTitle: '🗄️ Vollständiges K-Film-Archiv (Wikidata)', moviesArchiveSub: 'Durchsuche koreanische Filme von Klassikern bis heute.',
       secMoviesHome: '🎬 Highlights des Koreanischen Kinos', secMoviesHomeSub: 'Entdecke 4 Meisterwerke des K-Films neben unseren K-Dramas.',
-      kpiMovies: 'K-Film Kuratiert & Vollarchiv', lblRuntime: 'Laufzeit', lblAdmissions: 'Besucher', lblDirectorSingle: 'Regie'
+      kpiMovies: 'K-Film Kuratiert & Vollarchiv', lblRuntime: 'Laufzeit', lblAdmissions: 'Besucher', lblDirectorSingle: 'Regie',
+      fNewOnly: '🆕 Nur Neuheiten 2025–2026', moviesNewOnly: '🆕 Nur Filme 2025–2026', badgeNew: '🆕 NEW', lblOfficialSource: 'Offizielle Quelle',
+      qsTitle: '⚡ Schnellstart nach Ziel', qsNewDrama: '🆕 Neue K-Dramas 2025–2026', qsNewMovie: '🎬 Neue K-Filme 2025–2026', qsRoulette: '🎲 3s-Roulette drehen', qsMyNote: '📝 Meine OTTs & Notizen', bcHome: 'Startseite'
     },
     pt: {
       navHome: 'Início', navForest: 'Floresta K-Drama', navCatalog: 'Catálogo', navArchive: 'Arquivo 4800+', navRankings: 'Rankings', navTheater: 'Cine YT', navCourses: 'Rotas', navEras: 'Eras', navGlossary: 'Glossário', navMe: 'Minhas Notas',
@@ -650,7 +662,9 @@ window.KDRAMA_DICT = {
       moviesSearchPh: 'Buscar filme, diretor, elenco ou estúdio', moviesMillionOnly: '🔥 Apenas +10M de público', moviesAwardOnly: '🏆 Premiados em festivais',
       moviesArchiveTitle: '🗄️ Arquivo Completo de Cinema Coreano (Wikidata)', moviesArchiveSub: 'Pesquise filmes coreanos dos clássicos aos lançamentos recentes.',
       secMoviesHome: '🎬 Clássicos do Cinema Coreano', secMoviesHomeSub: 'Conheça 4 filmes coreanos marcantes ao lado dos K-Dramas.',
-      kpiMovies: 'Cinema Coreano & Arquivo Completo', lblRuntime: 'Duração', lblAdmissions: 'Público', lblDirectorSingle: 'Direção'
+      kpiMovies: 'Cinema Coreano & Arquivo Completo', lblRuntime: 'Duração', lblAdmissions: 'Público', lblDirectorSingle: 'Direção',
+      fNewOnly: '🆕 Apenas lançamentos 2025–2026', moviesNewOnly: '🆕 Apenas filmes 2025–2026', badgeNew: '🆕 NEW', lblOfficialSource: 'Fonte Oficial',
+      qsTitle: '⚡ Início Rápido por Objetivo', qsNewDrama: '🆕 Novos K-Dramas 2025–2026', qsNewMovie: '🎬 Novos Filmes 2025–2026', qsRoulette: '🎲 Girar Roleta 3s', qsMyNote: '📝 Meus OTTs e Notas', bcHome: 'Início'
     },
     id: {
       navHome: 'Beranda', navForest: 'Hutan Drakor', navCatalog: 'Katalog', navArchive: 'Arsip 4800+', navRankings: 'Peringkat', navTheater: 'Teater YT', navCourses: 'Rute', navEras: 'Linimasa', navGlossary: 'Glosarium', navMe: 'Catatanku',
@@ -739,7 +753,9 @@ window.KDRAMA_DICT = {
       moviesSearchPh: 'Cari judul film, sutradara, pemain, atau studio', moviesMillionOnly: '🔥 Khusus 10 Juta+ Penonton', moviesAwardOnly: '🏆 Pemenang Festival Internasional',
       moviesArchiveTitle: '🗄️ Arsip Lengkap Film Korea (Wikidata)', moviesArchiveSub: 'Cari film Korea dari era klasik hingga rilisan terbaru.',
       secMoviesHome: '🎬 Pilihan Film Terbaik Korea (K-FILM)', secMoviesHomeSub: 'Jelajahi 4 film Korea ikonik bersama koleksi K-Drama.',
-      kpiMovies: 'Kurasi & Arsip Lengkap K-Film', lblRuntime: 'Durasi', lblAdmissions: 'Penonton', lblDirectorSingle: 'Sutradara'
+      kpiMovies: 'Kurasi & Arsip Lengkap K-Film', lblRuntime: 'Durasi', lblAdmissions: 'Penonton', lblDirectorSingle: 'Sutradara',
+      fNewOnly: '🆕 Khusus Rilisan 2025–2026', moviesNewOnly: '🆕 Khusus Film 2025–2026', badgeNew: '🆕 NEW', lblOfficialSource: 'Sumber Resmi',
+      qsTitle: '⚡ Mulai Cepat Sesuai Tujuan', qsNewDrama: '🆕 Drakor Terbaru 2025–2026', qsNewMovie: '🎬 Film Korea 2025–2026', qsRoulette: '🎲 Putar Rolet 3 Detik', qsMyNote: '📝 OTT & Catatan Saya', bcHome: 'Beranda'
     },
     hi: {
       navHome: 'होम', navForest: 'ड्रामा फॉरेस्ट', navCatalog: 'कैटलॉग', navArchive: 'सभी 4800+', navRankings: 'रैंकिंग', navTheater: 'YT थिएटर', navCourses: 'कोर्स', navEras: 'समयरेखा', navGlossary: 'शब्दकोश', navMe: 'मेरे नोट्स',
@@ -767,7 +783,7 @@ window.KDRAMA_DICT = {
       theaterTitle: 'आधिकारिक YouTube थिएटर', theaterSub: 'ट्रेलर और OST लगातार देखें।',
       prevVideo: '← पिछला', nextVideo: 'अगला →', openDetail: 'विवरण →',
       footerNote: 'K-DRAMA FOREST · सभी वीडियो आधिकारिक YouTube एम्बेड हैं।',
-      forestTitle: 'कोरियन ड्रामा का संपूर्ण फॉरेस्ट', forestSub: '60 वर्षों और 4,857 कोरियन ड्रामा का विहंगम दृश्य: युग, शैली, लेखक और वैश्विक पहुँच।',
+      forestTitle: 'कोरियन ड्रामा का संपूर्ण फॉरेस्ट', forestSub: '60 वर्षों के संपूर्ण कोरियन ड्रामा संग्रह का विहंगम दृश्य: युग, शैली, लेखक और वैश्विक पहुँच।',
       forestKpi1: 'संपूर्ण K-Drama संग्रह', forestKpi2: '8-अक्ष वर्गीकरण', forestKpi3: '10 भाषाएँ + अरबी RTL', forestKpi4: '10 देशों के Netflix चार्ट',
       forestSec1: '1. ⛰️ 60-वर्षीय युग स्काईलाइन (क्लिक करें)', forestSec1Sub: 'किसी भी दशक पर क्लिक कर प्रमुख ड्रामा देखें।',
       forestSec2: '2. 🎨 12 शैलियाँ और 8 मूड', forestSec2Mood: 'मूड फॉरेस्ट:',
@@ -778,7 +794,7 @@ window.KDRAMA_DICT = {
       prefTitle: '✨ अपनी रुचि चुनें (तुरंत कस्टमाइज़ेशन)', prefMoodLbl: 'पसंदीदा मूड:', prefGenreLbl: 'पसंदीदा शैली:',
       prefActiveMsg: '🎯 आपकी पसंद के अनुसार व्यवस्थित।', prefIdleMsg: '💡 ऊपर मूड या शैली चुनें!',
       matchBadge: '✨ {pct}% मेल', reasonSuffix: 'पसंद', reasonDefault: 'लोकप्रिय सुझाव',
-      archTitle: 'संपूर्ण कोरियन ड्रामा संग्रह (1960s–वर्तमान)', archSearchPh: '4,800+ ड्रामा में खोजें...',
+      archTitle: 'संपूर्ण कोरियन ड्रामा संग्रह (1960s–वर्तमान)', archSearchPh: 'शीर्षक, वर्ष या कीवर्ड खोजें...',
       archUpdated: 'अंतिम सिंक: {date} · कुल {total}', archCount: '{n} परिणाम / {total} कुल',
       archLoadMore: 'और देखें ({shown} / {total})', archCuratedBadge: '★ विस्तृत 9-ब्लॉक', archLangs: '🌍 {n} विकि',
       archBtnDetail: 'विवरण →', archBtnYt: '▶ YouTube', archBtnOst: '🎵 OST', archBtnWiki: '📖 जानकारी', archYearUnknown: 'अज्ञात',
@@ -828,7 +844,9 @@ window.KDRAMA_DICT = {
       moviesSearchPh: 'फ़िल्म, निर्देशक, कलाकार या स्टूडियो खोजें', moviesMillionOnly: '🔥 केवल 10M+ दर्शक', moviesAwardOnly: '🏆 अंतरराष्ट्रीय पुरस्कार विजेता',
       moviesArchiveTitle: '🗄️ संपूर्ण कोरियाई फ़िल्म आर्काइव (Wikidata)', moviesArchiveSub: 'क्लासिक से लेकर नवीनतम कोरियाई फ़िल्मों तक तुरंत खोजें।',
       secMoviesHome: '🎬 प्रमुख कोरियाई फ़िल्में (K-FILM)', secMoviesHomeSub: 'K-Drama के साथ विश्व प्रसिद्ध 4 कोरियाई फ़िल्में देखें।',
-      kpiMovies: 'K-Film क्यूरेटेड व पूर्ण आर्काइव', lblRuntime: 'अवधि', lblAdmissions: 'दर्शक', lblDirectorSingle: 'निर्देशक'
+      kpiMovies: 'K-Film क्यूरेटेड व पूर्ण आर्काइव', lblRuntime: 'अवधि', lblAdmissions: 'दर्शक', lblDirectorSingle: 'निर्देशक',
+      fNewOnly: '🆕 केवल 2025–2026 नए शो', moviesNewOnly: '🆕 केवल 2025–2026 नई फ़िल्में', badgeNew: '🆕 NEW', lblOfficialSource: 'आधिकारिक स्रोत',
+      qsTitle: '⚡ उद्देश्य के अनुसार त्वरित शुरुआत', qsNewDrama: '🆕 नए K-Drama 2025–2026', qsNewMovie: '🎬 नई K-Film 2025–2026', qsRoulette: '🎲 3-सेकंड रूलेट घुमाएँ', qsMyNote: '📝 मेरे OTT व नोट्स', bcHome: 'होम'
     },
     zh: {
       navHome: '首页', navForest: '韩剧全景森林', navCatalog: '8维百科', navArchive: '全剧4800+', navRankings: '全球榜单', navTheater: '视频剧场', navCourses: '追剧路线', navEras: '年代史', navGlossary: '韩剧词典', navMe: '我的笔记',
@@ -856,7 +874,7 @@ window.KDRAMA_DICT = {
       theaterTitle: '官方 YouTube 剧场', theaterSub: '连续浏览官方预告片与代表OST，发现下一部好剧。',
       prevVideo: '← 上一部', nextVideo: '下一部 →', openDetail: '查看详情 →',
       footerNote: 'K-DRAMA FOREST · 所有视频均通过YouTube官方嵌入播放。',
-      forestTitle: '一览无余的韩剧60年全景森林', forestSub: '跳出单部剧集，一屏纵览4,857部韩剧的年代脉络、类型生态、金牌主创谱系与全球传播版图。',
+      forestTitle: '一览无余的韩剧60年全景森林', forestSub: '跳出单部剧集，一屏纵览全量韩剧的年代脉络、类型生态、金牌主创谱系与全球传播版图。',
       forestKpi1: '韩国电视剧全量档案 (1960s~今)', forestKpi2: '多维兴趣分类体系', forestKpi3: '10国语言 + 阿拉伯语RTL', forestKpi4: 'Netflix官方10国实时榜单',
       forestSec1: '1. ⛰️ 韩剧60年年代天际线（点击探索代表作）', forestSec1Sub: '点击任意年代柱状图，即可展开该时期巅峰名作与YouTube链接。',
       forestSec2: '2. 🎨 12大类型 · 8种情绪生态图', forestSec2Mood: '情绪森林（点击即刻筛选）:',
@@ -867,7 +885,7 @@ window.KDRAMA_DICT = {
       prefTitle: '✨ 选择你的兴趣（即时定制推荐与森林高亮）', prefMoodLbl: '偏好情绪:', prefGenreLbl: '偏好类型:',
       prefActiveMsg: '🎯 已结合你的兴趣标签与本地观剧记录智能排序。', prefIdleMsg: '💡 点击上方情绪或类型，立刻为你量身定制！',
       matchBadge: '✨ 契合度 {pct}%', reasonSuffix: '偏好', reasonDefault: '热门入门推荐',
-      archTitle: '韩国电视剧全量档案 (1960s – 最新)', archSearchPh: '搜索4,800+部韩剧名称、年份或关键词...',
+      archTitle: '韩国电视剧全量档案 (1960s – 最新)', archSearchPh: '搜索韩剧名称、年份或关键词...',
       archUpdated: '最近自动同步: {date} · 共 {total} 部', archCount: '找到 {n} 部 / 共 {total} 部',
       archLoadMore: '加载更多 ({shown} / {total})', archCuratedBadge: '★ 9模块精编', archLangs: '🌍 {n}国收录',
       archBtnDetail: '详情·预告 →', archBtnYt: '▶ YouTube', archBtnOst: '🎵 OST', archBtnWiki: '📖 完整介绍', archYearUnknown: '年份未知',
@@ -917,7 +935,9 @@ window.KDRAMA_DICT = {
       moviesSearchPh: '搜索电影片名、导演、演员或制片公司', moviesMillionOnly: '🔥 仅看千万观影大片', moviesAwardOnly: '🏆 仅看国际电影节获奖作',
       moviesArchiveTitle: '🗄️ 韩国电影全量档案库 (Wikidata)', moviesArchiveSub: '检索从经典老片到最新上映的全部韩国电影，直达油管与维基。',
       secMoviesHome: '🎬 韩国电影代表佳作预览', secMoviesHomeSub: '在探索韩剧之余，精选4部震撼全球的韩国电影代表作。',
-      kpiMovies: '韩国电影精选与全量档案', lblRuntime: '片长', lblAdmissions: '观影人次', lblDirectorSingle: '导演'
+      kpiMovies: '韩国电影精选与全量档案', lblRuntime: '片长', lblAdmissions: '观影人次', lblDirectorSingle: '导演',
+      fNewOnly: '🆕 仅看 2025–2026 新剧', moviesNewOnly: '🆕 仅看 2025–2026 新片', badgeNew: '🆕 NEW', lblOfficialSource: '官方出处',
+      qsTitle: '⚡ 按目标快速直达', qsNewDrama: '🆕 2025–2026 最新韩剧', qsNewMovie: '🎬 2025–2026 最新韩国电影', qsRoulette: '🎲 3秒韩剧转盘', qsMyNote: '📝 我的订阅与笔记', bcHome: '首页'
     }
   },
   ERAS: {

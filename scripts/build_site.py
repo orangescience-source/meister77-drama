@@ -83,7 +83,7 @@ def idx_map(items):
     return {x["id"]: x for x in items}
 
 
-def render_shell(title: str, desc: str, body: str, active: str = "", json_ld: str = "") -> str:
+def render_shell(title: str, desc: str, body: str, active: str = "", json_ld: str = "", breadcrumb=None) -> str:
     nav = [
         ("home", "/", "navHome", "홈"),
         ("forest", "/forest/", "navForest", "드라마 숲"),
@@ -99,6 +99,19 @@ def render_shell(title: str, desc: str, body: str, active: str = "", json_ld: st
         for key, href, i18n_k, label in nav
     )
     ld_block = f'<script type="application/ld+json">{json_ld}</script>' if json_ld else ""
+    bc_html = ""
+    if breadcrumb:
+        p_i18n, p_ko, pg_i18n, pg_ko, pg_attrs = breadcrumb
+        pg_span = f'<span data-i18n="{pg_i18n}">{esc(pg_ko)}</span>' if pg_i18n else f'<span {pg_attrs}>{esc(pg_ko)}</span>'
+        bc_html = (
+            '<nav class="breadcrumb" aria-label="Breadcrumb">'
+            '<a href="/" data-i18n="bcHome">총괄 홈</a>'
+            '<span class="bc-sep">›</span>'
+            f'<span data-i18n="{p_i18n}">{esc(p_ko)}</span>'
+            '<span class="bc-sep">›</span>'
+            f'{pg_span}'
+            '</nav>'
+        )
     return f"""<!DOCTYPE html>
 <html lang="ko">
 <head>
@@ -149,6 +162,7 @@ def render_shell(title: str, desc: str, body: str, active: str = "", json_ld: st
     </div>
   </header>
   <main class="container">
+    {bc_html}
     {body}
   </main>
   <footer class="site-footer">
@@ -222,6 +236,7 @@ def card_html(d, maps) -> str:
         for t in d["tropes"][:3]
     )
     starter = '<span class="badge badge-starter">★ STARTER</span>' if d.get("starter_pick") else ""
+    is_new = '<span class="badge badge-new" data-i18n="badgeNew">🆕 NEW</span>' if d["year"] >= 2025 else ""
     rating_txt = f' · {d["peak_rating_pct"]}%' if d.get("peak_rating_pct") else ""
     return f"""<article class="drama-card">
   <a href="/drama/{d['slug']}/" class="card-media">
@@ -229,6 +244,7 @@ def card_html(d, maps) -> str:
     <img src="{thumb}" alt="{esc(d['titles']['ko'])}" loading="lazy">
     <div class="card-badges">
       <span class="badge">{d['year']}</span>
+      {is_new}
       <span class="badge">{esc(net_lbl)}</span>
       {starter}
     </div>
@@ -288,11 +304,13 @@ def movie_card_html(m, maps) -> str:
     )
     mil = '<span class="badge badge-starter">10M+</span>' if m.get("million_club") else ""
     awd = '<span class="badge">🏆</span>' if m.get("festival_award") else ""
+    is_new = '<span class="badge badge-new" data-i18n="badgeNew">🆕 NEW</span>' if m["year"] >= 2025 else ""
     return f"""<article class="drama-card">
   <a href="/movie/{m['slug']}/" class="card-media">
     <img src="{thumb}" alt="{esc(m['titles']['ko'])}" loading="lazy">
     <div class="card-badges">
       <span class="badge">{m['year']}</span>
+      {is_new}
       {mil}{awd}
     </div>
     <span class="card-play-tag" data-i18n="playTrailer">▶ 대표 영상</span>
@@ -430,9 +448,16 @@ def build_home(tax, courses, glossary, dramas, movies, maps, aliases, stats) -> 
       <div class="hub-link-list">{p4_rows}</div>
     </div>
   </div>
+  <h3 style="margin:24px 0 10px;font-size:1.05rem;color:var(--forest)" data-i18n="qsTitle">⚡ 목적별 빠른 시작</h3>
+  <div class="quick-start-grid">
+    <a href="/catalog/?new=1" class="quick-start-card"><span data-i18n="qsNewDrama">🆕 2025~2026 신작 드라마</span><span>→</span></a>
+    <a href="/movies/?new=1" class="quick-start-card"><span data-i18n="qsNewMovie">🎬 2025~2026 최신 한국 영화</span><span>→</span></a>
+    <a href="#rouletteBox" class="quick-start-card"><span data-i18n="qsRoulette">🎲 3초 취향 룰렛 돌리기</span><span>→</span></a>
+    <a href="/me/" class="quick-start-card"><span data-i18n="qsMyNote">📝 내 OTT 구독·감상 노트</span><span>→</span></a>
+  </div>
 </section>
 
-<section class="block-card" style="margin-top:24px;background:linear-gradient(135deg,#fffdf7,#fff4d2);border:2px solid var(--sunshine)">
+<section id="rouletteBox" class="block-card" style="margin-top:24px;background:linear-gradient(135deg,#fffdf7,#fff4d2);border:2px solid var(--sunshine)">
   <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
     <div>
       <h2 style="margin:0 0 4px;font-size:1.25rem" data-i18n="rouletteTitle">🎲 오늘 뭐 보지? 3초 K-드라마 룰렛</h2>
@@ -546,6 +571,9 @@ def build_catalog() -> str:
     <div class="filter-group"><h4 data-i18n="fSource">6. 원작 유형</h4><select id="fSource" class="filter-select"></select></div>
     <div class="filter-group"><h4 data-i18n="fEnding">7. 결말 타입 (스포일러)</h4><select id="fEnding" class="filter-select"></select></div>
     <div class="filter-group">
+      <label style="display:flex;align-items:center;gap:8px;font-size:0.88rem;cursor:pointer;margin-bottom:8px">
+        <input id="fNewOnly" type="checkbox"> <span data-i18n="fNewOnly">🆕 2025~2026 최신 신작만</span>
+      </label>
       <label style="display:flex;align-items:center;gap:8px;font-size:0.88rem;cursor:pointer">
         <input id="fStarter" type="checkbox"> <span data-i18n="fStarter">입문 추천작만 보기</span>
       </label>
@@ -556,7 +584,7 @@ def build_catalog() -> str:
   </section>
 </div>
 """
-    return render_shell("전체 드라마 백과 (8축 필터)", "시대·플랫폼·장르·트로프·감정 톤으로 한국 드라마를 교차 검색하세요.", body, active="catalog")
+    return render_shell("전체 드라마 백과 (8축 필터)", "시대·플랫폼·장르·트로프·감정 톤으로 한국 드라마를 교차 검색하세요.", body, active="catalog", breadcrumb=("pillar1Title", "🌲 탐색 · 전수 아카이브", "navCatalog", "8축 백과", ""))
 
 
 def build_theater() -> str:
@@ -590,7 +618,7 @@ def build_theater() -> str:
   </div>
 </div>
 """
-    return render_shell("유튜브 대표 영상 시어터", "한국 드라마 공식 유튜브 예고편과 대표 OST를 연속 감상하세요.", body, active="theater")
+    return render_shell("유튜브 대표 영상 시어터", "한국 드라마 공식 유튜브 예고편과 대표 OST를 연속 감상하세요.", body, active="theater", breadcrumb=("pillar2Title", "🌍 트렌드 · 인물 · 영상", "navTheater", "유튜브 시어터", ""))
 
 
 def build_courses(courses, dramas, maps) -> str:
@@ -609,7 +637,7 @@ def build_courses(courses, dramas, maps) -> str:
   <div class="card-grid">{cards}</div>
 </section>""")
     body = '<h1 style="margin:0" data-i18n="secCourses">큐레이션 정주행 코스</h1>' + "".join(blocks)
-    return render_shell("정주행 코스", "입문자 필수작부터 힐링·스릴러·사극·한류 레전드까지 테마별 정주행 로드맵.", body, active="courses")
+    return render_shell("정주행 코스", "입문자 필수작부터 힐링·스릴러·사극·한류 레전드까지 테마별 정주행 로드맵.", body, active="courses", breadcrumb=("pillar3Title", "📚 큐레이션 · 문화 지식", "navCourses", "정주행 코스", ""))
 
 
 def build_eras(tax, dramas, maps) -> str:
@@ -628,7 +656,7 @@ def build_eras(tax, dramas, maps) -> str:
   <div class="card-grid">{cards}</div>
 </section>""")
     body = '<h1 style="margin:0" data-i18n="navEras">한국 드라마 연대기</h1>' + "".join(sections)
-    return render_shell("한국 드라마 연대기", "1990년대부터 2020년대까지 시대별 한국 드라마 아카이브.", body, active="eras")
+    return render_shell("한국 드라마 연대기", "1990년대부터 2020년대까지 시대별 한국 드라마 아카이브.", body, active="eras", breadcrumb=("pillar1Title", "🌲 탐색 · 전수 아카이브", "navEras", "연대기", ""))
 
 
 def build_glossary(glossary) -> str:
@@ -643,16 +671,16 @@ def build_glossary(glossary) -> str:
         for g in glossary
     )
     body = f'<h1 style="margin:0 0 18px" data-i18n="navGlossary">K-드라마 문화 용어 사전</h1><div class="card-grid">{cards}</div>'
-    return render_shell("K-드라마 용어 사전", "재벌·사극·막장·혐관·회빙환 등 K-드라마 핵심 문화 고유어를 10개국어로 쉽게 해설합니다.", body, active="glossary")
+    return render_shell("K-드라마 용어 사전", "재벌·사극·막장·혐관·회빙환 등 K-드라마 핵심 문화 고유어를 10개국어로 쉽게 해설합니다.", body, active="glossary", breadcrumb=("pillar3Title", "📚 큐레이션 · 문화 지식", "navGlossary", "용어사전", ""))
 
 
-def build_forest() -> str:
-    body = """
+def build_forest(stats) -> str:
+    body = f"""
 <div id="forestRoot">
   <section class="block-card" style="background:linear-gradient(135deg,#fffdf7 0%,#f3e8cc 70%,#eef5d3 100%);border:2px solid var(--forest)">
     <span class="hero-pill">🌲 K-DRAMA PANORAMA · 1960s ~ 2026</span>
     <h1 style="margin:12px 0 8px;font-size:clamp(1.6rem,3vw,2.3rem)" data-i18n="forestTitle">한눈에 보는 한국 드라마의 숲</h1>
-    <p style="margin:0;color:var(--muted)" data-i18n="forestSub">개별 작품(나무)을 넘어 한국 드라마 60년 4,857편의 시대 흐름·장르 생태계·거장 계보·전 세계 확산 지도를 한 화면에서 조망합니다.</p>
+    <p style="margin:0;color:var(--muted)" data-i18n="forestSub">개별 작품(나무)을 넘어 한국 드라마 60년 {stats['archive_total']:,}편의 시대 흐름·장르 생태계·거장 계보·전 세계 확산 지도를 한 화면에서 조망합니다.</p>
   </section>
 
   <div id="forestKpi" class="card-grid" style="grid-template-columns:repeat(auto-fit,minmax(210px,1fr));margin-bottom:22px"></div>
@@ -702,10 +730,10 @@ def build_forest() -> str:
   </section>
 </div>
 """
-    return render_shell("한국 드라마의 숲 (60년 대지도)", "한국 드라마 60년 4,857편의 시대·장르·거장 계보·글로벌 지도를 한눈에 조망합니다.", body, active="forest")
+    return render_shell("한국 드라마의 숲 (60년 대지도)", f"한국 드라마 60년 {stats['archive_total']:,}편의 시대·장르·거장 계보·글로벌 지도를 한눈에 조망합니다.", body, active="forest", breadcrumb=("pillar1Title", "🌲 탐색 · 전수 아카이브", "navForest", "드라마 숲", ""))
 
 
-def build_archive() -> str:
+def build_archive(stats) -> str:
     body = """
 <div class="section-head">
   <div>
@@ -732,7 +760,7 @@ def build_archive() -> str:
   <button id="archLoadMore" type="button" class="btn btn-primary" style="display:none"></button>
 </div>
 """
-    return render_shell("한국 드라마 전수 아카이브 (4,800편+)", "1960년대 고전부터 최신작까지 한국의 모든 드라마 설명과 유튜브 영상 링크.", body, active="archive")
+    return render_shell(f"한국 드라마 전수 아카이브 ({stats['archive_total']:,}편)", "1960년대 고전부터 최신작까지 한국의 모든 드라마 설명과 유튜브 영상 링크.", body, active="archive", breadcrumb=("pillar1Title", "🌲 탐색 · 전수 아카이브", "navArchive", "전수 아카이브", ""))
 
 
 def build_rankings() -> str:
@@ -751,11 +779,11 @@ def build_rankings() -> str:
 
 <div id="rankingsList" style="display:flex;flex-direction:column;gap:12px"></div>
 """
-    return render_shell("글로벌 10개국 인기 순위", "한국·미국·일본·스페인·사우디·독일·브라질·인도네시아·인도·대만 넷플릭스 공식 TV Top 10 순위.", body, active="rankings")
+    return render_shell("글로벌 10개국 인기 순위", "한국·미국·일본·스페인·사우디·독일·브라질·인도네시아·인도·대만 넷플릭스 공식 TV Top 10 순위.", body, active="rankings", breadcrumb=("pillar2Title", "🌍 트렌드 · 인물 · 영상", "navRankings", "글로벌 순위", ""))
 
 
-def build_legal() -> str:
-    body = """
+def build_legal(stats) -> str:
+    body = f"""
 <article class="block-card">
   <h1 style="margin:0 0 10px" data-i18n="navLegal">저작권 · 데이터 라이선스 · 권리 침해 신고</h1>
   <p style="color:var(--muted);margin:0 0 18px">시행일: 2026-12-26 · K-DRAMA FOREST는 대한민국 저작권법, 정보통신망법 및 국제 오픈 데이터 라이선스를 준수합니다.</p>
@@ -773,7 +801,7 @@ def build_legal() -> str:
 
   <h3>3. 오픈 데이터 출처 및 라이선스 고지</h3>
   <ul>
-    <li><strong>Wikidata (4,857편 전수 메타데이터 · 10개국어 공식 출시 제목):</strong> <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener noreferrer" class="more-link">CC0 1.0 Universal (Public Domain Dedication)</a>에 따라 이용하며, 출처를 <a href="https://www.wikidata.org/" target="_blank" rel="noopener noreferrer" class="more-link">Wikidata</a>로 표기합니다.</li>
+    <li><strong>Wikidata ({stats['archive_total']:,}편 드라마 · {stats['movies_archive_total']:,}편 영화 전수 메타데이터 · 10개국어 공식 출시 제목):</strong> <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener noreferrer" class="more-link">CC0 1.0 Universal (Public Domain Dedication)</a>에 따라 이용하며, 출처를 <a href="https://www.wikidata.org/" target="_blank" rel="noopener noreferrer" class="more-link">Wikidata</a>로 표기합니다.</li>
     <li><strong>Wikipedia (외부 전체 설명 링크):</strong> 연결된 위키백과 문서의 텍스트는 <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer" class="more-link">Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)</a> 라이선스를 따릅니다.</li>
     <li><strong>Netflix 글로벌·국가별 순위 데이터:</strong> <a href="https://www.netflix.com/tudum/top10" target="_blank" rel="noopener noreferrer" class="more-link">Netflix Official Top 10 (Tudum)</a> 공개 주간 통계 데이터를 출처와 기준 주차를 명시하여 제공합니다.</li>
   </ul>
@@ -783,7 +811,7 @@ def build_legal() -> str:
   <p><strong>권리 침해·게시 중단 신고 창구:</strong> <a href="mailto:meister8819@gmail.com" class="more-link">meister8819@gmail.com</a></p>
 </article>
 """
-    return render_shell("저작권 · 라이선스 고지", "K-DRAMA FOREST 저작권 보호 원칙, 오픈 데이터 라이선스(CC0, CC BY-SA 4.0), YouTube 약관 및 게시 중단 신고 안내.", body)
+    return render_shell("저작권 · 라이선스 고지", "K-DRAMA FOREST 저작권 보호 원칙, 오픈 데이터 라이선스(CC0, CC BY-SA 4.0), YouTube 약관 및 게시 중단 신고 안내.", body, breadcrumb=("pillar4Title", "📝 내 기록 · 커뮤니티", "navLegal", "저작권·라이선스", ""))
 
 
 def build_terms() -> str:
@@ -815,7 +843,7 @@ def build_terms() -> str:
   <p>서비스는 외부 공식 데이터(Wikidata, Netflix Top 10, YouTube)의 최신성과 정확성을 높이기 위해 노력하나, 외부 제공처의 변경·삭제·지역 제한으로 인한 일시적 오류나 재생 불가에 대해 법령상 고의·중과실이 없는 한 책임을 지지 않습니다.</p>
 </article>
 """
-    return render_shell("서비스 이용약관 · 게시중단 정책", "K-DRAMA FOREST 이용약관, 클린 커뮤니티 금지 행위, 정보통신망법 제44조의2 삭제·임시조치 절차.", body)
+    return render_shell("서비스 이용약관 · 게시중단 정책", "K-DRAMA FOREST 이용약관, 클린 커뮤니티 금지 행위, 정보통신망법 제44조의2 삭제·임시조치 절차.", body, breadcrumb=("pillar4Title", "📝 내 기록 · 커뮤니티", "navTerms", "이용약관·게시중단", ""))
 
 
 def build_privacy() -> str:
@@ -845,7 +873,7 @@ def build_privacy() -> str:
   <p>개인정보 보호 및 데이터 관련 문의는 <a href="mailto:meister8819@gmail.com" class="more-link">meister8819@gmail.com</a>으로 연락해 주시면 지체 없이 답변하겠습니다.</p>
 </article>
 """
-    return render_shell("개인정보처리방침", "K-DRAMA FOREST 개인정보 비수집 원칙, localStorage 로컬 저장 안내, YouTube/Cloudflare 제3자 고지.", body)
+    return render_shell("개인정보처리방침", "K-DRAMA FOREST 개인정보 비수집 원칙, localStorage 로컬 저장 안내, YouTube/Cloudflare 제3자 고지.", body, breadcrumb=("pillar4Title", "📝 내 기록 · 커뮤니티", "navPrivacy", "개인정보처리방침", ""))
 
 
 def build_creators(aliases) -> str:
@@ -872,7 +900,7 @@ def build_creators(aliases) -> str:
   <div id="creatorsIndex" class="pill-row" style="margin-top:14px"></div>
 </section>
 """
-    return render_shell("작가 · 감독 · 제작사 · 배우 모아보기", "한국 드라마 작가, 감독, 제작사, 배우별로 모든 참여작을 한눈에 모아보세요.", body, active="creators")
+    return render_shell("작가 · 감독 · 제작사 · 배우 모아보기", "한국 드라마 작가, 감독, 제작사, 배우별로 모든 참여작을 한눈에 모아보세요.", body, active="creators", breadcrumb=("pillar2Title", "🌍 트렌드 · 인물 · 영상", "navCreators", "작가·제작사", ""))
 
 
 def build_me() -> str:
@@ -930,7 +958,7 @@ def build_me() -> str:
   <div id="drawerGrid" class="card-grid"></div>
 </section>
 """
-    return render_shell("내 드라마 구독 · 감상 기록노트", "OTT 구독 관리, 미션·체크리스트, 노션 CSV·옵시디언 Markdown 내보내기.", body, active="me")
+    return render_shell("내 드라마 구독 · 감상 기록노트", "OTT 구독 관리, 미션·체크리스트, 노션 CSV·옵시디언 Markdown 내보내기.", body, active="me", breadcrumb=("pillar4Title", "📝 내 기록 · 커뮤니티", "navMe", "내 노트", ""))
 
 
 def build_detail(d, all_dramas, maps) -> str:
@@ -1004,10 +1032,15 @@ def build_detail(d, all_dramas, maps) -> str:
         "prime": ("Prime Video", f"https://www.primevideo.com/search/ref=atv_nb_sr?phrase={q_en}", "#00A8E1"),
         "youtube_free": ("YouTube Official", f"https://www.youtube.com/results?search_query={q_ko}+%EB%93%9C%EB%9D%BC%EB%A7%88+1%ED%9A%8C+%EA%B3%B5%EC%8B%9D", "#D42518"),
     }
+    official_btn = (
+        f'<a href="{esc(d["official_url"])}" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">🔗 <span data-i18n="lblOfficialSource">공식 출처</span></a>'
+        if d.get("official_url") else ""
+    )
     ott_btns = "".join(
         f'<a href="{OTT_LINKS[o][1]}" target="_blank" rel="noopener noreferrer" class="btn btn-sm" style="background:{OTT_LINKS[o][2]};color:#fff">▶ {OTT_LINKS[o][0]}</a>'
         for o in d.get("global_ott", []) if o in OTT_LINKS
     ) or f'<a href="https://www.youtube.com/results?search_query={q_ko}+%EB%93%9C%EB%9D%BC%EB%A7%88+%EA%B3%B5%EC%8B%9D" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">▶ YouTube Official</a>'
+    ott_btns = ott_btns + official_btn
     titles_json_attr = esc(json.dumps(d["titles"], ensure_ascii=False))
 
     fl = d.get("famous_line") or {}
@@ -1197,7 +1230,7 @@ def build_detail(d, all_dramas, maps) -> str:
   <div class="card-grid">{related_cards}</div>
 </section>
 """
-    return render_shell(f"{d['titles']['ko']} ({d['year']})", d["summary_ko"], body, active="catalog", json_ld=ld)
+    return render_shell(f"{d['titles']['ko']} ({d['year']})", d["summary_ko"], body, active="catalog", json_ld=ld, breadcrumb=("pillar1Title", "🌲 탐색 · 전수 아카이브", None, d["titles"]["ko"], title_attrs(d["titles"])))
 
 
 def build_movies(stats) -> str:
@@ -1217,6 +1250,7 @@ def build_movies(stats) -> str:
   </div>
   <div style="display:flex;gap:16px;flex-wrap:wrap;align-items:center;justify-content:space-between">
     <div style="display:flex;gap:16px;flex-wrap:wrap">
+      <label style="display:flex;align-items:center;gap:6px;font-size:0.88rem;cursor:pointer"><input id="movNew" type="checkbox"> <span data-i18n="moviesNewOnly">🆕 2025~2026 최신 영화만</span></label>
       <label style="display:flex;align-items:center;gap:6px;font-size:0.88rem;cursor:pointer"><input id="movMillion" type="checkbox"> <span data-i18n="moviesMillionOnly">🔥 천만 영화만 보기</span></label>
       <label style="display:flex;align-items:center;gap:6px;font-size:0.88rem;cursor:pointer"><input id="movAward" type="checkbox"> <span data-i18n="moviesAwardOnly">🏆 국제영화제 수상작만</span></label>
     </div>
@@ -1245,7 +1279,7 @@ def build_movies(stats) -> str:
   </div>
 </section>
 """
-    return render_shell("한국 영화 (K-FILM) 아카이브", "아카데미·칸 수상작과 역대 천만 영화를 포함한 한국 영화 전수 아카이브.", body, active="movies")
+    return render_shell("한국 영화 (K-FILM) 아카이브", "아카데미·칸 수상작과 역대 천만 영화를 포함한 한국 영화 전수 아카이브.", body, active="movies", breadcrumb=("pillar1Title", "🌲 탐색 · 전수 아카이브", "navMovies", "한국 영화", ""))
 
 
 def build_movie_detail(m, movies, maps) -> str:
@@ -1260,10 +1294,14 @@ def build_movie_detail(m, movies, maps) -> str:
     )
     awards_html = "".join(f"<li>{esc(a)}</li>" for a in (m.get("awards") or []))
     records_html = "".join(f"<li>{esc(r)}</li>" for r in (m.get("records") or []))
+    official_btn = (
+        f'<a href="{esc(m["official_url"])}" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">🔗 <span data-i18n="lblOfficialSource">공식 출처</span></a>'
+        if m.get("official_url") else ""
+    )
     otts_html = "".join(
         f'<span class="badge">{esc(maps["global_otts"].get(o, {}).get("ko", o))}</span>'
         for o in (m.get("global_ott") or [])
-    )
+    ) + official_btn
     q_ko = urllib.parse.quote(m["titles"]["ko"]) if "urllib" in globals() else m["titles"]["ko"]
     yt_links = [
         ("ytRev1", "🎬 전체 줄거리 요약 · 리뷰", f"https://www.youtube.com/results?search_query={m['titles']['ko']} 영화 리뷰 결말"),
@@ -1378,7 +1416,7 @@ def build_movie_detail(m, movies, maps) -> str:
   </section>
 </div>
 """
-    return render_shell(f"{m['titles']['ko']} ({m['year']})", m["summary_ko"], body, active="movies", json_ld=ld)
+    return render_shell(f"{m['titles']['ko']} ({m['year']})", m["summary_ko"], body, active="movies", json_ld=ld, breadcrumb=("pillar1Title", "🌲 탐색 · 전수 아카이브", None, m["titles"]["ko"], title_attrs(m["titles"])))
 
 
 def write_page(rel_path: str, content: str):
@@ -1410,9 +1448,9 @@ def main():
 
     # 2. Core Pages
     write_page("index.html", build_home(tax, courses, glossary, dramas, movies, maps, aliases, stats))
-    write_page("forest/index.html", build_forest())
+    write_page("forest/index.html", build_forest(stats))
     write_page("catalog/index.html", build_catalog())
-    write_page("archive/index.html", build_archive())
+    write_page("archive/index.html", build_archive(stats))
     write_page("movies/index.html", build_movies(stats))
     write_page("rankings/index.html", build_rankings())
     write_page("creators/index.html", build_creators(aliases))
@@ -1421,7 +1459,7 @@ def main():
     write_page("eras/index.html", build_eras(tax, dramas, maps))
     write_page("glossary/index.html", build_glossary(glossary))
     write_page("me/index.html", build_me())
-    write_page("legal/index.html", build_legal())
+    write_page("legal/index.html", build_legal(stats))
     write_page("terms/index.html", build_terms())
     write_page("privacy/index.html", build_privacy())
 

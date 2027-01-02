@@ -55,6 +55,7 @@
     </div>
   </header>
   <main class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/" data-i18n="bcHome">총괄 홈</a><span class="bc-sep">›</span><span data-i18n="pillar1Title">🌲 탐색 · 전수 아카이브</span><span class="bc-sep">›</span><span data-i18n="navCatalog">8축 백과</span></nav>
     
 <div class="section-head" style="margin-bottom:20px">
   <div>
@@ -87,6 +88,9 @@
     <div class="filter-group"><h4 data-i18n="fSource">6. 원작 유형</h4><select id="fSource" class="filter-select"></select></div>
     <div class="filter-group"><h4 data-i18n="fEnding">7. 결말 타입 (스포일러)</h4><select id="fEnding" class="filter-select"></select></div>
     <div class="filter-group">
+      <label style="display:flex;align-items:center;gap:8px;font-size:0.88rem;cursor:pointer;margin-bottom:8px">
+        <input id="fNewOnly" type="checkbox"> <span data-i18n="fNewOnly">🆕 2025~2026 최신 신작만</span>
+      </label>
       <label style="display:flex;align-items:center;gap:8px;font-size:0.88rem;cursor:pointer">
         <input id="fStarter" type="checkbox"> <span data-i18n="fStarter">입문 추천작만 보기</span>
       </label>

@@ -112,7 +112,8 @@
     "records": [
       "최고 시청률 35.2%",
       "OST 음원 차트 올킬 신드롬"
-    ]
+    ],
+    "official_url": "https://programs.sbs.co.kr/"
   },
   {
     "slug": "my-love-from-the-star-2013",
@@ -230,7 +231,8 @@
     "records": [
       "중국 온라인 누적 조회수 30억 뷰 돌파",
       "아시아 전역 '치맥' 문화 열풍"
-    ]
+    ],
+    "official_url": "https://programs.sbs.co.kr/"
   },
   {
     "slug": "misaeng-2014",
@@ -344,7 +346,8 @@
     ],
     "records": [
       "원작 웹툰 누적 10억 뷰 + 일본 후지TV 리메이크 제작"
-    ]
+    ],
+    "official_url": "https://tvn.cjenm.com/"
   },
   {
     "slug": "reply-1988-2015",
@@ -461,7 +464,8 @@
     "records": [
       "방영 당시 케이블 역대 최고 시청률 18.8%",
       "중국 더우반 평점 9.7 (역대 최고 수준)"
-    ]
+    ],
+    "official_url": "https://tvn.cjenm.com/"
   },
   {
     "slug": "signal-2016",
@@ -575,7 +579,8 @@
     "records": [
       "일본 칸사이TV·중국 공식 리메이크 제작",
       "한국 타임슬립 수사물의 기준"
-    ]
+    ],
+    "official_url": "https://tvn.cjenm.com/"
   },
   {
     "slug": "goblin-2016",
@@ -692,7 +697,8 @@
     "records": [
       "최고 시청률 20.5%",
       "OST 'Stay With Me' 유튜브 4억 뷰+ · 에일리 '첫눈처럼 너에게 가겠다' 연간 1위"
-    ]
+    ],
+    "official_url": "https://tvn.cjenm.com/"
   },
   {
     "slug": "my-mister-2018",
@@ -807,7 +813,8 @@
     "records": [
       "MyDramaList 역대 최고 평점 최상위권(9.0+)",
       "전 세계 비평가 선정 21세기 최고 휴먼 드라마"
-    ]
+    ],
+    "official_url": "https://tvn.cjenm.com/"
   },
   {
     "slug": "sky-castle-2018",
@@ -924,7 +931,8 @@
     "records": [
       "1.7%에서 시작해 23.8%로 14배 폭등한 역대급 역주행 기록",
       "일본 TV아사히 공식 리메이크"
-    ]
+    ],
+    "official_url": "https://tv.jtbc.co.kr/"
   },
   {
     "slug": "crash-landing-on-you-2019",
@@ -1042,7 +1050,8 @@
     "records": [
       "tvN 방영 당시 최고 시청률 21.7%",
       "일본 넷플릭스 10개월 연속 TOP 10 장기 흥행"
-    ]
+    ],
+    "official_url": "https://tvn.cjenm.com/"
   },
   {
     "slug": "descendants-of-the-sun-2016",
@@ -1163,7 +1172,8 @@
       "episode1_free": null,
       "highlight": null,
       "behind": null
-    }
+    },
+    "official_url": "https://program.kbs.co.kr/"
   },
   {
     "slug": "moon-lovers-2016",
@@ -1277,7 +1287,8 @@
       "episode1_free": null,
       "highlight": null,
       "behind": null
-    }
+    },
+    "official_url": "https://programs.sbs.co.kr/"
   },
   {
     "slug": "weightlifting-fairy-kim-bok-joo-2016",
@@ -1392,7 +1403,8 @@
       "episode1_free": null,
       "highlight": null,
       "behind": null
-    }
+    },
+    "official_url": "https://www.imbc.com/"
   },
   {
     "slug": "strong-woman-do-bong-soon-2017",
@@ -1505,7 +1517,8 @@
       "episode1_free": null,
       "highlight": null,
       "behind": null
-    }
+    },
+    "official_url": "https://tv.jtbc.co.kr/"
   },
   {
     "slug": "stranger-2017",
@@ -1623,7 +1636,8 @@
       "episode1_free": null,
       "highlight": null,
       "behind": null
-    }
+    },
+    "official_url": "https://tvn.cjenm.com/"
   },
   {
     "slug": "mr-sunshine-2018",
@@ -1740,7 +1754,8 @@
       "episode1_free": null,
       "highlight": null,
       "behind": null
-    }
+    },
+    "official_url": "https://tvn.cjenm.com/"
   },
   {
     "slug": "secretary-kim-2018",
@@ -1854,7 +1869,8 @@
       "episode1_free": null,
       "highlight": null,
       "behind": null
-    }
+    },
+    "official_url": "https://tvn.cjenm.com/"
   },
   {
     "slug": "hotel-del-luna-2019",
@@ -1970,7 +1986,8 @@
       "episode1_free": null,
       "highlight": null,
       "behind": null
-    }
+    },
+    "official_url": "https://tvn.cjenm.com/"
   },
   {
     "slug": "chuno-2010",
@@ -2083,7 +2100,8 @@
         "channel": "웅키",
         "official": false
       }
-    }
+    },
+    "official_url": "https://program.kbs.co.kr/"
   },
   {
     "slug": "moon-embracing-the-sun-2012",
@@ -2196,7 +2214,8 @@
         "channel": "MBCdrama",
         "official": true
       }
-    }
+    },
+    "official_url": "https://www.imbc.com/"
   },
   {
     "slug": "reply-1997-2012",
@@ -2306,7 +2325,8 @@
         "channel": "웅키",
         "official": false
       }
-    }
+    },
+    "official_url": "https://tvn.cjenm.com/"
   },
   {
     "slug": "its-okay-thats-love-2014",
@@ -2417,6 +2437,7 @@
         "channel": "웅키",
         "official": false
       }
-    }
+    },
+    "official_url": "https://programs.sbs.co.kr/"
   }
 ]

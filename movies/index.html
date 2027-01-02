@@ -55,9 +55,10 @@
     </div>
   </header>
   <main class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/" data-i18n="bcHome">총괄 홈</a><span class="bc-sep">›</span><span data-i18n="pillar1Title">🌲 탐색 · 전수 아카이브</span><span class="bc-sep">›</span><span data-i18n="navMovies">한국 영화</span></nav>
     
 <section class="block-card" style="background:linear-gradient(135deg,#fffdf7 0%,#f3e8cc 70%,#eef5d3 100%);border:2px solid var(--forest)">
-  <span class="hero-pill">🎬 K-FILM ARCHIVE · 20 Curated · 4,472 All</span>
+  <span class="hero-pill">🎬 K-FILM ARCHIVE · 25 Curated · 4,472 All</span>
   <h1 style="margin:12px 0 8px;font-size:clamp(1.6rem,3vw,2.2rem)" data-i18n="moviesTitle">🎬 한국 영화 (K-FILM) 아카이브</h1>
   <p style="margin:0;color:var(--muted)" data-i18n="moviesSub">아카데미·칸 영화제 수상작부터 대한민국 역대 천만 영화까지, 공식 예고편과 전수 DB를 한곳에서.</p>
 </section>
@@ -71,6 +72,7 @@
   </div>
   <div style="display:flex;gap:16px;flex-wrap:wrap;align-items:center;justify-content:space-between">
     <div style="display:flex;gap:16px;flex-wrap:wrap">
+      <label style="display:flex;align-items:center;gap:6px;font-size:0.88rem;cursor:pointer"><input id="movNew" type="checkbox"> <span data-i18n="moviesNewOnly">🆕 2025~2026 최신 영화만</span></label>
       <label style="display:flex;align-items:center;gap:6px;font-size:0.88rem;cursor:pointer"><input id="movMillion" type="checkbox"> <span data-i18n="moviesMillionOnly">🔥 천만 영화만 보기</span></label>
       <label style="display:flex;align-items:center;gap:6px;font-size:0.88rem;cursor:pointer"><input id="movAward" type="checkbox"> <span data-i18n="moviesAwardOnly">🏆 국제영화제 수상작만</span></label>
     </div>
